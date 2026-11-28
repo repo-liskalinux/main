@@ -7737,10 +7737,10 @@
   },
   {
     "name": "checkbashisms",
-    "version": "2.26.15-1",
+    "version": "2.26.16-1",
     "origin": "artix-world",
-    "sha256": "e2bf4bda4acc1450d5a1c681c1e6e4921fc70af130c1b79ab291332852af6982",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/checkbashisms-2.26.15-1-any.pkg.tar.zst",
+    "sha256": "366c8ce277f6dffa45ea4c1dd31c8ea2b43a272baf99721cf10341d1f4dcd714",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/checkbashisms-2.26.16-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl"
@@ -10368,10 +10368,10 @@
   },
   {
     "name": "cython",
-    "version": "3.3.1-1",
+    "version": "3.3.2-1",
     "origin": "artix-world",
-    "sha256": "0bdb33b3ec8068342ba20ee4072dfe55b1fe8b580aedbaf96c5d5c19c36fb5cb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cython-3.3.1-1-x86_64.pkg.tar.zst",
+    "sha256": "c34657a978c31a3380727601bb3a1c202ca3bf6f3e183b2d89be8ac17192c84f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cython-3.3.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -11782,10 +11782,10 @@
   },
   {
     "name": "dns-over-https",
-    "version": "2.3.10-2",
+    "version": "2.4.0-1",
     "origin": "artix-world",
-    "sha256": "5d1762f20280c9b63974f36baa8faa97e9c440c3b0020aa2670a8db450c87a65",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dns-over-https-2.3.10-2-x86_64.pkg.tar.zst",
+    "sha256": "a3b6a23bf33e5e4b70a04d679e9ce7783e1cc559bc3767b7cca57e5fb87f5764",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dns-over-https-2.4.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "dns-over-https-client",
       "dns-over-https-server"
@@ -15207,10 +15207,10 @@
   },
   {
     "name": "evolution",
-    "version": "3.62.1-1",
+    "version": "3.62.2-1",
     "origin": "artix-world",
-    "sha256": "400be97cddb52830627f7ece0bc5d99aecc721fb41129003dea6a95b9480fe18",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-3.62.1-1-x86_64.pkg.tar.zst",
+    "sha256": "f353878f942b84bebefe0dfb23383760a40694d108406c1e6d9d2b8865379aa6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-3.62.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -15259,13 +15259,13 @@
   },
   {
     "name": "evolution-bogofilter",
-    "version": "3.62.1-1",
+    "version": "3.62.2-1",
     "origin": "artix-world",
-    "sha256": "61e65e7e18940e85b27af92e4a6ebdd0754dbc6e04a8420848d594011b45379a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-bogofilter-3.62.1-1-x86_64.pkg.tar.zst",
+    "sha256": "3380424aac1b9638df53800b22c0e63d881ac4d6edd501b7ea85650669a85f02",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-bogofilter-3.62.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "evolution=3.62.1",
+      "evolution=3.62.2",
       "bogofilter",
       "evolution-data-server",
       "glib2",
@@ -15277,10 +15277,10 @@
   },
   {
     "name": "evolution-data-server",
-    "version": "3.62.1-1",
+    "version": "3.62.2-1",
     "origin": "artix-world",
-    "sha256": "426e7e66c9bbfee68a912866cdd964c396a895c5f01764578da2bb6deb365f94",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-data-server-3.62.1-1-x86_64.pkg.tar.zst",
+    "sha256": "0697f369a6b80b68afeaea0d5e28ca52cb3b944ed8429d59fce48bc5f449f457",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-data-server-3.62.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "libcamel-1.2.so=68-64",
       "libebackend-1.2.so=11-64",
@@ -15327,13 +15327,13 @@
   },
   {
     "name": "evolution-spamassassin",
-    "version": "3.62.1-1",
+    "version": "3.62.2-1",
     "origin": "artix-world",
-    "sha256": "81439eecb398d281d3c1055874ad520820ae17b10f758f4dd8e2078793be3b4c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-spamassassin-3.62.1-1-x86_64.pkg.tar.zst",
+    "sha256": "65a75c696a427f4b657ab888eb26a34e0e46f968aa38bc189618216769945903",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evolution-spamassassin-3.62.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "evolution=3.62.1",
+      "evolution=3.62.2",
       "evolution-data-server",
       "glib2",
       "glibc",
@@ -16041,10 +16041,10 @@
   },
   {
     "name": "fcitx5",
-    "version": "5.1.23-1",
+    "version": "5.1.24-1",
     "origin": "artix-world",
-    "sha256": "3a68d03dd59d8f7d7fb3a13ce21d724ed52b8685a9766e0ffc838233b3e4830a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/fcitx5-5.1.23-1-x86_64.pkg.tar.zst",
+    "sha256": "c55cb5859ecaca975ad787e5f8ae98375d20ced6d2325d5227a62eb419352e7e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/fcitx5-5.1.24-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -16304,10 +16304,10 @@
   },
   {
     "name": "ffmpeg",
-    "version": "2:9.1-1.1",
+    "version": "2:9.1-2",
     "origin": "artix-world",
-    "sha256": "4cd363bb32f192b5d90d61f04214cae4b7a342e5d452f5f0a41223a6f1f5224f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ffmpeg-2:9.1-1.1-x86_64.pkg.tar.zst",
+    "sha256": "e9add508f53ff467b20e70bf779cadea6708ee81c292cc3eecc72b4038348d28",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ffmpeg-2:9.1-2-x86_64.pkg.tar.zst",
     "provides": [
       "libavcodec.so=63-64",
       "libavdevice.so=63-64",
@@ -16351,6 +16351,7 @@
       "libplacebo",
       "libpulse",
       "libraw1394",
+      "librist",
       "librsvg",
       "libsoxr",
       "libssh",
@@ -20369,10 +20370,10 @@
   },
   {
     "name": "gjs",
-    "version": "2:1.90.1-1",
+    "version": "2:1.90.2-1",
     "origin": "artix-world",
-    "sha256": "9db3ecde7dd1bd558c4d553748e13eedfd6b2f64513ead3005ca2d398e9cf9d1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gjs-2:1.90.1-1-x86_64.pkg.tar.zst",
+    "sha256": "9b40053cb00c773bbd3281b970a74edb293e880d7463be65b5befdfa3e268b7d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gjs-2:1.90.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgjs.so=0-64"
     ],
@@ -20945,10 +20946,10 @@
   },
   {
     "name": "gnome-boxes",
-    "version": "50.0-1",
+    "version": "50.1-1",
     "origin": "artix-world",
-    "sha256": "03fd033ff1e4bba9b66022b1eb842caf7f36e63e063a8fdb5c1148284a81a171",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.0-1-x86_64.pkg.tar.zst",
+    "sha256": "10ec6729f88aa6186223edb8cab2b9fc9741896bcc5e497cb1f2b3f78a783720",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -21248,10 +21249,10 @@
   },
   {
     "name": "gnome-connections",
-    "version": "51.0-1",
+    "version": "51.0-2",
     "origin": "artix-world",
-    "sha256": "a424192105399b319373fc3818c421020d67cb1fe7cd6ad74f37c225a4377d5d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-connections-51.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f73cf7683128e5ff8c203adea3725783628a3473c114403dd2cc79b7ab851374",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-connections-51.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -21801,10 +21802,10 @@
   },
   {
     "name": "gnome-music",
-    "version": "1:51.0-1",
+    "version": "1:51.0-2",
     "origin": "artix-world",
-    "sha256": "e144fc1ebdaf2edddb291689bd33471464fe34af57756ef3f9fac6bd680a1a2e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-music-1:51.0-1-any.pkg.tar.zst",
+    "sha256": "a7d06f4ceda5a4f4aa65de78c00805e2140287fe59a2a97c5069db95fcca5df0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-music-1:51.0-2-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dconf",
@@ -43135,10 +43136,10 @@
   },
   {
     "name": "libcue",
-    "version": "2.4.3-1",
+    "version": "2.4.4-1",
     "origin": "artix-world",
-    "sha256": "e3a63039e0c0600aa1bc63f7c10dfa1337a69ae2c150269835725e4144763b09",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libcue-2.4.3-1-x86_64.pkg.tar.zst",
+    "sha256": "0dde7ca76d83c6ad301888eef087131a2afee089d7da934b109dea1be2af77ba",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libcue-2.4.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -43698,15 +43699,15 @@
   },
   {
     "name": "libedataserverui4",
-    "version": "3.62.1-1",
+    "version": "3.62.2-1",
     "origin": "artix-world",
-    "sha256": "a3daf9a7cfee5ea1f4a6650717a54f303ac2d7c91afc04288d0f182fbffea94d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libedataserverui4-3.62.1-1-x86_64.pkg.tar.zst",
+    "sha256": "f31654092e38bd5c8a4d924bb7a3026bf0451973eb88ddea6d7cd4596813e453",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libedataserverui4-3.62.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "libedataserverui4-1.0.so=0-64"
     ],
     "depends": [
-      "evolution-data-server=3.62.1-1",
+      "evolution-data-server=3.62.2-1",
       "glib2",
       "glibc",
       "gtk4",
@@ -44794,10 +44795,10 @@
   },
   {
     "name": "libgsf",
-    "version": "1.14.60-1",
+    "version": "1.14.61-1",
     "origin": "artix-world",
-    "sha256": "91a46039606cb9cdbb8a4a97e13c26a713e889c06ab766a68bc51434f6e7afdd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgsf-1.14.60-1-x86_64.pkg.tar.zst",
+    "sha256": "e32d88bc24377be0020e52e8aea27eb02cd88564ddd16197b9069c62d385e74d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgsf-1.14.61-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgsf-1.so=114-64"
     ],
@@ -53285,10 +53286,10 @@
   },
   {
     "name": "luajit",
-    "version": "2.1.1795119671+96f7b29-1",
+    "version": "2.1.1795687819+3bfb8fa-1",
     "origin": "artix-world",
-    "sha256": "ab9fbdcb374a09f9d6c0654a304a2d6aa6920970275fc54cff77fbe881415884",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/luajit-2.1.1795119671+96f7b29-1-x86_64.pkg.tar.zst",
+    "sha256": "58243d08d7ee3e95f78530ce58b31bd8de787989aaeb33a6f80eee3f1c1e33aa",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/luajit-2.1.1795687819+3bfb8fa-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -58302,10 +58303,10 @@
   },
   {
     "name": "nccl",
-    "version": "2.32.6-1",
+    "version": "2.32.7-1",
     "origin": "artix-world",
-    "sha256": "085f329774cf3829722358f90282c908397d7a54ca7f3a58e38c8ecafdb510df",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nccl-2.32.6-1-x86_64.pkg.tar.zst",
+    "sha256": "ce62828901ef4296773523eb0da7a136177ec07f225866f876b4618058b5ab0b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nccl-2.32.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -71929,10 +71930,10 @@
   },
   {
     "name": "podman",
-    "version": "6.2.1-1",
+    "version": "6.2.1-1.1",
     "origin": "artix-world",
-    "sha256": "b81ec89b7d1533f4c90d635db595574c263c9147b42286a33a7fa67b1b022d46",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/podman-6.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "e16838a606cfa73af09cdd63a1c373097736c924216837eb0b5a7b7f024b2187",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/podman-6.2.1-1.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "catatonit",
@@ -71981,10 +71982,10 @@
   },
   {
     "name": "podman-docker",
-    "version": "6.2.1-1",
+    "version": "6.2.1-1.1",
     "origin": "artix-world",
-    "sha256": "40d7abc232fa5c5e534ae2bae99fefc33655fca4999b3c70d9bb52cbb52ecae7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/podman-docker-6.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "0da99d4f830cf536a656a761b869dd51c3edcf50e0bf6fc8873343e510724218",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/podman-docker-6.2.1-1.1-x86_64.pkg.tar.zst",
     "provides": [
       "docker"
     ],
@@ -74493,10 +74494,10 @@
   },
   {
     "name": "pyalpm",
-    "version": "0.12.0-1",
+    "version": "0.12.1-1",
     "origin": "artix-world",
-    "sha256": "25a0bde6d84d3a0eebc5fe906aa188876ef736ea28bc18be53f85f892fdf742e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pyalpm-0.12.0-1-x86_64.pkg.tar.zst",
+    "sha256": "4854fa2a925898fd570df66d7247ca7aca0484cfc992d20794f0b418401184f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pyalpm-0.12.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -75029,10 +75030,10 @@
   },
   {
     "name": "python-aioquic",
-    "version": "1.6.1-2",
+    "version": "1.9.2-1",
     "origin": "artix-world",
-    "sha256": "efca371894a317681a1d765f9fb26f6058c9b2ad154e8e855faa29075d0ca1da",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-aioquic-1.6.1-2-x86_64.pkg.tar.zst",
+    "sha256": "39c2c8d393186b1447b853565a636884043c44eb777689c99d43a221083f048d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-aioquic-1.9.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -75948,10 +75949,10 @@
   },
   {
     "name": "python-authlib",
-    "version": "1.9.6-1",
+    "version": "1.9.10-1",
     "origin": "artix-world",
-    "sha256": "2c2cc43308549dae7ba19815f1c7fc21371d9aed278da3d31c99d6632a0a50e0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-authlib-1.9.6-1-any.pkg.tar.zst",
+    "sha256": "60f13fa09e000fd0a8bcdc88c4ec76a93eadd3a2a586665aad0ff0139b42ebcc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-authlib-1.9.10-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -76758,10 +76759,10 @@
   },
   {
     "name": "python-cachetools",
-    "version": "8.0.2-1",
+    "version": "8.0.3-1",
     "origin": "artix-world",
-    "sha256": "baacb866e71a342f2ab2db6cebd5f279f4389dcb0f4fa07245a44fb64bfea839",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-cachetools-8.0.2-1-any.pkg.tar.zst",
+    "sha256": "cd021ed0a68351ae7abcb4fe54fdf2791bde7fdbc355c2b08cef237d46c6aaae",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-cachetools-8.0.3-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -77910,10 +77911,10 @@
   },
   {
     "name": "python-css-parser",
-    "version": "1.1.1-1",
+    "version": "1.1.2-1",
     "origin": "artix-world",
-    "sha256": "0bffd2e7352646ff019459b3209e6bce513c7ebdfd99f3d927cd082a0ad729ee",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-css-parser-1.1.1-1-any.pkg.tar.zst",
+    "sha256": "e726bb527b9a118e188f74e89d8d235546d51832fed0305f35512c82ba25b020",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-css-parser-1.1.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -78280,10 +78281,10 @@
   },
   {
     "name": "python-debtcollector",
-    "version": "3.1.0-1",
+    "version": "3.2.0-1",
     "origin": "artix-world",
-    "sha256": "60c465a2c050ded231f376edd0abfb473d0fd18283ac7bd43818fe07dbaa77f6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-debtcollector-3.1.0-1-any.pkg.tar.zst",
+    "sha256": "11c43a69d79f480191f9e1b7da805cece303c953274eabe08fa9976ed48a68ff",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-debtcollector-3.2.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-wrapt"
@@ -78322,10 +78323,10 @@
   },
   {
     "name": "python-deepdiff",
-    "version": "9.2.0-1",
+    "version": "9.2.1-1",
     "origin": "artix-world",
-    "sha256": "23b4534dd758b85440aa9b2f044b72c20352428352dc4dde131f60dfc95cb863",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-deepdiff-9.2.0-1-any.pkg.tar.zst",
+    "sha256": "48717dc6b21322763e6ac81bf67e9dd94b4012b8e3a8a9fb15aec3c0c1c4200d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-deepdiff-9.2.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-cachebox",
@@ -79522,10 +79523,10 @@
   },
   {
     "name": "python-faker",
-    "version": "40.50.0-1",
+    "version": "40.54.0-1",
     "origin": "artix-world",
-    "sha256": "f3d3e922b081cd46527afc98a5baf52ce42be674e28917f4ee84c1a0eaa66037",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-faker-40.50.0-1-any.pkg.tar.zst",
+    "sha256": "0366820cc86cb90de42c45f626844fdc66252cb2d9a161b20c296ec83a02a1e6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-faker-40.54.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -80808,10 +80809,10 @@
   },
   {
     "name": "python-glanceclient",
-    "version": "4.13.0-1",
+    "version": "4.14.0-1",
     "origin": "artix-world",
-    "sha256": "cb892a59fd533614b4078333feb178572188f129bdb573212d6777178059d290",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-glanceclient-4.13.0-1-any.pkg.tar.zst",
+    "sha256": "0fa5aff934bc167d7c62aeb73ae9783cbae8e575cb82de7aab6a9cff5fbb21d4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-glanceclient-4.14.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-pbr",
@@ -80934,10 +80935,10 @@
   },
   {
     "name": "python-google-auth",
-    "version": "2.63.0-1",
+    "version": "2.63.1-1",
     "origin": "artix-world",
-    "sha256": "597e223666c0cfb7662d0aec856f8f1a5c05fdb378241fb87c8dbce4abbc42bd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-google-auth-2.63.0-1-any.pkg.tar.zst",
+    "sha256": "e3f31c5ee88f05cfdfa533bcfae60ff5d15b5b879a721b13a35eaa809fbd3346",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-google-auth-2.63.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -83279,10 +83280,10 @@
   },
   {
     "name": "python-keystoneauth1",
-    "version": "5.19.0-1",
+    "version": "5.20.0-1",
     "origin": "artix-world",
-    "sha256": "caddfc53f37dd9a366fa38818251552a0313075cedb5db928fd95cc4aeedf192",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-keystoneauth1-5.19.0-1-any.pkg.tar.zst",
+    "sha256": "74d5db6e2ea3e4385635f4ef032f80ffeeab29d306ea126933fac66c74e5796b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-keystoneauth1-5.20.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-iso8601",
@@ -84139,10 +84140,10 @@
   },
   {
     "name": "python-markdown",
-    "version": "3.11.3-1",
+    "version": "3.11.4-1",
     "origin": "artix-world",
-    "sha256": "42d73230756e9f618f894bfc2abb1dc8f7b37e280058111cb7ab45f9bc91c78e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-markdown-3.11.3-1-any.pkg.tar.zst",
+    "sha256": "a69a276dd0c7d9a43e49d117ae9876f62aafd498b59f1f286c4b4b6322a78299",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-markdown-3.11.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -84337,10 +84338,10 @@
   },
   {
     "name": "python-mechanize",
-    "version": "1:0.4.10-3",
+    "version": "1:0.4.11-1",
     "origin": "artix-world",
-    "sha256": "028cf7be9d10523d5a1ff517d7370fbef73fb24aef2fd8861b377bdb238061d6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-mechanize-1:0.4.10-3-any.pkg.tar.zst",
+    "sha256": "b98dc8d9ad85716a7b3ec0d7496436bd2267ed33aa129bfb53793f57b5c6f184",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-mechanize-1:0.4.11-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-html5lib"
@@ -85167,10 +85168,10 @@
   },
   {
     "name": "python-nh3",
-    "version": "0.3.7-1",
+    "version": "0.3.8-1",
     "origin": "artix-world",
-    "sha256": "5742364b382398383505fb20bbe39ea587ec91b752524230ffe5b28979c1e99d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-nh3-0.3.7-1-x86_64.pkg.tar.zst",
+    "sha256": "b28a5930fc9e83c2195d03aec5851817ed9b3a989058ae8844a7949594e548a2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-nh3-0.3.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -86498,17 +86499,18 @@
   },
   {
     "name": "python-passlib",
-    "version": "1.7.4-13",
+    "version": "1.9.5-1",
     "origin": "artix-world",
-    "sha256": "6bb6e5cd0728507680dda8e9fed2fbdd13e80a681e32a4efbe347107dfebc9e2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-passlib-1.7.4-13-any.pkg.tar.zst",
+    "sha256": "78ad856050e970a7760307f47454f0abbb4939bcf3c638464ba3dfec375031ef",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-passlib-1.9.5-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
     ],
     "optdepends": [
-      "python-fastpbkdf2: accelerate PBKDF2-based hashes",
+      "python-argon2-cffi: support Argon2 hashes",
       "python-bcrypt: accelerate Bcrypt hashes",
+      "python-cryptography: support AES-encrypted TOTP wallet keys",
       "python-scrypt: accelerate SCrypt hashes"
     ],
     "conflicts": []
@@ -87066,10 +87068,10 @@
   },
   {
     "name": "python-pipenv",
-    "version": "2026.10.5-1",
+    "version": "2026.12.1-1",
     "origin": "artix-world",
-    "sha256": "dfad509792f35c1a4191503a01e16fa0fa1141990d1b9dcf05b337e7bf8187af",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pipenv-2026.10.5-1-any.pkg.tar.zst",
+    "sha256": "9620622cbcbbb75b21f806d296c3971af6aa3daf0a4f725c5c22a565d4445f68",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pipenv-2026.12.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -87329,10 +87331,10 @@
   },
   {
     "name": "python-polars",
-    "version": "2.0.0-1",
+    "version": "2.1.0-1",
     "origin": "artix-world",
-    "sha256": "698523e915ae892930639cb61cccafcd8b40dbfb295195a2ca65b0c1eced226d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-2.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "0bf304cfbee5db51faf31702dfcd98a5f58a8d5d981027631dc400412c6c7226",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-2.1.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -87349,10 +87351,10 @@
   },
   {
     "name": "python-polars-runtime-32",
-    "version": "2.0.0-1",
+    "version": "2.1.0-1",
     "origin": "artix-world",
-    "sha256": "5853864bee43c86153b7190163d2ccfb82950ea3a3d96baba21228f15bfa23f4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-32-2.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "1fba14c300a6413d4ace9871b5f8c790430da4f2fb2da0c35aa91471902f671e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-32-2.1.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "python-polars-runtime"
     ],
@@ -87367,10 +87369,10 @@
   },
   {
     "name": "python-polars-runtime-64",
-    "version": "2.0.0-1",
+    "version": "2.1.0-1",
     "origin": "artix-world",
-    "sha256": "484686f441a20037936c34fba5a54e6206bbef6dbe53ff72eef93d4385034096",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-64-2.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "199a3f38052e10cd24803a01d48f30db32a2ccc5349ac94cf90a03ab425b842a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-64-2.1.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "python-polars-runtime"
     ],
@@ -87385,10 +87387,10 @@
   },
   {
     "name": "python-polars-runtime-compat",
-    "version": "2.0.0-1",
+    "version": "2.1.0-1",
     "origin": "artix-world",
-    "sha256": "6aa6284a2114e613cd7775bc8dc8196b1c0b4b57a0b92113f66d2e33e56f47af",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-compat-2.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "5fba4830016866c230784fc7d4314280901f5624b53fe48fe7d5d942b72382b8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-polars-runtime-compat-2.1.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "python-polars-runtime"
     ],
@@ -88317,10 +88319,10 @@
   },
   {
     "name": "python-pycryptodome",
-    "version": "4.5.0-1",
+    "version": "4.6.0-1",
     "origin": "artix-world",
-    "sha256": "f64a2dc8002a2854026988fef3a0f3fcfa248cd724ffb92f10fac313ee6f15bc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pycryptodome-4.5.0-1-x86_64.pkg.tar.zst",
+    "sha256": "844ea40a87ca64beca0907d4988211cf048149657c7354bbe45f0de6d2b36109",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pycryptodome-4.6.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "python-crypto"
     ],
@@ -88974,10 +88976,10 @@
   },
   {
     "name": "python-pylsqpack",
-    "version": "0.3.24-1",
+    "version": "1.1.3-1",
     "origin": "artix-world",
-    "sha256": "86807b7124d1eaea983f19e7982c0e96f9043144b3b3353386a2de0baa793aa0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pylsqpack-0.3.24-1-x86_64.pkg.tar.zst",
+    "sha256": "0a61cd3a746a5b89fa6a611c4b7e8e31ea3c20683d4a8b5a0d529358e931d3b6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pylsqpack-1.1.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -89227,10 +89229,10 @@
   },
   {
     "name": "python-pyotp",
-    "version": "2.12.1-1",
+    "version": "2.12.2-1",
     "origin": "artix-world",
-    "sha256": "8fb1395bf54c25fb6dcee0f4ca04c9172cc4dd723fd0c76a7dfb90204c2e541e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyotp-2.12.1-1-any.pkg.tar.zst",
+    "sha256": "b9e3cecc436e5c5a9800229189e6dc297fe4b652957abf06e29dd550d5f6d17a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyotp-2.12.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -89285,10 +89287,10 @@
   },
   {
     "name": "python-pypdf",
-    "version": "7.1.1-1",
+    "version": "7.2.0-1",
     "origin": "artix-world",
-    "sha256": "4f901dd29ad16e03b02db77949ed669a4e9ed26c127903f36911928ecb567838",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pypdf-7.1.1-1-any.pkg.tar.zst",
+    "sha256": "9a03e9e3970b8822cbcc5be1dd8b6c911ddf365407d8c0e8959d2b44f0216809",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pypdf-7.2.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -90444,15 +90446,14 @@
   },
   {
     "name": "python-pytest-pacman",
-    "version": "0.1.1-4",
+    "version": "0.2.1-1",
     "origin": "artix-world",
-    "sha256": "7d3e0e79ad175f542e4059b79b48745ab8215c0178471c906bd3a8f9bd12b5fa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pytest-pacman-0.1.1-4-any.pkg.tar.zst",
+    "sha256": "844948ecddf0ac28e77032fea162b23467db7b1ecf8f23fb46269f6219756dcb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pytest-pacman-0.2.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
-      "python-pytest",
-      "python-setuptools"
+      "python-pytest"
     ],
     "optdepends": [],
     "conflicts": []
@@ -91473,10 +91474,10 @@
   },
   {
     "name": "python-redis",
-    "version": "8.1.0-2",
+    "version": "8.2.0-1",
     "origin": "artix-world",
-    "sha256": "3f617cc02ec4c0d1985b1b4947eb8f5e3cac6f899353612358d218e279279e27",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-redis-8.1.0-2-any.pkg.tar.zst",
+    "sha256": "f6b5f6a0a1fd289ebed258dc563236526dc4b1b4c1aba5c98e566ce333201a49",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-redis-8.2.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -91582,10 +91583,10 @@
   },
   {
     "name": "python-reportlab",
-    "version": "5.1.0-1",
+    "version": "5.1.2-1",
     "origin": "artix-world",
-    "sha256": "894a1c5e8d937d4dcda7f495b8906a8affedcaae5058317e9efe749395f17120",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-reportlab-5.1.0-1-any.pkg.tar.zst",
+    "sha256": "b6ac2a0a9f882fc709e3b83a431bc67ddef6a26b22d290f4c91b2cedd77e829f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-reportlab-5.1.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -92042,10 +92043,10 @@
   },
   {
     "name": "python-rpds-py",
-    "version": "2026.9.1-1",
+    "version": "2026.11.1-1",
     "origin": "artix-world",
-    "sha256": "a5ed658a17070ea9b81caed7c223068367d7624470a850151d4b03ea50c9e040",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-rpds-py-2026.9.1-1-x86_64.pkg.tar.zst",
+    "sha256": "6ac7933df4f6bfd101739adac95a043958707f0e36842ec264540d4ffc2cd5c2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-rpds-py-2026.11.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -92429,10 +92430,10 @@
   },
   {
     "name": "python-semver",
-    "version": "3.1.2-1",
+    "version": "3.1.3-1",
     "origin": "artix-world",
-    "sha256": "359473c5adffbe9fe18e822083f82b2ea196b2fc0e7425312025c21df5199dd5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-semver-3.1.2-1-any.pkg.tar.zst",
+    "sha256": "754d8e1869a7efe646f0d20e128f07c460ab45dbe343ca660e5e6b2805fc1a55",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-semver-3.1.3-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -92712,10 +92713,10 @@
   },
   {
     "name": "python-shtab",
-    "version": "1.13.0-1",
+    "version": "1.14.0-1",
     "origin": "artix-world",
-    "sha256": "2fe736bfa27011e8876b7788dc0511cebe127e59693480aee4912d19eef9677b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-shtab-1.13.0-1-any.pkg.tar.zst",
+    "sha256": "81fc0245f4dafae1ef1f4ddeabc67a5ed361baef19157bc90f1cdb54f59e7fa0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-shtab-1.14.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -94243,10 +94244,10 @@
   },
   {
     "name": "python-sybil",
-    "version": "10.1.0-1",
+    "version": "10.2.0-1",
     "origin": "artix-world",
-    "sha256": "0a11cc98d8d2f712c0701421c9da2e272410176f76b2107389e2e14145c97eea",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-sybil-10.1.0-1-any.pkg.tar.zst",
+    "sha256": "e62c83341eabbad6e541f54a4387e63b95e223f55eb1543b5ce04120f97df78f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-sybil-10.2.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -94447,10 +94448,10 @@
   },
   {
     "name": "python-testfixtures",
-    "version": "12.4.0-1",
+    "version": "12.5.0-1",
     "origin": "artix-world",
-    "sha256": "f0786cee1fc00c706e1a9c0d24d88cced31ae7cd523dfc8e3eb776e0fd6042f3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-testfixtures-12.4.0-1-any.pkg.tar.zst",
+    "sha256": "27b516d1416643cca58f1e89e5b88404b9a67e4e09b54bce3c161fddfb014421",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-testfixtures-12.5.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -94769,10 +94770,10 @@
   },
   {
     "name": "python-tomlkit",
-    "version": "0.15.2-1",
+    "version": "0.15.3-1",
     "origin": "artix-world",
-    "sha256": "17fd89c2af867c8eb3ff4898ad0dee10fdf9923410ddc29cab9935581d979b6f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-tomlkit-0.15.2-1-any.pkg.tar.zst",
+    "sha256": "4b9d66802820efdd0307a05597028efe6ad55a9a31d87bd95b776a5e48174b12",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-tomlkit-0.15.3-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -108860,10 +108861,10 @@
   },
   {
     "name": "runc",
-    "version": "1.5.3-1",
+    "version": "1.6.0-1",
     "origin": "artix-world",
-    "sha256": "e0ca7fe7cd3107d234d1f615b6b048d6ba4ac5a5a8561d61a616f2dbf96547a5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/runc-1.5.3-1-x86_64.pkg.tar.zst",
+    "sha256": "6f8441473a9349f155d1fa0f60a42d837db6936c7e289471f5a33214a77a91f0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/runc-1.6.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "oci-runtime"
     ],
@@ -109663,10 +109664,10 @@
   },
   {
     "name": "sdbus-cpp",
-    "version": "2.3.1-1",
+    "version": "2.4.0-1",
     "origin": "artix-world",
-    "sha256": "9cb6fcfb476cca84257ffd1a7ae623fefb2b401aa029b71fcc86432741c25e1e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdbus-cpp-2.3.1-1-x86_64.pkg.tar.zst",
+    "sha256": "76161e58e1fe48c740813da6fb660bb9dc13d090c40d1ebee7bead90476281dc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdbus-cpp-2.4.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libsdbus-c++.so=2-64"
     ],
@@ -130185,10 +130186,10 @@
   },
   {
     "name": "weechat",
-    "version": "4.10.4-1",
+    "version": "4.10.5-1",
     "origin": "artix-world",
-    "sha256": "c59ffc0169eb4901e5e807b97cfd2e92b45bba66069da2586ef0de071f239f40",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weechat-4.10.4-1-x86_64.pkg.tar.zst",
+    "sha256": "1a07d66f604425344b33f93f7bae3a30b6d5bb31fa8b9794459324cd5542cc06",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weechat-4.10.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",

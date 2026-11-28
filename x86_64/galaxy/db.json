@@ -3613,10 +3613,10 @@
   },
   {
     "name": "dbeaver",
-    "version": "26.2.5.1-1",
+    "version": "26.2.5.2-1",
     "origin": "artix-galaxy",
-    "sha256": "4a776617cb0fb67fed3cfe213f88fd0d7749e093064a503619306d522a751a0d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dbeaver-26.2.5.1-1-x86_64.pkg.tar.zst",
+    "sha256": "630ec8929c2ca57a99689fb467a8ba86d7450408710004644401fdffa3e5973e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dbeaver-26.2.5.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "java-runtime>=21",
@@ -17437,10 +17437,10 @@
   },
   {
     "name": "libtg_owt",
-    "version": "1:r500.d1cf250-1",
+    "version": "1:r513.a9d098a-1",
     "origin": "artix-galaxy",
-    "sha256": "0fa674dae635024f7e5251ad978aa71dad3346732d5a45f5b86fba9bc7836daa",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libtg_owt-1:r500.d1cf250-1-x86_64.pkg.tar.zst",
+    "sha256": "455b8aa11846a6807f584c21441ca6e6083e05626398581f14fc5370801df384",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libtg_owt-1:r513.a9d098a-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libdrm",
@@ -22724,10 +22724,10 @@
   },
   {
     "name": "mpd",
-    "version": "0.24.20-1",
+    "version": "0.25-1",
     "origin": "artix-galaxy",
-    "sha256": "540f81fb77034469b3731aea77424d20020d8b0456f3b16db554016f87feb73b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mpd-0.24.20-1-x86_64.pkg.tar.zst",
+    "sha256": "6416c83515c2991cdf26908d86fe299176a3403bed0f93fcd8775feb9a3c3048",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mpd-0.25-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -22737,7 +22737,6 @@
       "libgcc",
       "libgme",
       "libmad",
-      "libmms",
       "libmodplug",
       "libmpcdec",
       "libnfs",
@@ -26458,10 +26457,10 @@
   },
   {
     "name": "python-xapp",
-    "version": "3.0.5-1",
+    "version": "3.0.6-1",
     "origin": "artix-galaxy",
-    "sha256": "bd1c5e9a237cf22e1f62635e51a0964105f80f1f54af4517caf27fc9ceb711f1",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-xapp-3.0.5-1-any.pkg.tar.zst",
+    "sha256": "4194802afeccf0926aa659f68f50d86c08c4e32cbdf3af65c53500287ea03500",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-xapp-3.0.6-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -29424,14 +29423,13 @@
   },
   {
     "name": "telegram-desktop",
-    "version": "7.4.4-2",
+    "version": "7.4.7-1",
     "origin": "artix-galaxy",
-    "sha256": "8323a1fe66a758d770c866824e80dbdaea0844c5a9253866b80be8c78e1b73b1",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/telegram-desktop-7.4.4-2-x86_64.pkg.tar.zst",
+    "sha256": "a4a78bdf2cb28353bdf3ae2e95383b4250d49c6eaa80ec0d4eaf13c52bb8c1f6",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/telegram-desktop-7.4.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "abseil-cpp",
-      "ada",
       "cairo",
       "ffmpeg",
       "fontconfig",
@@ -29441,6 +29439,7 @@
       "hunspell",
       "kcoreaddons",
       "libavif",
+      "libdispatch",
       "libfido2",
       "libgcc",
       "libheif",
@@ -29467,6 +29466,7 @@
       "opus",
       "pango",
       "pipewire",
+      "qrcodegencpp-cmake",
       "qt6-base",
       "qt6-declarative",
       "qt6-imageformats",
@@ -29474,12 +29474,14 @@
       "qt6-wayland",
       "rnnoise",
       "tlottie",
+      "ttf-opensans",
       "xxhash",
       "zlib"
     ],
     "optdepends": [
-      "geoclue: geoinformation support",
       "crow-translate: translation provider",
+      "enchant: system spellcheck dictionaries support",
+      "geoclue: geoinformation support",
       "webkit2gtk-4.1: embedded browser features provided by webkit2gtk-4.1 (gtk3)",
       "webkitgtk-6.0: embedded browser features provided by webkitgtk-6.0 (gtk4)",
       "xdg-desktop-portal: desktop integration"
