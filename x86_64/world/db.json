@@ -26999,12 +26999,12 @@
   },
   {
     "name": "hashcat",
-    "version": "1:8.0.0-1",
+    "version": "1:8.1.0-1",
     "origin": "artix-world",
-    "sha256": "18fccbcf7fa54a6a95698fca9d90561f92f0655a237de266c05215a89a85a915",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hashcat-1:8.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "9037cdd4a6574384e5faddca6390690f05bd79963c4f0f52b72306efa15bf06e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hashcat-1:8.1.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libhashcat.so=8-64"
+      "libhashcat.so=8.1-64"
     ],
     "depends": [
       "clang-libs",
@@ -49342,10 +49342,10 @@
   },
   {
     "name": "libtorrent-rasterbar",
-    "version": "1:2.1.2-2.1",
+    "version": "1:2.1.3-1",
     "origin": "artix-world",
-    "sha256": "20edde885ad49bde9392b8bba8d3f42ce41e3d088f4ecb9188f38ed71d686dd3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-rasterbar-1:2.1.2-2.1-x86_64.pkg.tar.zst",
+    "sha256": "a527af7854bcb4cdf51207d1389379e6304c5cddf9b75ab966c44ef5b2645a1c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-rasterbar-1:2.1.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
