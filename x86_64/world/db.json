@@ -215,10 +215,10 @@
   },
   {
     "name": "accerciser",
-    "version": "3.48.0-5",
+    "version": "3.50.0-1",
     "origin": "artix-world",
-    "sha256": "88d38487fc2599f90e2e460e5e9ef814ecfbddb2609fd9a62e6f6710eb5c6d7e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/accerciser-3.48.0-5-any.pkg.tar.zst",
+    "sha256": "5c7d02482519022793dbf7449d24222c208a9f1bdef28844e3d78cf1e0c8bfcd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/accerciser-3.50.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -17855,10 +17855,10 @@
   },
   {
     "name": "freetds",
-    "version": "1.5.22-1",
+    "version": "1.6-1",
     "origin": "artix-world",
-    "sha256": "46832247fb9faee061ce7432031db94126eef17972c89206a4ae3d4031ac9f42",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freetds-1.5.22-1-x86_64.pkg.tar.zst",
+    "sha256": "11ebe8dbb16e52d4d156c4a66145269a4a2859f0c5c551d93c1d0d2e9513d593",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freetds-1.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -28866,10 +28866,10 @@
   },
   {
     "name": "hyprlauncher",
-    "version": "0.1.7-3",
+    "version": "0.1.7-4",
     "origin": "artix-world",
-    "sha256": "68e238d80f11bf71706a572e9578968b16d445aaa6bd00736094a9f7c0770b70",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlauncher-0.1.7-3-x86_64.pkg.tar.zst",
+    "sha256": "4ec0cbf2dadc5f440bc0b9d6a7dac378c554c81c95515d784bd4d597b843014c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlauncher-0.1.7-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fontconfig",
@@ -28889,7 +28889,7 @@
       "libstdc++",
       "libstdc++.so=6-64",
       "hyprtoolkit",
-      "libhyprtoolkit.so=6-64",
+      "libhyprtoolkit.so=7-64",
       "wayland",
       "wl-clipboard"
     ],
@@ -29034,17 +29034,17 @@
   },
   {
     "name": "hyprpwcenter",
-    "version": "0.1.2-11",
+    "version": "0.1.2-12",
     "origin": "artix-world",
-    "sha256": "13ead791eaf0670e0c5a4083f579baf72e3b2df74a7ce9d537dc4e42e801027c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpwcenter-0.1.2-11-x86_64.pkg.tar.zst",
+    "sha256": "cecd708e57a8058584b809d0e148d2e95f15c74bc4fd206ed05ba59bb6371efe",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpwcenter-0.1.2-12-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
       "libstdc++",
       "glibc",
       "hyprtoolkit",
-      "libhyprtoolkit.so=6-64",
+      "libhyprtoolkit.so=7-64",
       "hyprutils",
       "libhyprutils.so=13-64",
       "libdrm",
@@ -64087,17 +64087,25 @@
   },
   {
     "name": "pdal",
-    "version": "2.10.1-2",
+    "version": "2.10.2-1",
     "origin": "artix-world",
-    "sha256": "acefe1719fc43eb5d7839cf26091168479724af4a648dfa8307f7dee896000b8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pdal-2.10.1-2-x86_64.pkg.tar.zst",
+    "sha256": "74f5eb03bd2928a5df65c5a58ff7430dc877672ed0641e88c72f446c3fd576c9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pdal-2.10.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "pdal"
     ],
     "depends": [
       "gdal",
       "libgeotiff",
-      "jsoncpp"
+      "jsoncpp",
+      "proj",
+      "glibc",
+      "curl",
+      "libstdc++",
+      "zlib",
+      "openssl",
+      "libxml2",
+      "libgcc"
     ],
     "optdepends": [
       "python-numpy: for the Python plugin",
@@ -67414,10 +67422,10 @@
   },
   {
     "name": "perl-pdf-api2",
-    "version": "2.048-1",
+    "version": "2.049-1",
     "origin": "artix-world",
-    "sha256": "f81d3868f9172924c24b7e6e367f79ba47db4d0e47bba2b5e2a73cbcd96db990",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-pdf-api2-2.048-1-any.pkg.tar.zst",
+    "sha256": "09319895303e524849267f34a476f2eff4b54223fea94d27b108894738404e70",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-pdf-api2-2.049-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl",
@@ -68838,10 +68846,10 @@
   },
   {
     "name": "perl-xml-parser",
-    "version": "2.59-2",
+    "version": "2.61-1",
     "origin": "artix-world",
-    "sha256": "81ae98f3a7aa5feee04000c6504677e8bdf81830685ff9cc05f828f34715cd3a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-xml-parser-2.59-2-x86_64.pkg.tar.zst",
+    "sha256": "45e816b3ec36d59f411ea7939b892a4554ba74322969afeabb2f13e12bbe47d4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-xml-parser-2.61-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl-file-sharedir",
@@ -71853,10 +71861,10 @@
   },
   {
     "name": "pnpm",
-    "version": "12.23.0-1",
+    "version": "12.24.0-1",
     "origin": "artix-world",
-    "sha256": "484be80f684859e30a25fbd46ea5081092cb915d41e981570303a4da70ca5861",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pnpm-12.23.0-1-x86_64.pkg.tar.zst",
+    "sha256": "2a0e6fc4973b22ddebc6ede0e777859a6b0d64a9a3748b4a6159a1831be3edef",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pnpm-12.24.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "sh",
@@ -74044,17 +74052,17 @@
   },
   {
     "name": "pstoedit",
-    "version": "4.3-2",
+    "version": "4.4-1",
     "origin": "artix-world",
-    "sha256": "77e91b1bed75b37042a1402e3bdf88b7bc0d89dfcade9e998e7826604cdf07dd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pstoedit-4.3-2-x86_64.pkg.tar.zst",
+    "sha256": "3b28f94991e17eab04fd921f0952d3ea75673f36301c73060f6d214d84dabe30",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pstoedit-4.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
+      "gd",
       "glibc",
+      "imagemagick",
       "libgcc",
       "libstdc++",
-      "gd",
-      "imagemagick",
       "plotutils"
     ],
     "optdepends": [],
@@ -101205,10 +101213,10 @@
   },
   {
     "name": "quill",
-    "version": "13.1.0-1",
+    "version": "14.0.0-1",
     "origin": "artix-world",
-    "sha256": "8342df8e013668d970a1955a0325238a73cecad78c6d3e92fd78f23d44089dbd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/quill-13.1.0-1-any.pkg.tar.zst",
+    "sha256": "6eda6ba8430e38b2f476818496b204adaeec5cf85758a15cc80b2d07e324e33d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/quill-14.0.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -104733,10 +104741,10 @@
   },
   {
     "name": "ruby-cucumber-html-formatter",
-    "version": "24.4.0-1",
+    "version": "25.0.0-1",
     "origin": "artix-world",
-    "sha256": "175ab8d59ba550ad93e62b601c1594164c3107df2340fe891bd3851b00e09061",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-cucumber-html-formatter-24.4.0-1-any.pkg.tar.zst",
+    "sha256": "e0e1342247831e3c2ed0623bc89e9a23ae01eaa883620fa25cdddbcedefac785",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-cucumber-html-formatter-25.0.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -105564,16 +105572,16 @@
   },
   {
     "name": "ruby-lemon",
-    "version": "0.9.3-1",
+    "version": "0.9.4-1",
     "origin": "artix-world",
-    "sha256": "c7184789af415e68902a2d24a1dbb7d9cc0b86d94a7c06bc9744b42ad7f87346",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-lemon-0.9.3-1-any.pkg.tar.zst",
+    "sha256": "cf7bb9413e0e83981df790271bb9dfc11a8a28d87c637eed04485f6de9d28f8c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-lemon-0.9.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
       "ruby-ae",
       "ruby-ansi",
-      "ruby-rubytest-cli"
+      "ruby-rubytest"
     ],
     "optdepends": [],
     "conflicts": []
@@ -106930,10 +106938,10 @@
   },
   {
     "name": "ruby-qed",
-    "version": "3.0.1-1",
+    "version": "3.0.2-1",
     "origin": "artix-world",
-    "sha256": "32757a50690a34e081762e8ff96fe42a981ee42236744f58990241287e58e201",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-qed-3.0.1-1-any.pkg.tar.zst",
+    "sha256": "30e25cf5e9a9d3b1cccc9d607f1c5469d99052a228a56c72f3d68d98ca061ae9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-qed-3.0.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -107668,17 +107676,19 @@
   },
   {
     "name": "ruby-rubytest",
-    "version": "0.9.0-1",
+    "version": "0.10.0-1",
     "origin": "artix-world",
-    "sha256": "8b38b7760bd8362f5b4b0795331d4ab410ae5cf57531ed3661f88b36f2e772fb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rubytest-0.9.0-1-any.pkg.tar.zst",
+    "sha256": "ece7375ccbc37d153f0be8d047eb3402ccb2edac47ca878b1af1b889b544fa2f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rubytest-0.10.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
       "ruby-ansi"
     ],
     "optdepends": [],
-    "conflicts": []
+    "conflicts": [
+      "ruby-rubytest-cli"
+    ]
   },
   {
     "name": "ruby-rubytest-cli",
