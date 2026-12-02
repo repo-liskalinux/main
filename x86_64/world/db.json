@@ -437,10 +437,10 @@
   },
   {
     "name": "acpid-s6",
-    "version": "20260512-1",
+    "version": "20261201-1",
     "origin": "artix-world",
-    "sha256": "5a6b3216804112bc5a8c29126ade2fa0d78178eb8b50b17dce528ca2ba4f5d2a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/acpid-s6-20260512-1-any.pkg.tar.zst",
+    "sha256": "d30b049b7e843abe5b79c46c732848fa825d94d323c057f32697f408a095e871",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/acpid-s6-20261201-1-any.pkg.tar.zst",
     "provides": [
       "init-acpid"
     ],
@@ -45270,10 +45270,10 @@
   },
   {
     "name": "libindi",
-    "version": "2.2.5-1",
+    "version": "2.2.6-1",
     "origin": "artix-world",
-    "sha256": "b73cf2c7fab656bb33f9e3a99b8d0fc0037860c17447c38790758cfbe8028dc8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libindi-2.2.5-1-x86_64.pkg.tar.zst",
+    "sha256": "e986c17ad274e3eac583806dbad54c42c90d4f725c8788346e8f812ff94378c0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libindi-2.2.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cblas",
@@ -49724,12 +49724,12 @@
   },
   {
     "name": "libvirt",
-    "version": "1:12.9.0-1",
+    "version": "1:12.10.0-1",
     "origin": "artix-world",
-    "sha256": "66eaedd2b633149eabf0327a12ab076d42b1c90e2dc4ac885424ba43bd0b0be4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-1:12.9.0-1-x86_64.pkg.tar.zst",
+    "sha256": "8d5263cc672c7da928f0616adcc759505b9802d7242ad2344dca2dc963f6bba4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-1:12.10.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libvirt=12.9.0",
+      "libvirt=12.10.0",
       "libvirt.so=0-64",
       "libvirt-admin.so=0-64",
       "libvirt-lxc.so=0-64",
@@ -49889,13 +49889,13 @@
   },
   {
     "name": "libvirt-storage-gluster",
-    "version": "1:12.9.0-1",
+    "version": "1:12.10.0-1",
     "origin": "artix-world",
-    "sha256": "de09fbcac2e97c510e0662358474f32faa3ac3cefc35761ee7d760619156ea3b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-storage-gluster-1:12.9.0-1-x86_64.pkg.tar.zst",
+    "sha256": "83cb8ab7aa0c9de7b19acf2f6f35c21ec697f5dac0053258966fcc10323a56e9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-storage-gluster-1:12.10.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libvirt=12.9.0",
+      "libvirt=12.10.0",
       "libgcc",
       "glib2",
       "glibc",
@@ -49906,13 +49906,13 @@
   },
   {
     "name": "libvirt-storage-iscsi-direct",
-    "version": "1:12.9.0-1",
+    "version": "1:12.10.0-1",
     "origin": "artix-world",
-    "sha256": "0136755e5085169761101f1c7adf8bdee81df78503fa27f24bf97d34939000ff",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-storage-iscsi-direct-1:12.9.0-1-x86_64.pkg.tar.zst",
+    "sha256": "506a067b32fc4ab5e282f268070abd4e2b62f96135f85c86643c5b51ae0bfc52",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvirt-storage-iscsi-direct-1:12.10.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libvirt=12.9.0",
+      "libvirt=12.10.0",
       "libgcc",
       "glib2",
       "glibc",
@@ -55239,10 +55239,10 @@
   },
   {
     "name": "mbedtls3",
-    "version": "3.6.7-1",
+    "version": "3.6.8-1",
     "origin": "artix-world",
-    "sha256": "9293dcb9d925f2fe5674f1990f02d5ecd029d8d41516bf284f2a50d27cdafcf1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mbedtls3-3.6.7-1-x86_64.pkg.tar.zst",
+    "sha256": "cb6139af1bd87c148526de2b629caa9e4f06f6bc01cf01d68dd099ccab765354",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mbedtls3-3.6.8-1-x86_64.pkg.tar.zst",
     "provides": [
       "libmbedcrypto.so=16-64",
       "libmbedtls.so=21-64",
@@ -57889,10 +57889,10 @@
   },
   {
     "name": "mutter",
-    "version": "51.1-1",
+    "version": "51.2-1",
     "origin": "artix-world",
-    "sha256": "6f29a8f7b022bcf6206324882657b0e2db49d7280afcf4b3b87a09834cb47fbf",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-51.1-1-x86_64.pkg.tar.zst",
+    "sha256": "1111a08ed0d1a0e49b52e62840da98e2a579e7140d702e7c1655978bf7636a38",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-51.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "libmutter-51.so=0-64"
     ],
@@ -57962,10 +57962,10 @@
   },
   {
     "name": "mutter-devkit",
-    "version": "51.1-1",
+    "version": "51.2-1",
     "origin": "artix-world",
-    "sha256": "199e6cfe8424ae8ee4fc46dd17e6f46f1c1053ff78f7639e128701f9c1043ca6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-devkit-51.1-1-x86_64.pkg.tar.zst",
+    "sha256": "dc24362244c8279a9eacc461e835f45a3d5a17363c2f790a20a6246f70231515",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-devkit-51.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -70003,10 +70003,10 @@
   },
   {
     "name": "picard",
-    "version": "3.0.5-1",
+    "version": "3.0.6-1",
     "origin": "artix-world",
-    "sha256": "c206270f696a125e99bb9617b4d241cb62469d46c653586fe66f5f20105cad6d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/picard-3.0.5-1-x86_64.pkg.tar.zst",
+    "sha256": "7522bbe053be2d4bd8675ed1257d6298097e0fbba77896874a2f1baab71c53c8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/picard-3.0.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -110133,10 +110133,10 @@
   },
   {
     "name": "sdl3",
-    "version": "3.4.20-2",
+    "version": "3.4.22-1",
     "origin": "artix-world",
-    "sha256": "16756a5140d0146b043d433e46edbe85bff91bc02e564bfb8534f3835cbf66ed",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdl3-3.4.20-2-x86_64.pkg.tar.zst",
+    "sha256": "9e15712741792795fedbd60231a7f8a47fe69b501a4d81eaa9ef806585ce1767",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdl3-3.4.22-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -130986,14 +130986,14 @@
   },
   {
     "name": "woff2",
-    "version": "1.0.2-7",
+    "version": "1.0.3-1",
     "origin": "artix-world",
-    "sha256": "cde8c743e20dca7cf1bbdd49fdd376c6d08cb27474763c601d8fa7ec9786b7fc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/woff2-1.0.2-7-x86_64.pkg.tar.zst",
+    "sha256": "7890c7278f2e409d57a9b6d67cb8b7ac78c7087cd5f4cca981bfc08b7fc9ca87",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/woff2-1.0.3-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libwoff2common.so=1.0.2-64",
-      "libwoff2dec.so=1.0.2-64",
-      "libwoff2enc.so=1.0.2-64"
+      "libwoff2common.so=1.0.3-64",
+      "libwoff2dec.so=1.0.3-64",
+      "libwoff2enc.so=1.0.3-64"
     ],
     "depends": [
       "brotli",
@@ -131043,10 +131043,10 @@
   },
   {
     "name": "wpewebkit",
-    "version": "2.54.3-1",
+    "version": "2.54.4-1",
     "origin": "artix-world",
-    "sha256": "a97451c693a43374df4d774265758b4cbfb867c522c2c653150e1530d4cba240",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.3-1-x86_64.pkg.tar.zst",
+    "sha256": "d0a3ec9858f8b4fd563d41d12a4bfba2b2f61c22d678b0d387b63098c6fd6051",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "libWPEWebKit-2.0.so=1-64"
     ],
