@@ -10179,10 +10179,10 @@
   },
   {
     "name": "curl-impersonate",
-    "version": "2.2.2-1",
+    "version": "2.3.3-1",
     "origin": "artix-world",
-    "sha256": "190553269554f64e3f41c5067cac01923a5225d4741d7c02160391d15c24ac78",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/curl-impersonate-2.2.2-1-x86_64.pkg.tar.zst",
+    "sha256": "e0b16e19c484c1307b821d65740bdd030ef4b1d90c9536ee1ac625658338cec2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/curl-impersonate-2.3.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -11288,6 +11288,24 @@
       "openresolv: resolvconf support"
     ],
     "conflicts": []
+  },
+  {
+    "name": "dhcpcd-openrc",
+    "version": "20210505-1",
+    "origin": "artix-world",
+    "sha256": "d0cbe0b39686b506fdd0a56cddacffab45abffccfe7d3cf8738a698b8c5e1864",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dhcpcd-openrc-20210505-1-any.pkg.tar.zst",
+    "provides": [
+      "init-dhcpcd"
+    ],
+    "depends": [
+      "openrc",
+      "dhcpcd"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-dhcpcd"
+    ]
   },
   {
     "name": "dht",
@@ -20904,10 +20922,10 @@
   },
   {
     "name": "gnome-boxes",
-    "version": "50.1-1",
+    "version": "50.1-2",
     "origin": "artix-world",
-    "sha256": "10ec6729f88aa6186223edb8cab2b9fc9741896bcc5e497cb1f2b3f78a783720",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.1-1-x86_64.pkg.tar.zst",
+    "sha256": "c219a64993591a70499a4682d08e97e2708c5b7b4abc91d870f91291703ca847",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.1-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -25735,10 +25753,10 @@
   },
   {
     "name": "gtk-vnc",
-    "version": "1.6.0-1",
+    "version": "1.6.1-1",
     "origin": "artix-world",
-    "sha256": "5ef87d7f05c1b1c65b422b1474afa3ed7de5b7ce034aac1d9dac4ef4957d26f6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gtk-vnc-1.6.0-1-x86_64.pkg.tar.zst",
+    "sha256": "3edc0dd7dca0ce039d81f4843ef45e16e42689649af74278d2fbf1b382224361",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gtk-vnc-1.6.1-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgtk-vnc-2.0.so=0-64",
       "libgvnc-1.0.so=0-64",
@@ -27338,12 +27356,12 @@
   },
   {
     "name": "hip-runtime-amd",
-    "version": "10.1-2",
+    "version": "10.2-1",
     "origin": "artix-world",
-    "sha256": "df9adac353a64352b5f7dcfe2260ab7b775bbfeb7211e933bf3376317b450056",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hip-runtime-amd-10.1-2-x86_64.pkg.tar.zst",
+    "sha256": "0117c7609f065e77349aabf705a22ab0bb9edde2589e7630f1411adad903fac5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hip-runtime-amd-10.2-1-x86_64.pkg.tar.zst",
     "provides": [
-      "hip=10.1"
+      "hip=10.2"
     ],
     "depends": [
       "rocm-core",
@@ -27367,10 +27385,10 @@
   },
   {
     "name": "hip-runtime-nvidia",
-    "version": "10.1-2",
+    "version": "10.2-1",
     "origin": "artix-world",
-    "sha256": "f1e9e05a50d3e3dacacc4f8a41d0fb4a54ed9cf9b74eb398c60aa0463384ac8b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hip-runtime-nvidia-10.1-2-x86_64.pkg.tar.zst",
+    "sha256": "6c52d895df03d2da1912f324503cd0fcfdfcca0e43582b5b2ccdc6afa7f81d6c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hip-runtime-nvidia-10.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cuda"
@@ -32403,10 +32421,10 @@
   },
   {
     "name": "jujutsu",
-    "version": "0.47.1-1",
+    "version": "0.48.0-1",
     "origin": "artix-world",
-    "sha256": "81802c4ea2da0734446cb37a3abe1f98fd0ab1723046ac2a0f671bcd54c6dd08",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jujutsu-0.47.1-1-x86_64.pkg.tar.zst",
+    "sha256": "9ed55c486bdb6bbcf9694e6ea38959bd68b2863bb01271a2ef84b89f5fe41d74",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jujutsu-0.48.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -32672,10 +32690,10 @@
   },
   {
     "name": "jupyterlab",
-    "version": "4.6.6-1",
+    "version": "4.6.7-1",
     "origin": "artix-world",
-    "sha256": "98c81204ebc31583b14b8e244ee7ff301ebcc30a8efda137ec51f500103e772a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jupyterlab-4.6.6-1-any.pkg.tar.zst",
+    "sha256": "eccca11b79efe6c9b80e925bbc3408502515bc4624b740d106dc5de6f9c2d33e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jupyterlab-4.6.7-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "jupyter-notebook-shim",
@@ -35712,10 +35730,10 @@
   },
   {
     "name": "keepassxc",
-    "version": "2.8.0-5",
+    "version": "2.8.0-6",
     "origin": "artix-world",
-    "sha256": "14549280c971366a7dce6e56d8ff3404618b2389ebadd90efdc97f7ebd606917",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/keepassxc-2.8.0-5-x86_64.pkg.tar.zst",
+    "sha256": "6f1250bd87ed23a62d8536a7501375480933180da9330561246d28acd762e755",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/keepassxc-2.8.0-6-x86_64.pkg.tar.zst",
     "provides": [
       "org.freedesktop.secrets"
     ],
@@ -43305,10 +43323,10 @@
   },
   {
     "name": "libdex",
-    "version": "1.2.0-1",
+    "version": "1.2.1-1",
     "origin": "artix-world",
-    "sha256": "5baca21111ac0d094a52a3dee93d08dbcefb1c80a3d034fd91773e6f55315fdb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libdex-1.2.0-1-x86_64.pkg.tar.zst",
+    "sha256": "ceb4addd73aa5341d57e60cecfdf098cb7ca0b3abcb76c71985818fc2a63da6e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libdex-1.2.1-1-x86_64.pkg.tar.zst",
     "provides": [
       "libdex-1.so=1-64"
     ],
@@ -69526,10 +69544,10 @@
   },
   {
     "name": "php-legacy-mongodb",
-    "version": "2.5.8-1",
+    "version": "2.5.9-1",
     "origin": "artix-world",
-    "sha256": "86327fcafb69c922db40b8eaedadd520d145a241e8a632a9bdace952642350cb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-legacy-mongodb-2.5.8-1-x86_64.pkg.tar.zst",
+    "sha256": "32ffa60b9c5158d59bdae869f07d4d7f7e99ec603970e7ad88af2774bca7b627",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-legacy-mongodb-2.5.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "php-legacy"
@@ -69732,10 +69750,10 @@
   },
   {
     "name": "php-mongodb",
-    "version": "2.5.8-1",
+    "version": "2.5.9-1",
     "origin": "artix-world",
-    "sha256": "991c206793a46a6071267c28f37282bda1d15978b8c2b8036cb44e784fa3528a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-mongodb-2.5.8-1-x86_64.pkg.tar.zst",
+    "sha256": "6107545bbf2b07f7f3f4d95dec28f9593a94aa69d61e5c558e9dbc0b06a4fe46",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-mongodb-2.5.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "php"
@@ -74517,10 +74535,10 @@
   },
   {
     "name": "pypy3",
-    "version": "8.0.1-2",
+    "version": "8.1.1-1",
     "origin": "artix-world",
-    "sha256": "33192a8cdb1ef435da3874a5cba31f4c485345a7f37b4f6c2eca220037eacf13",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pypy3-8.0.1-2-x86_64.pkg.tar.zst",
+    "sha256": "998e15606f8e15fe57a2e208e60168b066c3f6c10f001299f4d4ff22ea121c14",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pypy3-8.1.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "expat",
@@ -77915,14 +77933,14 @@
   },
   {
     "name": "python-curl_cffi",
-    "version": "0.16.3-1",
+    "version": "0.17.0-1",
     "origin": "artix-world",
-    "sha256": "92545692a751bc9ded88275d098f6240b487d8db4dc752719d9e64ceeaff91e4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-curl_cffi-0.16.3-1-x86_64.pkg.tar.zst",
+    "sha256": "673ccda1a1d5acc1527b230451d1408259259e7313981317abcabea47d38161e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-curl_cffi-0.17.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "curl-impersonate=2.2.2",
+      "curl-impersonate=2.3.3",
       "python",
       "python-certifi",
       "python-cffi",
@@ -81920,10 +81938,10 @@
   },
   {
     "name": "python-idna",
-    "version": "3.20-1",
+    "version": "3.21-1",
     "origin": "artix-world",
-    "sha256": "4aa187c6e40ea7fcf637ebc81e8bb1926de17aff09068b5b41ace05de93cf4cf",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-idna-3.20-1-any.pkg.tar.zst",
+    "sha256": "99044175e67e1d021bf2c53f6955d6259a2382b10476f3b35d27a78a939ee1ea",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-idna-3.21-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -89229,10 +89247,10 @@
   },
   {
     "name": "python-pyotp",
-    "version": "2.12.3-1",
+    "version": "2.12.4-1",
     "origin": "artix-world",
-    "sha256": "90c79a1f2cfcb2064d84fdea11df17b378f1f9efc4cce7adc275c1d3fb17c4de",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyotp-2.12.3-1-any.pkg.tar.zst",
+    "sha256": "8b6591f93d4038a78a52c5f048233cf28c3d208307444415f67f661586c53c87",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyotp-2.12.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -91546,10 +91564,10 @@
   },
   {
     "name": "python-regex",
-    "version": "2026.11.30-1",
+    "version": "2026.12.2-1",
     "origin": "artix-world",
-    "sha256": "a88843b07f43b9cec9987f533d4e0b0835b9903594b33aa62461a4da91a4d4b3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-regex-2026.11.30-1-x86_64.pkg.tar.zst",
+    "sha256": "b9947d94f3862b3bd018fa50af0b3c262a89cd0dae9ebd95166090ccc9e4ea3c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-regex-2026.12.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -92738,10 +92756,10 @@
   },
   {
     "name": "python-shtab",
-    "version": "1.14.0-1",
+    "version": "1.14.1-1",
     "origin": "artix-world",
-    "sha256": "81fc0245f4dafae1ef1f4ddeabc67a5ed361baef19157bc90f1cdb54f59e7fa0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-shtab-1.14.0-1-any.pkg.tar.zst",
+    "sha256": "134857f8f80ac6f3d9fffb7807adb1d607caea5533147640f3b38da7775c3d65",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-shtab-1.14.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -96109,10 +96127,10 @@
   },
   {
     "name": "python-wcwidth",
-    "version": "0.9.5-1",
+    "version": "0.9.6-1",
     "origin": "artix-world",
-    "sha256": "abe52c3fee01b44d14061cd88937a346c2cef54d129554034b572b473982ab4a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-wcwidth-0.9.5-1-x86_64.pkg.tar.zst",
+    "sha256": "300d94b38f023107bb5fc243f32ef07a196fb93d3c4140fe1437f02b20b182ae",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-wcwidth-0.9.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -103003,10 +103021,10 @@
   },
   {
     "name": "rocm-toolchain",
-    "version": "0.5.0-1",
+    "version": "0.6.0-1",
     "origin": "artix-world",
-    "sha256": "fcecc00f5b8944f30b87d0b8ebfd9831d37aebdbff70374f43fb1e124cdd0620",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocm-toolchain-0.5.0-1-any.pkg.tar.zst",
+    "sha256": "728d9a305604279fba440b75f39ec6ea67693c76d40e2cdfd2bf4f54ef8a9e40",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocm-toolchain-0.6.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash"
@@ -103048,10 +103066,10 @@
   },
   {
     "name": "rocprofiler-register",
-    "version": "10.1-1",
+    "version": "10.2-1",
     "origin": "artix-world",
-    "sha256": "590f19a66624ee7c8ac5eb8adc506b34d6036b6e9d3f684973d927cdc1a6f909",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocprofiler-register-10.1-1-x86_64.pkg.tar.zst",
+    "sha256": "f41f23b55ad9c3fd067e26bf91189664655f2933405aac7bd84f7e7c34b6a13a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocprofiler-register-10.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "rocm-core",
@@ -125964,10 +125982,10 @@
   },
   {
     "name": "v2ray-domain-list-community",
-    "version": "20261202092231-1",
+    "version": "20261203122625-1",
     "origin": "artix-world",
-    "sha256": "76a536cd5277e9114bdb43b107dbcd73ee2d9c2f0b7c579e4c5fa53782a70f93",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/v2ray-domain-list-community-20261202092231-1-any.pkg.tar.zst",
+    "sha256": "7723624ba837b4240dd5d2e816ce643a8a48103bfab0accbc5a35fe3a7f31d63",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/v2ray-domain-list-community-20261203122625-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],

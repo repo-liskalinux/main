@@ -1074,24 +1074,6 @@
     ]
   },
   {
-    "name": "dhcpcd-openrc",
-    "version": "20210505-1",
-    "origin": "artix-system",
-    "sha256": "d0cbe0b39686b506fdd0a56cddacffab45abffccfe7d3cf8738a698b8c5e1864",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/dhcpcd-openrc-20210505-1-any.pkg.tar.zst",
-    "provides": [
-      "init-dhcpcd"
-    ],
-    "depends": [
-      "openrc",
-      "dhcpcd"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "init-dhcpcd"
-    ]
-  },
-  {
     "name": "dhcpcd-runit",
     "version": "20200620-2",
     "origin": "artix-system",
