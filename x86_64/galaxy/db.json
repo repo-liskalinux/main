@@ -10285,6 +10285,44 @@
     "conflicts": []
   },
   {
+    "name": "hplip",
+    "version": "2:3.26.6-2",
+    "origin": "artix-galaxy",
+    "sha256": "e56a4560432934752b4b579366079dfbec17a648d997afd673543e91554c4972",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/hplip-2:3.26.6-2-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "python-dbus",
+      "python-distro",
+      "ghostscript",
+      "net-snmp",
+      "foomatic-db-engine",
+      "python-gobject",
+      "libjpeg-turbo",
+      "dbus",
+      "libstdc++",
+      "libgcc",
+      "avahi",
+      "python",
+      "xdg-utils",
+      "zlib",
+      "libcups",
+      "glibc",
+      "sh"
+    ],
+    "optdepends": [
+      "cups: for printing support",
+      "sane: for scanner support",
+      "python-pillow: for commandline scanning support",
+      "python-reportlab: for pdf output in hp-scan",
+      "rpcbind: for network support",
+      "python-pyqt5: for running GUI and hp-toolbox",
+      "libusb: for advanced usb support",
+      "wget: for network support"
+    ],
+    "conflicts": []
+  },
+  {
     "name": "hsetroot",
     "version": "1.0.5-2",
     "origin": "artix-galaxy",
@@ -11272,10 +11310,10 @@
   },
   {
     "name": "lact-dinit",
-    "version": "20260429-1",
+    "version": "20261203-1",
     "origin": "artix-galaxy",
-    "sha256": "3ff4728f27f80094cd233a35d1c7120a7e8dfd0d046c63a87c708e9e99a10520",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-dinit-20260429-1-any.pkg.tar.zst",
+    "sha256": "6b199f3509d7217821de59756ed65e49594f6cf491dbd67fca92942408c6bb22",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-dinit-20261203-1-any.pkg.tar.zst",
     "provides": [
       "init-lact"
     ],
@@ -11315,10 +11353,10 @@
   },
   {
     "name": "lact-openrc",
-    "version": "20260825-1",
+    "version": "20261203-2",
     "origin": "artix-galaxy",
-    "sha256": "5842c3d138afb58c9451fa18ff52a099c230b004ac80c800e2e569f461ec60ce",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-openrc-20260825-1-any.pkg.tar.zst",
+    "sha256": "3ec87068cce2823e763d53e9258ba5256f9d1df9909bb984bad037982fe54b58",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-openrc-20261203-2-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lact",
@@ -22724,10 +22762,10 @@
   },
   {
     "name": "mpd",
-    "version": "0.25-1",
+    "version": "0.25.1-1",
     "origin": "artix-galaxy",
-    "sha256": "6416c83515c2991cdf26908d86fe299176a3403bed0f93fcd8775feb9a3c3048",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mpd-0.25-1-x86_64.pkg.tar.zst",
+    "sha256": "56c18b9a316575d1f7625748ddfe615ec1bb3c3e952b213ec036226e8a67c0f2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mpd-0.25.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -26612,10 +26650,10 @@
   },
   {
     "name": "qbittorrent-openrc",
-    "version": "20260823-1.2",
+    "version": "20261203-1",
     "origin": "artix-galaxy",
-    "sha256": "9c33787810832330892f4d45bb8b48f7c2e581361fa7bbc1e80c1a9619d3780a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/qbittorrent-openrc-20260823-1.2-any.pkg.tar.zst",
+    "sha256": "a7d5d377b8b45e8038a5e81f0196d04ecd9e10bba17ce5b6abda958bf5821bfa",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/qbittorrent-openrc-20261203-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "qbittorrent-nox",
@@ -28723,10 +28761,10 @@
   },
   {
     "name": "signal-desktop",
-    "version": "8.36.0-1",
+    "version": "8.37.0-1",
     "origin": "artix-galaxy",
-    "sha256": "799f6f1b40fb10a806367b1bb18261cd29b4c454a4af6c51871bc1c667ed9165",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/signal-desktop-8.36.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d5dc0464403ba8b00d3f517446ebb54d584efeffcdd809ad40aca6930ecfe596",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/signal-desktop-8.37.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
@@ -30762,10 +30800,10 @@
   },
   {
     "name": "tlottie",
-    "version": "1.0.6-1",
+    "version": "1.0.7-1",
     "origin": "artix-galaxy",
-    "sha256": "cd881acf29ba0237f2031877d615ceaee5005732191821fd781e0862e694944f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/tlottie-1.0.6-1-x86_64.pkg.tar.zst",
+    "sha256": "065aeba9629d62a472e90baea28bc45c912b7bc358c483ba66aa8bf076650e0b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/tlottie-1.0.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -34278,10 +34316,10 @@
   },
   {
     "name": "zed",
-    "version": "1.30.2-1",
+    "version": "1.31.0-1",
     "origin": "artix-galaxy",
-    "sha256": "6b43c6f9265bd56531f63534338e8e0313e5df624cbbf25831a58b5450f82ba3",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/zed-1.30.2-1-x86_64.pkg.tar.zst",
+    "sha256": "058412be4ca19980722ef02f7da05ddccb94e676a00e531d63e0a466333450a5",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/zed-1.31.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
