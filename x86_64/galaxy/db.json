@@ -22335,10 +22335,10 @@
   },
   {
     "name": "moksha-theme-arc-dark",
-    "version": "0.8.14-2",
+    "version": "0.8.14.r0.gc794f70-1",
     "origin": "artix-galaxy",
-    "sha256": "08248a45f8631a6f71eae06b7f8f1f374c903960aa23cfaf36a13dc86e7eb429",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/moksha-theme-arc-dark-0.8.14-2-any.pkg.tar.zst",
+    "sha256": "e9f62dbe739d353814386565700e591f64e11f32c9f04099fbbafc82e4c0aeff",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/moksha-theme-arc-dark-0.8.14.r0.gc794f70-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -22434,12 +22434,14 @@
   },
   {
     "name": "moksha-theme-green",
-    "version": "1.17.10-2",
+    "version": "1.17.10.r0.g722766e-3",
     "origin": "artix-galaxy",
-    "sha256": "689442c9dc12cb9e034e275500ea96a8d16171a6a2b9a1f2a1bce3b161528efd",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/moksha-theme-green-1.17.10-2-any.pkg.tar.zst",
+    "sha256": "581f31d5732438e2337a7e1508bbf43f537a51148bb48ea56181740ac9d66bae",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/moksha-theme-green-1.17.10.r0.g722766e-3-any.pkg.tar.zst",
     "provides": [],
-    "depends": [],
+    "depends": [
+      "bash"
+    ],
     "optdepends": [],
     "conflicts": []
   },
