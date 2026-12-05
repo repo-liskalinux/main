@@ -57,10 +57,10 @@
   },
   {
     "name": "audispd-plugins",
-    "version": "4.2.1-1",
+    "version": "4.2.2-1",
     "origin": "artix-system",
-    "sha256": "52a043cdd0f9f315f1badfdfbdb89ce953ded9dff039f664113565259e3ff55d",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audispd-plugins-4.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "40013af40d49fd425039b0592abea49addd0602687e2bd532f6999de8557e75d",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audispd-plugins-4.2.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "audit",
@@ -78,10 +78,10 @@
   },
   {
     "name": "audispd-plugins-zos",
-    "version": "4.2.1-1",
+    "version": "4.2.2-1",
     "origin": "artix-system",
-    "sha256": "76223118779e315cecde840c0d4ca8044816d4fe7d0012cb39eb634be28e5705",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audispd-plugins-zos-4.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "d4a3c59017d78a42aa35b363d55a152dd43fb100672abf57b8183dbd3d690e9b",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audispd-plugins-zos-4.2.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "audit",
@@ -96,10 +96,10 @@
   },
   {
     "name": "audit",
-    "version": "4.2.1-1",
+    "version": "4.2.2-1",
     "origin": "artix-system",
-    "sha256": "416f679ebc8046e01688b071894863b6bf783d64a08eaec9f24db763be32ae69",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audit-4.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "3c3b8a40e57885ed62030699119b4674b19faed38464ace3635504f694099d6f",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/audit-4.2.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "libaudit.so=1-64",
       "libauparse.so=0-64"
@@ -452,10 +452,10 @@
   },
   {
     "name": "ca-certificates-mozilla",
-    "version": "3.134-1",
+    "version": "3.135-1",
     "origin": "artix-system",
-    "sha256": "95e8bae901e11a19725cddb636bbacecfe979fd6daa87e7179f8ccc2714f9e99",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/ca-certificates-mozilla-3.134-1-x86_64.pkg.tar.zst",
+    "sha256": "9660616196685b22e25afcc65c5d4cba99361eb86e46c90629e09a7a9c88dc50",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/ca-certificates-mozilla-3.135-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ca-certificates-utils>=20181109-3"
@@ -1611,10 +1611,10 @@
   },
   {
     "name": "flex",
-    "version": "2.7.9-1",
+    "version": "2.7.15-1",
     "origin": "artix-system",
-    "sha256": "5ea2795ef0eb6a4a6686f06e00a0f8926d4a891aef1e6eb847ad30f052c9f1ae",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/flex-2.7.9-1-x86_64.pkg.tar.zst",
+    "sha256": "5924351ae5609edb3ae518660fb9d95e1335f83f31da4ba18e8441475e74afe6",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/flex-2.7.15-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -2305,10 +2305,10 @@
   },
   {
     "name": "guile",
-    "version": "3.0.11-1",
+    "version": "3.0.12-1",
     "origin": "artix-system",
-    "sha256": "434bae81c3b9a8ccdf9436c3575d17f2591fec44a8619584a5ad011ef14313ef",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/guile-3.0.11-1-x86_64.pkg.tar.zst",
+    "sha256": "5ce5a678db0a7d10d230a130b06b63b0e869c84f1e18817e985999388c5e756c",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/guile-3.0.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gmp",
@@ -3162,10 +3162,10 @@
   },
   {
     "name": "libcap-ng",
-    "version": "0.9.6-1",
+    "version": "1.0-1",
     "origin": "artix-system",
-    "sha256": "af7d29bd6ff423a3ea3359a357bce6cb50a306fe0532feda4070e0c143a6b380",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libcap-ng-0.9.6-1-x86_64.pkg.tar.zst",
+    "sha256": "b4aac7c6d7e021c3cc056a6a4399d81170cb88d7998d62cb0f9c7eacce6ee941",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libcap-ng-1.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libcap-ng.so=0-64",
       "libdrop_ambient.so=0-64"
@@ -3272,10 +3272,10 @@
   },
   {
     "name": "libeinfo",
-    "version": "0.64.1-2",
+    "version": "0.64.4-1",
     "origin": "artix-system",
-    "sha256": "ae9e12cc4693aec719900773120be9362a99ef80678c21c458144d8bf080aa3a",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libeinfo-0.64.1-2-x86_64.pkg.tar.zst",
+    "sha256": "97f805b2e5355ddcf0489d659c24637561b1d85162bfaf223d5778cdb236985b",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libeinfo-0.64.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "libeinfo.so=1-64"
     ],
@@ -3352,10 +3352,10 @@
   },
   {
     "name": "libffi",
-    "version": "3.8.2-1",
+    "version": "3.8.3-1",
     "origin": "artix-system",
-    "sha256": "f437d84e3851d4e6ca817c6ee7dd963c1f6f75ba3ea2e4986a678b6f60a02f9c",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libffi-3.8.2-1-x86_64.pkg.tar.zst",
+    "sha256": "c1789cc57b4997a00dc3de85c8efc0fe6b28286f661a81e0e4aa863744d15196",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libffi-3.8.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "libffi.so=8-64"
     ],
@@ -3898,10 +3898,10 @@
   },
   {
     "name": "libpcap",
-    "version": "1.11.0-1",
+    "version": "1.11.1-1",
     "origin": "artix-system",
-    "sha256": "efe408086d285e97bfa212d8c0911f34049f522becac7efd49b2eae7b0c79f5c",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libpcap-1.11.0-1-x86_64.pkg.tar.zst",
+    "sha256": "cb6633891f446e2fc2215a8fd855818f22e2e56c51ee0be47b20c97662c0dda5",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libpcap-1.11.1-1-x86_64.pkg.tar.zst",
     "provides": [
       "libpcap.so=1-64"
     ],
@@ -5395,10 +5395,10 @@
   },
   {
     "name": "nss",
-    "version": "3.134-1",
+    "version": "3.135-1",
     "origin": "artix-system",
-    "sha256": "5b077adde449210529ec57330ab312a8f0e00f7a532df46a54d17e1da39fd490",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/nss-3.134-1-x86_64.pkg.tar.zst",
+    "sha256": "4dbba8b3521269bf6a0f42ededbc5472f45e63eeacd75554b615931f294979ab",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/nss-3.135-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -5512,10 +5512,10 @@
   },
   {
     "name": "openrc",
-    "version": "0.64.1-2",
+    "version": "0.64.4-1",
     "origin": "artix-system",
-    "sha256": "ed83b40c594a2c3090c4fd8fe7236c2f1c9e0872937056120cd8222d50db8b1d",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/openrc-0.64.1-2-x86_64.pkg.tar.zst",
+    "sha256": "bbaccca00c02df374938ae443e453f6a78a782e4d0362aafacf8237a8f4c74bc",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/openrc-0.64.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "init-rc",
       "svc-manager",
@@ -5675,10 +5675,10 @@
   },
   {
     "name": "openssl-3",
-    "version": "3.5.9-2",
+    "version": "3.5.10-1",
     "origin": "artix-system",
-    "sha256": "17099a00b8c2531c23df0d65b4c25270cbc280f8cbcbd86c9c45d337ed4d95f2",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/openssl-3-3.5.9-2-x86_64.pkg.tar.zst",
+    "sha256": "9f98d791afb5954b025b7108338b1d03c299d650be80141ea87796fa4f504c3b",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/openssl-3-3.5.10-1-x86_64.pkg.tar.zst",
     "provides": [
       "libcrypto.so=3-64",
       "libssl.so=3-64"
@@ -6149,10 +6149,10 @@
   },
   {
     "name": "python-audit",
-    "version": "4.2.1-1",
+    "version": "4.2.2-1",
     "origin": "artix-system",
-    "sha256": "46ebb244ef078baf146b33d2ee7322216bbc5fe877a1c2c49e5806f3fab1cd08",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/python-audit-4.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "9a65ee201b2b64d6ba1e6c9a3af7becf67ec1b279b680262b29d81958f0658a3",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/python-audit-4.2.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "audit",
@@ -6179,10 +6179,10 @@
   },
   {
     "name": "python-capng",
-    "version": "0.9.6-1",
+    "version": "1.0-1",
     "origin": "artix-system",
-    "sha256": "ada045c3540753f363fd3ed4f27bbf25fcb323b72b905206f920d089309ab362",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/python-capng-0.9.6-1-x86_64.pkg.tar.zst",
+    "sha256": "412924412bad1b843c4557bca0b911d8afcdb5503ac2f839696c5286b596072f",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/python-capng-1.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "python-libcap-ng"
     ],
@@ -7157,10 +7157,10 @@
   },
   {
     "name": "xz",
-    "version": "5.8.4-1",
+    "version": "5.8.5-1",
     "origin": "artix-system",
-    "sha256": "490a6d4c65c453f13671fcc7b419e77270d7c7abcb453aab74edfb17f7f625ec",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/xz-5.8.4-1-x86_64.pkg.tar.zst",
+    "sha256": "9cd05c11ad7d2ac1cce3d4c71d79d16254e4c7284498230fb1f518199507a387",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/xz-5.8.5-1-x86_64.pkg.tar.zst",
     "provides": [
       "liblzma.so=5-64"
     ],
