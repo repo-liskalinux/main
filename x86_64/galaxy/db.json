@@ -4563,58 +4563,6 @@
     "conflicts": []
   },
   {
-    "name": "emptty-dinit",
-    "version": "20250824-1",
-    "origin": "artix-galaxy",
-    "sha256": "686911ef45e6e5071de99c081014f21c718380391a95b9308567b05ebb57c637",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/emptty-dinit-20250824-1-any.pkg.tar.zst",
-    "provides": [
-      "init-emptty",
-      "init-displaymanager"
-    ],
-    "depends": [
-      "emptty",
-      "dinit"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "init-emptty",
-      "init-displaymanager"
-    ]
-  },
-  {
-    "name": "emptty-openrc",
-    "version": "20250706-1",
-    "origin": "artix-galaxy",
-    "sha256": "8d96161130cb26bb21db8f47d0c728264730ed5e50060eef62d478f10e1ace40",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/emptty-openrc-20250706-1-any.pkg.tar.zst",
-    "provides": [
-      "init-displaymanager"
-    ],
-    "depends": [
-      "emptty",
-      "openrc"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "init-displaymanager"
-    ]
-  },
-  {
-    "name": "emptty-runit",
-    "version": "20251026-1",
-    "origin": "artix-galaxy",
-    "sha256": "fe20d026c34ebab3fc93d5c8c39cf253497d2b51b76aac738cd577d4e91dba43",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/emptty-runit-20251026-1-any.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "emptty",
-      "runit"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
     "name": "engrampa",
     "version": "1.28.5-3",
     "origin": "artix-galaxy",
@@ -17908,10 +17856,10 @@
   },
   {
     "name": "limine-snapper-sync-openrc",
-    "version": "20260624-1.1",
+    "version": "20260624-2",
     "origin": "artix-galaxy",
-    "sha256": "9528518d598096853e5f301257e568d80596ba292697e3bcfb559234e6796189",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-snapper-sync-openrc-20260624-1.1-any.pkg.tar.zst",
+    "sha256": "c3494c4dd36e801b36889b8022ccc3ed4f7cfce641dfa0dd0e8e5f1cefc55804",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-snapper-sync-openrc-20260624-2-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "limine-snapper-sync"
