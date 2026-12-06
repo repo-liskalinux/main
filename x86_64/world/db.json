@@ -41858,10 +41858,10 @@
   },
   {
     "name": "libaec",
-    "version": "1.1.7-1",
+    "version": "1.1.8-1",
     "origin": "artix-world",
-    "sha256": "50f39ffd8b6c9dac6fc488b969bbeecffc068c9e1f2128ef8b067afa5380da98",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libaec-1.1.7-1-x86_64.pkg.tar.zst",
+    "sha256": "7dfa50a0c114eec9b1f642cce4f340551dd9706440d1a147a5a8836410801347",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libaec-1.1.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -45283,10 +45283,10 @@
   },
   {
     "name": "libinput",
-    "version": "1.32.0-1",
+    "version": "1.32.0-2",
     "origin": "artix-world",
-    "sha256": "94e73d0668a80244ab4d7af4ec625759d78bc629b3510d7f962067dc128ccaf6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libinput-1.32.0-1-x86_64.pkg.tar.zst",
+    "sha256": "bb88acf0975fae4089bb557f974386e3873be9ad3d22b82e68c6b6cbfcb2dc96",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libinput-1.32.0-2-x86_64.pkg.tar.zst",
     "provides": [
       "libinput.so=10-64"
     ],
@@ -45295,7 +45295,7 @@
       "libevdev",
       "libgcc",
       "libwacom",
-      "lua54",
+      "lua",
       "mtdev",
       "udev"
     ],
@@ -45306,10 +45306,10 @@
   },
   {
     "name": "libinput-tools",
-    "version": "1.32.0-1",
+    "version": "1.32.0-2",
     "origin": "artix-world",
-    "sha256": "181af2a375a008c3ba7dfcead9862cb082e8057a76867268b13cb4bb855a50aa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libinput-tools-1.32.0-1-x86_64.pkg.tar.zst",
+    "sha256": "10d1ef942850fc3cdd455318767780185ada8135db7da1918de8f848addb3979",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libinput-tools-1.32.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -50002,10 +50002,10 @@
   },
   {
     "name": "libwacom",
-    "version": "2.20.0-1",
+    "version": "2.20.1-1",
     "origin": "artix-world",
-    "sha256": "a9bb77221c0d210c644d3534aa37265d2c71c8d2d75b3a6994906c378e60982c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libwacom-2.20.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b2562083843dfff616b4a5ac68e261beb04b154ff8e9e0134c9ec45195a0365a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libwacom-2.20.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -55437,10 +55437,10 @@
   },
   {
     "name": "memtest86+",
-    "version": "9.00-1",
+    "version": "9.10-1",
     "origin": "artix-world",
-    "sha256": "8aa044d2bff85f9054516f2b40def1c5a40f13dd20d37a56fb28e352cc5046dc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-9.00-1-any.pkg.tar.zst",
+    "sha256": "afbbf54308ab87376c6c7159da5530998de5abd8706bf6e415298750a1fb0c5b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-9.10-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -55448,10 +55448,10 @@
   },
   {
     "name": "memtest86+-efi",
-    "version": "9.00-1",
+    "version": "9.10-1",
     "origin": "artix-world",
-    "sha256": "d63d9f4006da73b091bd28f64797930bf3f2146d6835de555cf53ef476478485",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-efi-9.00-1-any.pkg.tar.zst",
+    "sha256": "8a53e06a624850998cb85c83d5d298c0a20e07953a516cadea64dc1d77709e96",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-efi-9.10-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -55459,10 +55459,10 @@
   },
   {
     "name": "memtest86+-iso",
-    "version": "9.00-1",
+    "version": "9.10-1",
     "origin": "artix-world",
-    "sha256": "0c688c0c2d279d90a2cc2f4c2678b9ec15994d5a2292a6a7ecfe3a375b1696b2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-iso-9.00-1-any.pkg.tar.zst",
+    "sha256": "555e626cd39654e6587efc98580e0acd3d9ae3cb35f093687a13bf700e6a78b9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/memtest86+-iso-9.10-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -58971,10 +58971,10 @@
   },
   {
     "name": "nftables-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "4d02ebaecf4305db57616b369676d75f27e12fcc406be0a865fc87a7b68a12f3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nftables-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "a7c51559481b2a86c3f770a844e38848d53549a63b118868aab9df4f724b7127",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nftables-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-nftables"
     ],
@@ -59157,10 +59157,10 @@
   },
   {
     "name": "nginx-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "84c4cab22149d26259ccb4502a77898d4920e6e75e5c0b4555b4bf7bc50e570a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "c624682960e2b7b78ec72787055366d37f236a92141e3cc765e4e72d06cbb012",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-nginx"
     ],
@@ -60083,10 +60083,10 @@
   },
   {
     "name": "ntp-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "317c5adb9556629ad1a486db8d706d372a604d953064bfe064451820e0a7293b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntp-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "2f9c1df1d6760d0a3fb343fe2ae86777ef869b85891015794c86aa4795e93b4a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntp-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-timed",
       "init-ntp"
@@ -113987,10 +113987,10 @@
   },
   {
     "name": "syslog-ng",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "f5db2efb26b69776a0c650d01ff6440714eb9eea3d48c10fb08508db89795059",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "ac41b2cfade19463468fa16ee4b3c56ae460d19673344bf30ebc5412eff4ccc8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "abseil-cpp",
@@ -114019,10 +114019,10 @@
   },
   {
     "name": "syslog-ng-amqp",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "5d1092a7fdaa1a472089f8171fbdb87342971368ba489167c8f5aece6540ad56",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-amqp-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "5cc315f22c65a8d514d38ab9c923f5f074455f8e9a5e0c251033d68925062ccf",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-amqp-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114053,10 +114053,10 @@
   },
   {
     "name": "syslog-ng-geoip2",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "85d03fe54adf62f174b01b8c174f0920d8ac4ef984395c63ddbb5e46c940c726",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-geoip2-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "5490fb7077cc3413275dd100ed51278e91291d1f6ca5253e15481ffe21ee1459",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-geoip2-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114069,10 +114069,10 @@
   },
   {
     "name": "syslog-ng-kafka",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "ed519d73545a19e6499164480f6a1bc3933e3e3c41249f8f967a89f51dbcee56",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-kafka-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "b0bd473e44607a09e3c170f8f61088a4d46ad24f34e0bdf64cedd1c795ee792b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-kafka-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114085,10 +114085,10 @@
   },
   {
     "name": "syslog-ng-mongodb",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "b073c9c412940e457f99c7f7e619f0aea574d0658922abefbabb54d9ea660560",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-mongodb-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "85cb08d73f6b54bc76b96662a1b094751db30a4bdfc6528372da7429f081b9ca",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-mongodb-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114119,10 +114119,10 @@
   },
   {
     "name": "syslog-ng-python",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "a6261c288404150d313fed817d7bc21944308ff5ccaad6e86c9f5ab868fd2140",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-python-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "100d8707da2ee4b78a5ba9d3c87999e3fb11a3ebe1b413f14571280507466433",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-python-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114141,10 +114141,10 @@
   },
   {
     "name": "syslog-ng-redis",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "2ef6259bc9df0c3884b778f79f841234c4c0f7c8d25e8cc79c085e3a35ebb87d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-redis-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "0d352f6abfc47ab984449e977c1728b9ab1e14b9ae772519d52b10bd3bbb590c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-redis-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114193,10 +114193,10 @@
   },
   {
     "name": "syslog-ng-smtp",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "563fb5a97fdff8af0006b6a2fa0fd4ffe0bf26b033e5e22d7539393be57629cc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-smtp-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "3f8e300c2cda842f154c2ac3a4dc74886631bf98d82d145a5741cc21cd85235b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-smtp-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114209,10 +114209,10 @@
   },
   {
     "name": "syslog-ng-snmp",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "dafceb1e13f79a1c01351b5909201b110158eae30aab7b4b868b9baf575218a7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-snmp-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "9c01eb793f880b48fdd151b530299ec86005677c98db6cbe5f5e67044873f5eb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-snmp-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114225,10 +114225,10 @@
   },
   {
     "name": "syslog-ng-sql",
-    "version": "4.12.0-4",
+    "version": "4.13.0-1",
     "origin": "artix-world",
-    "sha256": "ccd6336258fc1cc4baaf4ce8a9893761fd5cfc289e3271448cce9da9e318b75e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-sql-4.12.0-4-x86_64.pkg.tar.zst",
+    "sha256": "3973be13204aeb7d9924c16c799300edb7b9d30bd00e7e5701c35abb678979e0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-sql-4.13.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -114420,10 +114420,10 @@
   },
   {
     "name": "tailscale",
-    "version": "1.104.7-1",
+    "version": "1.106.4-1",
     "origin": "artix-world",
-    "sha256": "0b0d719c3845c9449e8369262c5258d67cde09b2aa6a8b9b5d040150c76e755b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tailscale-1.104.7-1-x86_64.pkg.tar.zst",
+    "sha256": "30d0916871201c902d71deab267b9b77dc5814b71caea1f22d51cdb7da84a60a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tailscale-1.106.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
