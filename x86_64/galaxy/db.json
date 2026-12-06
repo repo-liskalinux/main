@@ -22887,6 +22887,24 @@
     ]
   },
   {
+    "name": "mpd-openrc",
+    "version": "20261206-2",
+    "origin": "artix-galaxy",
+    "sha256": "f587b8054e555102b65e75592670a79221f7f592a9d1976169ec32ee5946c1be",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mpd-openrc-20261206-2-any.pkg.tar.zst",
+    "provides": [
+      "init-mpd"
+    ],
+    "depends": [
+      "openrc",
+      "mpd"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-mpd"
+    ]
+  },
+  {
     "name": "mpd-s6",
     "version": "20261202-1",
     "origin": "artix-galaxy",
@@ -24148,10 +24166,10 @@
   },
   {
     "name": "openrct2",
-    "version": "0.5.7-3",
+    "version": "0.5.8-0",
     "origin": "artix-galaxy",
-    "sha256": "012a4b1a2acaa0c13a0d426ef9f8b9ae50040786e8c428c845eeb38f743bd285",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/openrct2-0.5.7-3-x86_64.pkg.tar.zst",
+    "sha256": "019c8b02661d468cf18c434bc7aeaf6a169fb7223526e8516a7b3b3ca7cdf0c1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/openrct2-0.5.8-0-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "hicolor-icon-theme",
@@ -25699,14 +25717,13 @@
   },
   {
     "name": "prismlauncher",
-    "version": "11.1.1-2",
+    "version": "12.0.0-1",
     "origin": "artix-galaxy",
-    "sha256": "b73cdf303d580212c61d5d3b1e1558ff441b75a77e38c2aa641a14086447e5ca",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/prismlauncher-11.1.1-2-x86_64.pkg.tar.zst",
+    "sha256": "18303f0d68442fb3f1ffc322347bbc0ba741fa619272cef2326d7c78680fac77",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/prismlauncher-12.0.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "mesa-utils",
       "libarchive",
       "libgl",
       "pciutils",
@@ -25725,6 +25742,7 @@
     "optdepends": [
       "glfw: to use system GLFW libraries",
       "openal: to use system OpenAL libraries",
+      "sdl3: to use system SDL libraries",
       "visualvm: Profiling support",
       "xorg-xrandr: for older minecraft versions",
       "orca: minecraft screen reader",

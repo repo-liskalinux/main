@@ -40677,10 +40677,10 @@
   },
   {
     "name": "kup",
-    "version": "6.8.3-1",
+    "version": "6.8.4-1",
     "origin": "artix-world",
-    "sha256": "ed8f1730e5af0b26f38f690f6f1d969124d2188a69e99ed187524f5c462abc00",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kup-6.8.3-1-x86_64.pkg.tar.zst",
+    "sha256": "f47a1a7619386bdd8c2704127818a6844d0341d0bd82ce56c13a8eff455c638b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kup-6.8.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -57146,24 +57146,6 @@
     "conflicts": []
   },
   {
-    "name": "mpd-openrc",
-    "version": "20210505-2",
-    "origin": "artix-world",
-    "sha256": "8a1415de5a71a67a8a746826e1155edcd6cc549fa7536e8a67e103dbc346c967",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mpd-openrc-20210505-2-any.pkg.tar.zst",
-    "provides": [
-      "init-mpd"
-    ],
-    "depends": [
-      "openrc",
-      "mpd"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "init-mpd"
-    ]
-  },
-  {
     "name": "mpd-runit",
     "version": "20200613-3",
     "origin": "artix-world",
@@ -60374,10 +60356,10 @@
   },
   {
     "name": "nvidia-utils-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "3b30b01341c7b2e4f2de9cf098dedb28f1083ec64b97e95dd79c57784e364089",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nvidia-utils-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "f8e97e1eb94ba3187720786bdb06755948113a5b8beecb468676dedcd42c6338",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nvidia-utils-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-nvidia-utils"
     ],
@@ -62162,13 +62144,13 @@
   },
   {
     "name": "openrc-settingsd",
-    "version": "1.5.0-1",
+    "version": "1.5.0-2",
     "origin": "artix-world",
-    "sha256": "43502e3f8bdc86c4cc0affb1176bbe1909966b69b893d4c4a42fc49d1c2be1cd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openrc-settingsd-1.5.0-1-x86_64.pkg.tar.zst",
+    "sha256": "5f355bc360372faa684c0a68fbee2aef67d0acae57d10c917911c1e018b1b5cc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openrc-settingsd-1.5.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "gcc-libs",
+      "libgcc",
       "glibc",
       "glib2",
       "libdaemon",
@@ -62710,10 +62692,10 @@
   },
   {
     "name": "openvpn-openrc",
-    "version": "20210505-3",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "b47d4f7460f7f86742e939c1d76ac29efcecd29c4e6dbb12c9f836018b98c615",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvpn-openrc-20210505-3-any.pkg.tar.zst",
+    "sha256": "63294f3bb4bcd26b69e0bfde380d7c5327dd27e5b5345155927d79c386399cf7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvpn-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-openvpn"
     ],
@@ -69216,10 +69198,10 @@
   },
   {
     "name": "php-fpm-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "d6824c653106064c752d3206c2d2eee7a9536adf3de0aa270d65ba22220fd1d2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-fpm-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "70c8ce1c2e40e1e6877775ef891abc6bfbe940ce81768cf225a703736c32ce31",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-fpm-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-php-fpm"
     ],
@@ -72481,10 +72463,10 @@
   },
   {
     "name": "postfix-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "6500d1ebad1be2851695a80e7c06855fd80372c8a7a1862d42b460ec1e84065b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/postfix-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "bd850fb79d2fccd5f3b32c308ce3a06e1b24b0ee424a2c765338fc4975a67471",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/postfix-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-postfix"
     ],
@@ -72758,10 +72740,10 @@
   },
   {
     "name": "postgresql-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "5b2f9613a41d274b234d65f81c5e52b5ee1f7cd8b901fd8447fe305b507f8dc1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/postgresql-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "bdafd46422bf75312df1f94393fb3ae6dc9926b1f32309728128a852f75e4ee9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/postgresql-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-postgresql"
     ],
@@ -73000,10 +72982,10 @@
   },
   {
     "name": "power-profiles-daemon-openrc",
-    "version": "20220503-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "e79e7e8698021163a07148ea483ad05ae1ab78b54dd8f18a1f1b9651b41d86d8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/power-profiles-daemon-openrc-20220503-1-any.pkg.tar.zst",
+    "sha256": "bb8625231334593c24b29d47e4d391f6ce706aa9b2ba9f6d876f0188dc13421d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/power-profiles-daemon-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-power-profiles-daemon"
     ],
@@ -73764,10 +73746,10 @@
   },
   {
     "name": "prometheus-openrc",
-    "version": "20260912-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "997a19fc3363e3dacfb4a13d0021654bf015235b5dfd544f3561d0c3be6d1aec",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/prometheus-openrc-20260912-1-any.pkg.tar.zst",
+    "sha256": "75111aaf830a0a6fb4eeae83d18ca81a8b5d3c29be77d960827f8899f0f0b621",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/prometheus-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-prometheus"
     ],
@@ -97903,10 +97885,10 @@
   },
   {
     "name": "qemu-guest-agent-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "b27d522169cd345753667e2468c527e1c52a00097d164dab7ef6dfe00c7fd861",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-guest-agent-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "81d443b889c291bcda27cd2c6cc5263a71aa8c0bb73b99f0483b1abd920145f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-guest-agent-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-qemu-guest-agent"
     ],
@@ -103584,10 +103566,10 @@
   },
   {
     "name": "rsync-openrc",
-    "version": "20210502-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "43f63b0c37833990fab16eee816bb84e655dd268328a6253d488dc47e1d87335",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rsync-openrc-20210502-1-any.pkg.tar.zst",
+    "sha256": "78568b3e83d724227f58f693e035fdcf5869ea647a0d694ba672bb7811ec60da",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rsync-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-rsync"
     ],
@@ -109363,10 +109345,10 @@
   },
   {
     "name": "samba-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "106c6cf9bed86578bdfc0155ee6dc9237ceaa4077505091cfc72a5879073ab06",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/samba-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "e1a0304e8c328743f6da310667e71a1af6e879f3a989244f3b6de2f5aba5b292",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/samba-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-samba"
     ],
@@ -109491,10 +109473,10 @@
   },
   {
     "name": "sane-openrc",
-    "version": "20210506-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "e2230843ef125ca309347edf243abc0e4c219da4331e7a0c9e803769e9c1ec00",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sane-openrc-20210506-1-any.pkg.tar.zst",
+    "sha256": "3efad5506dc255e3e0888390474300571650dc9dcdf2a75e63aadd6b3cd41e5f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sane-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-sane"
     ],
@@ -109833,10 +109815,10 @@
   },
   {
     "name": "sddm-openrc",
-    "version": "20220104-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "8f76cf7eebde0bbd2220b77e5d65648254ac1220a4d0303e5ab95d9049bb12ca",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sddm-openrc-20220104-1-any.pkg.tar.zst",
+    "sha256": "6063ca4cb9ee3c639374b6ac28e25fa8a939e297b592489df2c707ff4d8cb68a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sddm-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-displaymanager"
     ],
@@ -111716,10 +111698,10 @@
   },
   {
     "name": "spamassassin-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "a16d3efacf64ad7d7bedef861a086213108a952c4631bee8a7c98ced739eb6d3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/spamassassin-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "833a63804e8dbf832d3d51867f435d5fc6f7ced8771a74a003921ae5adcd8da2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/spamassassin-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-spamassassin"
     ],
@@ -113253,10 +113235,10 @@
   },
   {
     "name": "subversion-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "3038c4a0ded4cf5014033de29d11189bc1215ce7133bd4ca3aa96d59d91c1980",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/subversion-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "2ed7d5d0e07dc76d294fffb7b8c1ab4c63d7398534363975c25122cea2361edd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/subversion-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-subversion"
     ],
@@ -114101,10 +114083,10 @@
   },
   {
     "name": "syslog-ng-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "19164a8cbef45e9eb9c26c8809665c85c48840ada4878b394ae3667cb284e050",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-openrc-20210505-2-any.pkg.tar.zst",
+    "sha256": "870d8e1a990b1099e238e2e9a77037a1c644d7a22fc7fd77ab6510d1c56148ab",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/syslog-ng-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-syslog-ng"
     ],
@@ -125517,10 +125499,10 @@
   },
   {
     "name": "usbguard-openrc",
-    "version": "20210505-2",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "fc7c6a484e7c9284baf428b3f2b2f8ec8277a5eba52ed0046cf9650d2b4b8e7d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/usbguard-openrc-20210505-2-x86_64.pkg.tar.zst",
+    "sha256": "339e4a34a627b7ab991cb9d20f70952d3c35656f3876acd561ba536b191a9add",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/usbguard-openrc-20261206-1-x86_64.pkg.tar.zst",
     "provides": [
       "init-usbguard"
     ],
@@ -130729,10 +130711,10 @@
   },
   {
     "name": "wireplumber-openrc",
-    "version": "20250516-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "870b9f561e6b4339824d5672c5e30307f25a8a0571f66d66d2ab624672f8f5cb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wireplumber-openrc-20250516-1-any.pkg.tar.zst",
+    "sha256": "f7c5c69d7e29f72379ee6b591b1dc8e406e8ff9ac7b1b6ec9fdd3e7a26b1caf8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wireplumber-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "wireplumber",
@@ -131865,10 +131847,10 @@
   },
   {
     "name": "xdm-openrc",
-    "version": "20220104-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "460c718c4de270afb8b890f1dc67f5e5e40273f7f6848b56b9b428bd18ca9759",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xdm-openrc-20220104-1-any.pkg.tar.zst",
+    "sha256": "b2a2ac8c5742448dcac5d5e903132db9851b1c4f84b024bab32fc7223fbd1b6b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xdm-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-xdm"
     ],
@@ -132370,10 +132352,10 @@
   },
   {
     "name": "xinetd-openrc",
-    "version": "20210419-1",
+    "version": "20261206-1",
     "origin": "artix-world",
-    "sha256": "c2ec483e116381178e2d5272ac6091cf59aa74efc7d4fb957ad39381bd559945",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xinetd-openrc-20210419-1-any.pkg.tar.zst",
+    "sha256": "7927a5973415f2ef195cdcf4d07b63802a289bd5fec9c7e5e973515ba9d54f76",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xinetd-openrc-20261206-1-any.pkg.tar.zst",
     "provides": [
       "init-xinetd"
     ],
