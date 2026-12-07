@@ -3087,10 +3087,10 @@
   },
   {
     "name": "astyle",
-    "version": "3.6.19-1",
+    "version": "3.6.29-1",
     "origin": "artix-world",
-    "sha256": "2fa334f7684a32c81691a1f4775c4235a89489b49da2c6b993f7967f12744b3e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/astyle-3.6.19-1-x86_64.pkg.tar.zst",
+    "sha256": "1b9417a422cf27b2fb3b6d16ccf356367f41caf28ff2e3b6188397b53732603b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/astyle-3.6.29-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -9490,10 +9490,10 @@
   },
   {
     "name": "coturn-openrc",
-    "version": "20210505-1",
+    "version": "20261207-1",
     "origin": "artix-world",
-    "sha256": "00a70a2909de49ca08ea007dc2e6703e16af2b3169fe238ab0f4d7fc2554b9f0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coturn-openrc-20210505-1-any.pkg.tar.zst",
+    "sha256": "dab52535eb0790668cba13f43fd7f3a536c62e7f0469af6da40ee33fe9b68b47",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coturn-openrc-20261207-1-any.pkg.tar.zst",
     "provides": [
       "init-coturn"
     ],
@@ -12267,10 +12267,10 @@
   },
   {
     "name": "docker-openrc",
-    "version": "20250822-1",
+    "version": "20261207-1",
     "origin": "artix-world",
-    "sha256": "551ae02bde32512bbaae37efaa0b7d6e53d12cb93ae6097bd52860b568ef9351",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/docker-openrc-20250822-1-any.pkg.tar.zst",
+    "sha256": "2ca824baad0d3a20337d407da030b3d27ab0eef07c541cb6540bfad74631b003",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/docker-openrc-20261207-1-any.pkg.tar.zst",
     "provides": [
       "init-docker"
     ],
@@ -12671,10 +12671,10 @@
   },
   {
     "name": "dovecot-openrc",
-    "version": "20210529-2",
+    "version": "20261207-1",
     "origin": "artix-world",
-    "sha256": "3d15e1c693b74a75abd5d49e9dcc09835e4bf9e6bb86384f5c9524527f04af5a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dovecot-openrc-20210529-2-any.pkg.tar.zst",
+    "sha256": "8e156e0e9a9e132297acdca585063f0e05aa0b4e53ef9556cfd9d5c67c53d7ad",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dovecot-openrc-20261207-1-any.pkg.tar.zst",
     "provides": [
       "init-dovecot"
     ],
@@ -29018,15 +29018,15 @@
   },
   {
     "name": "hyprshutdown",
-    "version": "0.1.2-4",
+    "version": "0.1.2-5",
     "origin": "artix-world",
-    "sha256": "de100449d6dce31188c9bd26d14e012eadae967cd7048291e57f244e7d2aa2a5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprshutdown-0.1.2-4-x86_64.pkg.tar.zst",
+    "sha256": "7e882358f243b03391591fcf2582cead34319d6841f8da65e20d84fed8322f74",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprshutdown-0.1.2-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "hyprtoolkit",
-      "libhyprtoolkit.so=7-64",
+      "libhyprtoolkit.so=8-64",
       "hyprutils",
       "libhyprutils.so=13-64",
       "libdrm",
@@ -45852,10 +45852,10 @@
   },
   {
     "name": "libkrunfw",
-    "version": "6.0.0-1.1",
+    "version": "6.0.0-2",
     "origin": "artix-world",
-    "sha256": "ee98ab9837d779aecb98c674c71a817b1211be98b35f7a42d7e462fa437c5fb9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw-6.0.0-1.1-x86_64.pkg.tar.zst",
+    "sha256": "0e774618c85455673e8429b80be34e334eed8a6b3dbd37e6ca11b7851dddd8a7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw-6.0.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -47161,10 +47161,10 @@
   },
   {
     "name": "libntfs-3g",
-    "version": "2026.9.28-1",
+    "version": "2026.11.30-1",
     "origin": "artix-world",
-    "sha256": "62a2a61ec0edb559ed30025a8bf450837a3d1682d3ba15456716ef89d2ee26d6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libntfs-3g-2026.9.28-1-x86_64.pkg.tar.zst",
+    "sha256": "af407f2f32aa59b9345fa8594f3de915d1b84369512f55e68ab5d4a49f9233d3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libntfs-3g-2026.11.30-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -49065,10 +49065,10 @@
   },
   {
     "name": "libstemmer",
-    "version": "3.2.0-1",
+    "version": "3.2.1-1",
     "origin": "artix-world",
-    "sha256": "693ebdc052df9dce1536a14a288495a1f825ca168deb172e6764a22c67127d75",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libstemmer-3.2.0-1-x86_64.pkg.tar.zst",
+    "sha256": "9995480967f2858f69960b18c68269aad460cf723c6ddb382c66ac7579ce2940",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libstemmer-3.2.1-1-x86_64.pkg.tar.zst",
     "provides": [
       "libstemmer.so=0-64"
     ],
@@ -59994,10 +59994,10 @@
   },
   {
     "name": "ntfs-3g",
-    "version": "2026.9.28-1",
+    "version": "2026.11.30-1",
     "origin": "artix-world",
-    "sha256": "12a14f4d15b0a7bcec03b49e860a302b0081f65d4422fdb41cc23296df565e15",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntfs-3g-2026.9.28-1-x86_64.pkg.tar.zst",
+    "sha256": "b85dab2165af9f48d497f346b5b6f03cd47b40da31f9e6a50f7600062a85a9f5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntfs-3g-2026.11.30-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -60011,10 +60011,10 @@
   },
   {
     "name": "ntfsprogs",
-    "version": "2026.9.28-1",
+    "version": "2026.11.30-1",
     "origin": "artix-world",
-    "sha256": "114fb7c6a56fcd0840bd207caa717a198500174672d2e571cd063f241c530429",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntfsprogs-2026.9.28-1-x86_64.pkg.tar.zst",
+    "sha256": "692ff33c6c0cd7dfa43f8b483b6ff2197d11301aea5beea3a9d364d4beef21a1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ntfsprogs-2026.11.30-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -109637,10 +109637,10 @@
   },
   {
     "name": "scite",
-    "version": "5.6.9-1",
+    "version": "5.7.0-1",
     "origin": "artix-world",
-    "sha256": "03dbf026078312bad7b36c9a90315ce5e735458da82eaa8dbbbb7ae27ff6da7c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/scite-5.6.9-1-x86_64.pkg.tar.zst",
+    "sha256": "9dd0f5b9010d12fadcc5287a5550a526bc65dac3dc3923937d6081023e9c3570",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/scite-5.7.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -109952,10 +109952,10 @@
   },
   {
     "name": "sdl12-compat",
-    "version": "1.2.68-2",
+    "version": "1.2.78-1",
     "origin": "artix-world",
-    "sha256": "cbc77bc2dbb93d5593bafbec538a5dcdaab38f5d2fa60c0662d10fbdafc86c86",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdl12-compat-1.2.68-2-x86_64.pkg.tar.zst",
+    "sha256": "084026b2e0e2f34d4ae6776d64cfcef1c650c13d9c089e03a447d63f6af8dea8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sdl12-compat-1.2.78-1-x86_64.pkg.tar.zst",
     "provides": [
       "sdl=1:1.2.15+r406+gf1caf909-1"
     ],
@@ -111338,10 +111338,10 @@
   },
   {
     "name": "snowball",
-    "version": "3.2.0-1",
+    "version": "3.2.1-1",
     "origin": "artix-world",
-    "sha256": "55f0ee0f7827cc70622aa469bcbda26789949acdaf8a674ef71416348c689be2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/snowball-3.2.0-1-x86_64.pkg.tar.zst",
+    "sha256": "2b6793d9de7fcd9c864cd61fcddb31382e3f9f527d9705ae3cc4a44b5a18f50a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/snowball-3.2.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -123107,10 +123107,10 @@
   },
   {
     "name": "tmuxp",
-    "version": "1.76.0-1",
+    "version": "1.84.0-1",
     "origin": "artix-world",
-    "sha256": "6e49cf28ee8152dfc87e6a092525e2e8be07c066bed594059e3ede83ea91e722",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmuxp-1.76.0-1-any.pkg.tar.zst",
+    "sha256": "e1dc8fa4e8f877c7904a30cce851b38d270060e966c2a8b6872929a1ce94ad74",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmuxp-1.84.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -134400,10 +134400,10 @@
   },
   {
     "name": "yt-dlp-ejs",
-    "version": "0.8.0-1",
+    "version": "0.9.0-1",
     "origin": "artix-world",
-    "sha256": "c293e1928e7ff4deeb3d96c4cedf0100472566cabd261d2464e00304a98bf19c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/yt-dlp-ejs-0.8.0-1-any.pkg.tar.zst",
+    "sha256": "d57fa06ed9a2cd14e33be909fa952a4d5de65ff0f3960f74d1849095d24cf2a6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/yt-dlp-ejs-0.9.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "deno",
