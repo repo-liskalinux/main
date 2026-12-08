@@ -1080,10 +1080,10 @@
   },
   {
     "name": "biber",
-    "version": "1:2.23-1",
+    "version": "1:2.24-1.1",
     "origin": "artix-galaxy",
-    "sha256": "d785ed37b2daeceda3f37355a4aeb8461d1c35e238b48906fda93061b2cd4f03",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/biber-1:2.23-1-any.pkg.tar.zst",
+    "sha256": "0fdf43a493c2d59583b3a1d611c67bf2bf260c9f64abc98248b8731e708432af",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/biber-1:2.24-1.1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl-autovivification",
@@ -1562,14 +1562,13 @@
   },
   {
     "name": "caja-gtkhash",
-    "version": "1.5-3",
+    "version": "1.5-4",
     "origin": "artix-galaxy",
-    "sha256": "f7fc62a04eb755b18ec9e1c09b6c3474aec6110b6dbf776a06fc3b4cf9013fd2",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/caja-gtkhash-1.5-3-x86_64.pkg.tar.zst",
+    "sha256": "279e92c29f4788368c66eb57906f99cf881c28c3c106e225d1576a5ae81fc454",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/caja-gtkhash-1.5-4-x86_64.pkg.tar.zst",
     "provides": [
       "gtkhash",
-      "gtkhash-caja",
-      "caja-gtkhash"
+      "gtkhash-caja"
     ],
     "depends": [
       "caja",
@@ -11433,10 +11432,10 @@
   },
   {
     "name": "lazygit",
-    "version": "0.66.3-1",
+    "version": "0.67.0-1",
     "origin": "artix-galaxy",
-    "sha256": "426ba710ca86960df59b534f6c7b1fb6490c6c808af71d7ca233013ee3ab2304",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazygit-0.66.3-1-x86_64.pkg.tar.zst",
+    "sha256": "b2f49d561b5f691dc11b4034ae87a05b6cb2f7bdccbfe9d9ec38ddde401a9f76",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazygit-0.67.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "git",
@@ -17867,10 +17866,10 @@
   },
   {
     "name": "logalize",
-    "version": "0.7.1-1",
+    "version": "0.9.0-1",
     "origin": "artix-galaxy",
-    "sha256": "46e73863745f9e56ccb35f9eb06159ed5f1229536f3e92f387acb65ee3b4fb05",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/logalize-0.7.1-1-x86_64.pkg.tar.zst",
+    "sha256": "37aec1abc3b118abf8199167cbf4cf664461dc1d0f49d0ff38999293e718fb16",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/logalize-0.9.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -21329,10 +21328,10 @@
   },
   {
     "name": "mixxx",
-    "version": "2.5.6-8",
+    "version": "2.5.6-9",
     "origin": "artix-galaxy",
-    "sha256": "f9f7a3e2c0d05a45a3ece9aa20243a2a60b48d078681f2620b57e7a4851eb902",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mixxx-2.5.6-8-x86_64.pkg.tar.zst",
+    "sha256": "ff25ca26e86170179a7329499571ce43aa548b3e924189816673e66dfc8ddc28",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mixxx-2.5.6-9-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -21390,7 +21389,7 @@
       "portmidi",
       "libportmidi.so=2-64",
       "protobuf",
-      "libprotobuf-lite.so=36.1.0-64",
+      "libprotobuf-lite.so=36.2.0-64",
       "rubberband",
       "librubberband.so=3-64",
       "zlib",
@@ -23056,10 +23055,10 @@
   },
   {
     "name": "musescore",
-    "version": "4.7.7-2",
+    "version": "4.7.8-1",
     "origin": "artix-galaxy",
-    "sha256": "7207c093c57def84bab9af2829682e3f9c3d329546ed998fbab13390188a6a52",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/musescore-4.7.7-2-x86_64.pkg.tar.zst",
+    "sha256": "8fd99162adaf1f580dd63117a2f477406143bee8849ce46fc574956561fa7462",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/musescore-4.7.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
@@ -28398,10 +28397,10 @@
   },
   {
     "name": "scribus",
-    "version": "1.6.7-1",
+    "version": "1.6.7-2",
     "origin": "artix-galaxy",
-    "sha256": "1821cbaa7bf6736bf50fe51d6f934a814f207b9c895ac9769f7d274fa1dfa154",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/scribus-1.6.7-1-x86_64.pkg.tar.zst",
+    "sha256": "07f1beb6fc44f15ad799aa5a6b50350054d3cc47867824c66ec786f3fbb13e70",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/scribus-1.6.7-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -28445,7 +28444,7 @@
       "openscenegraph",
       "openssl",
       "podofo",
-      "libpodofo.so=4-64",
+      "libpodofo.so=5-64",
       "poppler",
       "libpoppler.so=166-64",
       "python",
@@ -30583,6 +30582,24 @@
     ]
   },
   {
+    "name": "tigervnc-openrc",
+    "version": "20261207-2",
+    "origin": "artix-galaxy",
+    "sha256": "fd84ad0cb62e8b6642d46a9a49e542a4847e36f3d2ec0c313c1e63e21e4557e4",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/tigervnc-openrc-20261207-2-any.pkg.tar.zst",
+    "provides": [
+      "init-tigervnc"
+    ],
+    "depends": [
+      "openrc",
+      "tigervnc"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-tigervnc"
+    ]
+  },
+  {
     "name": "tigervnc-s6",
     "version": "20261202-1",
     "origin": "artix-galaxy",
@@ -32102,10 +32119,10 @@
   },
   {
     "name": "vhba-module",
-    "version": "20260313-63",
+    "version": "20260313-65",
     "origin": "artix-galaxy",
-    "sha256": "2c4634c64d1ae4804a0fe16cda917eee793b7c17c12c261e3e9221c8ac9a55f5",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/vhba-module-20260313-63-x86_64.pkg.tar.zst",
+    "sha256": "68cdb8e01abdfcc26a2745848cb060fefca5a609e5932507da0674e73e48b227",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/vhba-module-20260313-65-x86_64.pkg.tar.zst",
     "provides": [
       "VHBA-MODULE"
     ],
@@ -32310,12 +32327,12 @@
   },
   {
     "name": "waterfox-bin",
-    "version": "6.7.4-1",
+    "version": "6.7.10-1",
     "origin": "artix-galaxy",
-    "sha256": "f4b2ed5744c8b8f68ac1202483878b70b73b9efa71aba267526fc566036639ab",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/waterfox-bin-6.7.4-1-x86_64.pkg.tar.zst",
+    "sha256": "da1711670883e9ceaeae3a40e75d9f98342a71b818684c5e410ed6d905075009",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/waterfox-bin-6.7.10-1-x86_64.pkg.tar.zst",
     "provides": [
-      "waterfox"
+      "waterfox=6.7.10"
     ],
     "depends": [
       "gtk3",
