@@ -2004,10 +2004,10 @@
   },
   {
     "name": "glibc",
-    "version": "2.44+r78+gfcfb867c58ab-1",
+    "version": "2.44+r95+ga19add984c22-1",
     "origin": "artix-system",
-    "sha256": "4ed786921fe28d46d175b300d27f6d9a80e22f2450bca2dd267a1a94528d8eb2",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/glibc-2.44+r78+gfcfb867c58ab-1-x86_64.pkg.tar.zst",
+    "sha256": "2fe66ffae5f5f6a50b76bcbf40c1d7a743ab2492e8b879a48c78ceedd8c31e74",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/glibc-2.44+r95+ga19add984c22-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "linux-api-headers>=4.10",
@@ -2022,13 +2022,13 @@
   },
   {
     "name": "glibc-locales",
-    "version": "2.44+r78+gfcfb867c58ab-1",
+    "version": "2.44+r95+ga19add984c22-1",
     "origin": "artix-system",
-    "sha256": "cce52f581c3c4ea1c0ea3108eda81c003270dfaa1799309d96378fa35da21c00",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/glibc-locales-2.44+r78+gfcfb867c58ab-1-x86_64.pkg.tar.zst",
+    "sha256": "8282686f1fa6bf9901994fc0a7aefcad76da9f2825e51c5ffc0ba6cb6ace70b0",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/glibc-locales-2.44+r95+ga19add984c22-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "glibc=2.44+r78+gfcfb867c58ab"
+      "glibc=2.44+r95+ga19add984c22"
     ],
     "optdepends": [],
     "conflicts": []
@@ -2947,10 +2947,10 @@
   },
   {
     "name": "lemon",
-    "version": "3.54.1-1",
+    "version": "3.55.0-1",
     "origin": "artix-system",
-    "sha256": "ecb9fc8840401d447f4d37e888a4e3b535357f589e773a1096b84a4e506710f8",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/lemon-3.54.1-1-x86_64.pkg.tar.zst",
+    "sha256": "39d8514a6b6bda99e55111116737f76179be0457f7f255cd370995abd9dc1aaa",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/lemon-3.55.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -3000,13 +3000,13 @@
   },
   {
     "name": "lib32-glibc",
-    "version": "2.44+r78+gfcfb867c58ab-1",
+    "version": "2.44+r95+ga19add984c22-1",
     "origin": "artix-system",
-    "sha256": "fd6c25e02e77ba3bd6852e10fdac18dd0099e3b5066def386657d76081dd0713",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/lib32-glibc-2.44+r78+gfcfb867c58ab-1-x86_64.pkg.tar.zst",
+    "sha256": "7c8265c3d3021ab89bd45c66af1d8ab83026c4957bea4e599360328c3ba02e4a",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/lib32-glibc-2.44+r95+ga19add984c22-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "glibc=2.44+r78+gfcfb867c58ab"
+      "glibc=2.44+r95+ga19add984c22"
     ],
     "optdepends": [],
     "conflicts": []
@@ -3422,10 +3422,10 @@
   },
   {
     "name": "libgcrypt",
-    "version": "1.12.4-1",
+    "version": "1.12.5-1",
     "origin": "artix-system",
-    "sha256": "7d1680b267ab7b4a36f904b3cdaf3b66c3d5c77ef3ae155adcfdd81398764617",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libgcrypt-1.12.4-1-x86_64.pkg.tar.zst",
+    "sha256": "fa24e8f7c2f91876b1f2bdb25af6c6c42d479323b4990fc4732cc39113a614bc",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libgcrypt-1.12.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgpg-error",
@@ -3507,10 +3507,10 @@
   },
   {
     "name": "libgpg-error",
-    "version": "1.61-1",
+    "version": "1.62-1",
     "origin": "artix-system",
-    "sha256": "c6e1f5b13ed2ea13a808128b902c408e4ab5b7cc27c0074acf077fb790e8816b",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libgpg-error-1.61-1-x86_64.pkg.tar.zst",
+    "sha256": "7edfc5d2a67eac658ebaf7dc3ea60b077169e9347e82d608a8108317847861dd",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libgpg-error-1.62-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -6590,12 +6590,12 @@
   },
   {
     "name": "sqlite",
-    "version": "3.54.1-1",
+    "version": "3.55.0-1",
     "origin": "artix-system",
-    "sha256": "929f59620cccc115ef2646a92b8307e36a14b6ba5bae994b030cf3bbb8ca3434",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-3.54.1-1-x86_64.pkg.tar.zst",
+    "sha256": "78abccf23ac9efe71a84b70fd0f01d800940631c088614d9a897ceb17d8e5f57",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-3.55.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "sqlite3=3.54.1",
+      "sqlite3=3.55.0",
       "libsqlite3.so=0-64"
     ],
     "depends": [
@@ -6608,10 +6608,10 @@
   },
   {
     "name": "sqlite-analyzer",
-    "version": "3.54.1-1",
+    "version": "3.55.0-1",
     "origin": "artix-system",
-    "sha256": "fa145da4ddc65a2a46a096fc67aeff945534a911193dfa0d1f5a6a3dec2fb44c",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-analyzer-3.54.1-1-x86_64.pkg.tar.zst",
+    "sha256": "d467d349e02d272fcfd1b4aa766c13c354dd557a4368f53e0195bfe341570c4f",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-analyzer-3.55.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "sqlite",
@@ -6623,12 +6623,12 @@
   },
   {
     "name": "sqlite-tcl",
-    "version": "3.54.1-1",
+    "version": "3.55.0-1",
     "origin": "artix-system",
-    "sha256": "e0411c2d76f4e9ea7685f8d9bb7b29013e755482a471ffc1507eeb6e80d7542e",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-tcl-3.54.1-1-x86_64.pkg.tar.zst",
+    "sha256": "44fd7109067d64f30d1f8a318ccf0ac197acde1e07bcedf111f948eda2848ed5",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/sqlite-tcl-3.55.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "sqlite3-tcl=3.54.1"
+      "sqlite3-tcl=3.55.0"
     ],
     "depends": [
       "sqlite",

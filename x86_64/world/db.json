@@ -602,10 +602,10 @@
   },
   {
     "name": "adwaita-icon-theme-legacy",
-    "version": "46.2-3",
+    "version": "46.2-4",
     "origin": "artix-world",
-    "sha256": "38df3070ab7c0e9d0dd63e4d5c8c5cf626884e015740c5038870d5107693d425",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/adwaita-icon-theme-legacy-46.2-3-any.pkg.tar.zst",
+    "sha256": "f11f244859d6ac15569ab3bbfdf6c3617b007c1be449b8d6fd3764ade834d923",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/adwaita-icon-theme-legacy-46.2-4-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "hicolor-icon-theme"
@@ -1710,10 +1710,10 @@
   },
   {
     "name": "apache",
-    "version": "2.4.71-1",
+    "version": "2.4.72-1",
     "origin": "artix-world",
-    "sha256": "9518a12b88463cca244ae630b03af96714ca9fa6176c207d2dff033f7871c388",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/apache-2.4.71-1-x86_64.pkg.tar.zst",
+    "sha256": "5bc7f672005e078ed0a0923ca66b62bd7229e737a31d750e2d74edb2e75195d2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/apache-2.4.72-1-x86_64.pkg.tar.zst",
     "provides": [
       "mod_proxy_uwsgi"
     ],
@@ -2536,10 +2536,10 @@
   },
   {
     "name": "arrow",
-    "version": "26.0.1-2",
+    "version": "26.0.1-4",
     "origin": "artix-world",
-    "sha256": "fd1fed8a4880edb2db33462ab4d32b3c936c6b1e82d0b7a3eba1fea8b5963886",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/arrow-26.0.1-2-x86_64.pkg.tar.zst",
+    "sha256": "2421cb15ed745bac080b9be532ee0280a50b0bcff087f5a881ba74494425410e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/arrow-26.0.1-4-x86_64.pkg.tar.zst",
     "provides": [
       "parquet-cpp"
     ],
@@ -5759,10 +5759,10 @@
   },
   {
     "name": "bootconfig",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "205a2d3448b76b67e879d28e33d44ba78027dc3f61f9cc090938b734c31c0a10",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bootconfig-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "b03f5478b961a279b5b45b36f6284e6c7ed7febff961c650d08e8b9b95c62128",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bootconfig-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -5850,10 +5850,10 @@
   },
   {
     "name": "bpf",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "d1d2d6c324bfac3503d7a5d4d0e3ce22c39ccb4e39ac2785d06ed1bcc81e9776",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bpf-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "eb6d750c0dab029ef753d20acf66356dc3313f6c73e71bd776a00835e0042977",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bpf-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -9103,10 +9103,10 @@
   },
   {
     "name": "cpupower",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "5ead75be72595b32fd318ba710d3b6cc1c111dd71ec1dde6156b45a028242ce2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cpupower-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "6b028018afe1677fd32e38af3f12a31ea6347dbb04bdb2325b7a21dfef68ccf4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cpupower-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -9443,15 +9443,15 @@
   },
   {
     "name": "cups",
-    "version": "2:2.4.20-2",
+    "version": "2:2.4.21-1",
     "origin": "artix-world",
-    "sha256": "dcf31e6ba38fc55da6735e61517a8da0f8f72811f0c8133506089d33d946ed0b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cups-2:2.4.20-2-x86_64.pkg.tar.zst",
+    "sha256": "9a3ac18bceca878b5d8aaf16658a9deb5fc315f7dca39b42b846e867be5d66c9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cups-2:2.4.21-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "acl",
       "pam",
-      "libcups>=2.4.20",
+      "libcups>=2.4.21",
       "cups-filters",
       "dbus",
       "libudev",
@@ -16259,10 +16259,10 @@
   },
   {
     "name": "freetds",
-    "version": "1.6-1",
+    "version": "1.6.2-1",
     "origin": "artix-world",
-    "sha256": "11ebe8dbb16e52d4d156c4a66145269a4a2859f0c5c551d93c1d0d2e9513d593",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freetds-1.6-1-x86_64.pkg.tar.zst",
+    "sha256": "60e586e88576d945438cc6f7ec3b0d3b6bf51601102da0f8410aefe7ab668e88",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freetds-1.6.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -16319,10 +16319,10 @@
   },
   {
     "name": "frei0r-plugins",
-    "version": "3.8.0-1",
+    "version": "3.8.1-1",
     "origin": "artix-world",
-    "sha256": "2fbdd3615b4e4a164aba4c05175a9f5769b7899e60e814c9f9ac04e5527b28a5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.8.0-1-x86_64.pkg.tar.zst",
+    "sha256": "ffe389f4e6daa25335315be492dd4b4556b9c2665e535a4b05b9e65675d49fa0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.8.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -18591,10 +18591,10 @@
   },
   {
     "name": "gitea-runner",
-    "version": "6.1.0-1",
+    "version": "6.2.0-1",
     "origin": "artix-world",
-    "sha256": "4cadaed4e520c5925cf7e4ee26bbd5137750f1e9c85f6ea9d312667caf21bda9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gitea-runner-6.1.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d42950305a1e4afc07adc5883a8b4286302405baabb4c69f8c3ca10f2cd20466",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gitea-runner-6.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "act_runner"
     ],
@@ -19241,10 +19241,10 @@
   },
   {
     "name": "gnome-boxes",
-    "version": "50.1-2",
+    "version": "50.2-1",
     "origin": "artix-world",
-    "sha256": "c219a64993591a70499a4682d08e97e2708c5b7b4abc91d870f91291703ca847",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.1-2-x86_64.pkg.tar.zst",
+    "sha256": "a4418b301914a8a8a4b8204816621de2894b7f3c364b17ce2b36663308df6cc6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-boxes-50.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -19480,10 +19480,10 @@
   },
   {
     "name": "gnome-clocks",
-    "version": "51.0-2",
+    "version": "51.0-3",
     "origin": "artix-world",
-    "sha256": "aeecde8668eaf50fefe92fd7d07ff325d4fbc86cac4c15323f71f896cb45faee",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-clocks-51.0-2-x86_64.pkg.tar.zst",
+    "sha256": "b55487001f529349961645c32db36122acc545f8e2851e95838d56d89fa65a62",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-clocks-51.0-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dconf",
@@ -19498,7 +19498,8 @@
       "icu",
       "libadwaita",
       "libgcc",
-      "libgweather-4"
+      "libgweather-4",
+      "libportal"
     ],
     "optdepends": [],
     "conflicts": []
@@ -21048,10 +21049,10 @@
   },
   {
     "name": "go",
-    "version": "2:1.27.4-1",
+    "version": "2:1.27.5-1",
     "origin": "artix-world",
-    "sha256": "332e2114f6579f11d9f1896a7d55d0db6c2b852483cc137084db91e0c548e613",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/go-2:1.27.4-1-x86_64.pkg.tar.zst",
+    "sha256": "3c399316151e47e2e3ba3b0f7215335b1ca418ff1b9269283285671c55e8dfb2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/go-2:1.27.5-1-x86_64.pkg.tar.zst",
     "provides": [
       "go-pie"
     ],
@@ -21884,10 +21885,10 @@
   },
   {
     "name": "grpc",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "e7f19e1f2b94d8a6c15b85743525be436900dd973d72bb690e643ab3a116b9ab",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/grpc-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "fdb1666bfe4afb37a3a40afb18b9efc257d219e61336580d374e334c896ce2a7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/grpc-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [
       "libupb.so",
       "libgrpcpp_channelz.so=1.85-64",
@@ -21917,10 +21918,10 @@
   },
   {
     "name": "grpc-cli",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "78fa0b83cc659df0a27d2857149169a9e9921ab815b2f9356994a9302d6d1750",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/grpc-cli-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "fa369f726ae400a29dc2f32127329a2d2eabaccf4ed0c5dae79ad2db1d34b830",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/grpc-cli-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -26652,10 +26653,10 @@
   },
   {
     "name": "hyperv",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "7332734f077acae178a9d29ebd07021d1a9fa0bd1a906309c8e277e88deb96d2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyperv-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "a8dab72b3bcc46615e6adf796d22dee06920fa33fad9b2e34156b6020bec422b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyperv-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -26788,10 +26789,10 @@
   },
   {
     "name": "hyprland",
-    "version": "0.57.2-3",
+    "version": "0.57.2-4",
     "origin": "artix-world",
-    "sha256": "43817166f1c5951553cf033dd439007aa233e76163c8f0037b6c72f2cdadba23",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-0.57.2-3-x86_64.pkg.tar.zst",
+    "sha256": "3013428f60413f1f85705ad9d06dbacb140e0ae8f3680ffcf45f23dcaefbe6c7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-0.57.2-4-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -26983,10 +26984,10 @@
   },
   {
     "name": "hyprlock",
-    "version": "0.9.7-5",
+    "version": "0.9.8-1",
     "origin": "artix-world",
-    "sha256": "8803f7a7906c87b1151f3abf81fcec2e2d2ee4860e50fedaa130a8aa8b4ac36d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlock-0.9.7-5-x86_64.pkg.tar.zst",
+    "sha256": "d7f3bbc5bc1e816b216def003d6c5f06deccf9935bef05968fd27eccc5d83d7a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlock-0.9.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -27071,10 +27072,10 @@
   },
   {
     "name": "hyprpm",
-    "version": "0.57.2-3",
+    "version": "0.57.2-4",
     "origin": "artix-world",
-    "sha256": "eb4e4c910583acf2b17141e215562a7832a49ada74a487de2c1e96ea58ea5037",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpm-0.57.2-3-x86_64.pkg.tar.zst",
+    "sha256": "972f36f0669a2e59fb2ce5ba94e4d45023b4c5215e02b11c354809756f8c8105",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpm-0.57.2-4-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -28397,10 +28398,10 @@
   },
   {
     "name": "intel-speed-select",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "74e9577c45e3b674943571cccbdfea1c5922d94e6c896509fe7f858f6ad19e99",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/intel-speed-select-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "3872ba6f2730272a5f7ced3f9e766f23634f6b27a7c70d0ac12719943493babe",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/intel-speed-select-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libnl"
@@ -32139,10 +32140,10 @@
   },
   {
     "name": "kcpuid",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "f95afd225fb587afb93b2bc75b9f75e39076e35d8c61c6bc6d5aff445bce5a4f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kcpuid-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "94596845637a8777550f435a815e1f28d0e0114665fd3f553cf8e872311a0c66",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kcpuid-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -40934,10 +40935,10 @@
   },
   {
     "name": "libcups",
-    "version": "2:2.4.20-2",
+    "version": "2:2.4.21-1",
     "origin": "artix-world",
-    "sha256": "394b7b22e53e1e8d5b4333b14b2c73ac3c13145b9220daa21c4ac4fbe02da6d0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libcups-2:2.4.20-2-x86_64.pkg.tar.zst",
+    "sha256": "d3f94da4b4ef31cb7c8a6a8490a4b59377c8aeae69d93895586f11b08ba0566a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libcups-2:2.4.21-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gnutls",
@@ -43079,10 +43080,10 @@
   },
   {
     "name": "libindi",
-    "version": "2.2.6-1",
+    "version": "2.2.6.1-1",
     "origin": "artix-world",
-    "sha256": "e986c17ad274e3eac583806dbad54c42c90d4f725c8788346e8f812ff94378c0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libindi-2.2.6-1-x86_64.pkg.tar.zst",
+    "sha256": "4b7f0e46af8f55d3645aeed1c7d355403560c36d656b2e628302c3c2cb9a6ec5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libindi-2.2.6.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cblas",
@@ -45382,10 +45383,10 @@
   },
   {
     "name": "libpagemaker",
-    "version": "0.0.4-5",
+    "version": "0.0.5-1",
     "origin": "artix-world",
-    "sha256": "3849e54808335e4e25b362656415d6248025440f6777ea1e2dc1c5a14b3386d1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libpagemaker-0.0.4-5-x86_64.pkg.tar.zst",
+    "sha256": "fe41422fb5595f472ee915f923f3254ee0d3eb97c2e45656eaa29c703c8dc37c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libpagemaker-0.0.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "librevenge",
@@ -49383,10 +49384,10 @@
   },
   {
     "name": "linux-tools-meta",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "1de211fe11276421cd8764ab5795fcea620fe669a2eccd0dfd4d6bb44ea593ec",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/linux-tools-meta-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "660ab12144ae9ec1d686aac23bb48dfc1cb95814ce371534361fab526bd9d334",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/linux-tools-meta-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bootconfig",
@@ -55875,10 +55876,10 @@
   },
   {
     "name": "neovim",
-    "version": "0.12.7-1",
+    "version": "0.13.0-1",
     "origin": "artix-world",
-    "sha256": "8bf17cdb4040c4803158738f5fd137bd5085a0e78f1c3c122fbf28737ecfe2b0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/neovim-0.12.7-1-x86_64.pkg.tar.zst",
+    "sha256": "3608832f505c48abe05c04dbcf283a12d3042e629582f465f6fc180ed4c7b3fe",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/neovim-0.13.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "nvim",
       "vim-plugin-runtime"
@@ -61246,10 +61247,10 @@
   },
   {
     "name": "perf",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "3a40d20240831bf51585dcfd32c9bb2173f6bc80098e77b2f7a3bd7b7fa2544b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perf-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "81229b51db7a270b96ee2ee3dfbc283f2c8a0e34ff517bf0fc255d502a3b1c5d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perf-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -61501,10 +61502,10 @@
   },
   {
     "name": "perl-b-keywords",
-    "version": "1.29-2",
+    "version": "1.30-1",
     "origin": "artix-world",
-    "sha256": "c3a5d8388a68ae09e762703b1f3d97c6a3e7a016325c0bf803e128ed2b1768b1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-b-keywords-1.29-2-any.pkg.tar.zst",
+    "sha256": "00406e56a2ad1dfa154bb1d14889b3e1cfc36f3fd87e8bd47bb62a3a25dbf766",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-b-keywords-1.30-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl"
@@ -63870,10 +63871,10 @@
   },
   {
     "name": "perl-mozilla-ca",
-    "version": "20261105-1",
+    "version": "20261204-1",
     "origin": "artix-world",
-    "sha256": "91d92190e827767d97578a357b8ed3401c79bdd09ffb0afe407e27d62ef17019",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-mozilla-ca-20261105-1-any.pkg.tar.zst",
+    "sha256": "41fd396966d7670ab9609be51a2c69eb30528f5f1757cd0e09286302e09930a8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-mozilla-ca-20261204-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl",
@@ -64640,10 +64641,10 @@
   },
   {
     "name": "perl-scalar-list-utils",
-    "version": "1.70-2",
+    "version": "1.71-1",
     "origin": "artix-world",
-    "sha256": "43d9e37386ee7dc2c1ba30eb7e2e25902e97633597f2ef95cf0ba7c3767308ef",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-scalar-list-utils-1.70-2-x86_64.pkg.tar.zst",
+    "sha256": "30f7674a7b20581262a696812db2b9aa4469ecaf08e06647d079c3d0aab3912d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-scalar-list-utils-1.71-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl"
@@ -65542,10 +65543,10 @@
   },
   {
     "name": "perl-timedate",
-    "version": "2.35-1",
+    "version": "2.36-1",
     "origin": "artix-world",
-    "sha256": "2f5b9669e6404a7ef538ee52e33d82d134e233a124b063b95dd2c7b9e31d41a3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-timedate-2.35-1-any.pkg.tar.zst",
+    "sha256": "d24ba8582e4177f8e0239bab1b236687ac947f274831cd25cfbac04f2e07624e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-timedate-2.36-1-any.pkg.tar.zst",
     "provides": [
       "timedate"
     ],
@@ -65862,10 +65863,10 @@
   },
   {
     "name": "perl-yaml-tiny",
-    "version": "1.76-3",
+    "version": "1.77-1",
     "origin": "artix-world",
-    "sha256": "36af453e5c67e4290ceaacdc619c2d382fcf82e03f2006a0b1c463317120608d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-yaml-tiny-1.76-3-any.pkg.tar.zst",
+    "sha256": "2fc50dc709566f7c9d65b23d2e68fe8c4f8c681da22b01341e8a2c404ec803e1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-yaml-tiny-1.77-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl"
@@ -66197,10 +66198,10 @@
   },
   {
     "name": "php-grpc",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "314c3a2b442190463399fff3c46119d949e326cf823885e978067dba43fc1361",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-grpc-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "92f1454428fd2b65682ed339f7af2405a3518174e94c15e3980a0c36f1da3f99",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-grpc-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -66391,10 +66392,10 @@
   },
   {
     "name": "php-legacy-grpc",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "b73eb09ea297716cf90468ce4cdc6949c1578bdc4be10bcf302ba373db197191",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-legacy-grpc-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "1849e5e9460b2757e1a99d0dc05016838d329b11e31c5b68b4223548ddca203a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-legacy-grpc-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -77544,10 +77545,10 @@
   },
   {
     "name": "python-grpcio",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "4360a01030273007941514fd0e56afba5092137e405be58f64a1a3108334a611",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-grpcio-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "3d3d1c77228cb45212b698709e12cd6d4c70e279f41cc14bb7bd53256bee8d99",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-grpcio-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -77567,10 +77568,10 @@
   },
   {
     "name": "python-grpcio-tools",
-    "version": "1.85.4-1",
+    "version": "1.85.4-2",
     "origin": "artix-world",
-    "sha256": "1079fc9dc911c4b5ef7f7e59cfc6b241e16ba408bd71c4149b4ac17b0e115d57",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-grpcio-tools-1.85.4-1-x86_64.pkg.tar.zst",
+    "sha256": "442253508843b2cf4091b159cb625ab185d79d3af145182ff43e9c4c58d50ec8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-grpcio-tools-1.85.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -97501,10 +97502,10 @@
   },
   {
     "name": "qt6-webengine",
-    "version": "6.140.0-2",
+    "version": "6.140.0-3",
     "origin": "artix-world",
-    "sha256": "8e85a108535c03e373d0d02700e9ca03c69bbffabc30174db59d761b4ff1f9ca",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qt6-webengine-6.140.0-2-x86_64.pkg.tar.zst",
+    "sha256": "403c1cfdc274101efe1458fcf30f9e7cea60045b90821cf58848c0eb88506645",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qt6-webengine-6.140.0-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
@@ -98369,10 +98370,10 @@
   },
   {
     "name": "re2",
-    "version": "2:2025.11.05-6",
+    "version": "2:2026.12.08-1",
     "origin": "artix-world",
-    "sha256": "ab615e6b90ab37af82cf72268fd813be95d3e3a70f0082e32d1c54b5cbb4e361",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/re2-2:2025.11.05-6-x86_64.pkg.tar.zst",
+    "sha256": "1d02b91a37d128bc9ab421e23b3854d2b53313e6183263ec4cb002c42a79c0f9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/re2-2:2026.12.08-1-x86_64.pkg.tar.zst",
     "provides": [
       "libre2.so=11-64"
     ],
@@ -108711,6 +108712,93 @@
     "conflicts": []
   },
   {
+    "name": "stunnel",
+    "version": "5.82-2",
+    "origin": "artix-world",
+    "sha256": "003b5c55f7710d660b730aac91301c9b629741d192e6930ba0ababe4a91ca705",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/stunnel-5.82-2-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "openssl",
+      "perl",
+      "libnsl"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
+    "name": "stunnel-dinit",
+    "version": "20211103-4",
+    "origin": "artix-world",
+    "sha256": "d9cf242b2dc5b43b7630f32007f7d4d32b1c6cccb95022b9c0fc53b8fcfd1884",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/stunnel-dinit-20211103-4-any.pkg.tar.zst",
+    "provides": [
+      "init-stunnel"
+    ],
+    "depends": [
+      "stunnel",
+      "dinit"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-stunnel"
+    ]
+  },
+  {
+    "name": "stunnel-openrc",
+    "version": "20261208-1",
+    "origin": "artix-world",
+    "sha256": "099a84998360c8998d091e99662f08d9bd1fe6e53cc520bd79123fd2b61af927",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/stunnel-openrc-20261208-1-any.pkg.tar.zst",
+    "provides": [
+      "init-stunnel"
+    ],
+    "depends": [
+      "stunnel",
+      "openrc"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-stunnel"
+    ]
+  },
+  {
+    "name": "stunnel-runit",
+    "version": "20200425-3",
+    "origin": "artix-world",
+    "sha256": "5da81f9d4c364b6a09c3197768cec6b2414a4b83d365e8f14fa0246e6a451b55",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/stunnel-runit-20200425-3-any.pkg.tar.zst",
+    "provides": [
+      "init-stunnel"
+    ],
+    "depends": [
+      "stunnel",
+      "runit"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-stunnel"
+    ]
+  },
+  {
+    "name": "stunnel-s6",
+    "version": "20261202-1",
+    "origin": "artix-world",
+    "sha256": "9dd5438c40b7dfefa3b2d878dd728998add12af4be8c82745a72cbafe5ba4cce",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/stunnel-s6-20261202-1-any.pkg.tar.zst",
+    "provides": [
+      "init-stunnel"
+    ],
+    "depends": [
+      "stunnel",
+      "s6-base"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "init-stunnel"
+    ]
+  },
+  {
     "name": "subversion",
     "version": "1.14.5-6",
     "origin": "artix-world",
@@ -118473,10 +118561,10 @@
   },
   {
     "name": "tmon",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "b504436d0b009781ea36556f9dda457fb44e2befd23f1be77c0d4c1b54fad353",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmon-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "25cbb8dbf90e4f9bb15f7877b3793f3d59f35fb3a1b656db81371b83aa9d95c0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmon-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -119485,10 +119573,10 @@
   },
   {
     "name": "turbostat",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "3b7b4b7b322007cb27a463ac2b6cf3bda304afb6613103e7fb18b218ad8debcb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/turbostat-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "698105e2c81a485bd26a30c25d8648ba74201046a327c35cd2ac250d2e6f224c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/turbostat-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -120518,10 +120606,10 @@
   },
   {
     "name": "usbip",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "943a836796d6957043c16ce9cfaf09badb0d2f7ba983022fdb3c2b9b201ffae4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/usbip-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "ad2a77c6c281c7cc57ccda4205a41795b6234db24cbe88502039acd6a0af7e7f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/usbip-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -125926,10 +126014,10 @@
   },
   {
     "name": "x86_energy_perf_policy",
-    "version": "7.3.5-2",
+    "version": "7.3.7-1",
     "origin": "artix-world",
-    "sha256": "c1d0170808283059da741602a1ddd51c1b18f7cc158c5154ad97cfb61c133970",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/x86_energy_perf_policy-7.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "c1797c9c6779fa621c326da2364b97600924c6776ac206bed439e729cc346140",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/x86_energy_perf_policy-7.3.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
