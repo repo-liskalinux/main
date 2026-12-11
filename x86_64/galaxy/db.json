@@ -5841,10 +5841,10 @@
   },
   {
     "name": "engrampa",
-    "version": "1.28.5-3",
+    "version": "1.28.7-1",
     "origin": "artix-galaxy",
-    "sha256": "f324107b0fa55dbd2e9079192252298074365a3e662a57544b89c3f155c1df2b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/engrampa-1.28.5-3-x86_64.pkg.tar.zst",
+    "sha256": "51d0fb407f18a213b44e5ce10df3f0a3f6a3057ad0cf171191412a2f2742c2d5",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/engrampa-1.28.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -22549,10 +22549,10 @@
   },
   {
     "name": "marco",
-    "version": "1.29.0-2",
+    "version": "1.29.0-3",
     "origin": "artix-galaxy",
-    "sha256": "32726be8e91a97ba66c50a7d4e235f8a6d4868a8f1dd6994bd5c2537aae303cf",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/marco-1.29.0-2-x86_64.pkg.tar.zst",
+    "sha256": "891a2bd8c6ae28cf102e13a65f119c32c84fa1627d0c45b75fed1291e06f780f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/marco-1.29.0-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -22581,7 +22581,7 @@
       "mate-settings-daemon",
       "pango",
       "startup-notification",
-      "zenity"
+      "xenity"
     ],
     "optdepends": [],
     "conflicts": []
@@ -26223,10 +26223,10 @@
   },
   {
     "name": "nvidia-580xx",
-    "version": "580.196.07-2",
+    "version": "580.196.11-1",
     "origin": "artix-galaxy",
-    "sha256": "ec7fc65fbe871301792b090e6ab53b95a78af8b59487570738adccaf85de8280",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-580.196.07-2-x86_64.pkg.tar.zst",
+    "sha256": "6093090d7c3b68dfb6ca0d433a7516d95c8ec916774b3b9bff97fbb27a177e8c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst",
     "provides": [
       "NVIDIA-MODULE",
       "nvidia",
@@ -26234,7 +26234,7 @@
     ],
     "depends": [
       "linux",
-      "nvidia-utils=580.196.07",
+      "nvidia-utils=580.196.11",
       "libglvnd"
     ],
     "optdepends": [],
@@ -26245,17 +26245,17 @@
   },
   {
     "name": "nvidia-580xx-dkms",
-    "version": "580.196.07-1",
+    "version": "580.196.11-1",
     "origin": "artix-galaxy",
-    "sha256": "5b1bdbe5153325891ea2df420132529cf2d2f0670af8e807aa33e1295959e89b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-dkms-580.196.07-1-x86_64.pkg.tar.zst",
+    "sha256": "9e01799f5c5ff1e0798ab44667a265097a1d7a2b62a6ea60e3378bceac65a311",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
     "provides": [
       "NVIDIA-MODULE",
       "nvidia"
     ],
     "depends": [
       "dkms",
-      "nvidia-580xx-utils=580.196.07",
+      "nvidia-580xx-utils=580.196.11",
       "libglvnd"
     ],
     "optdepends": [],
@@ -26289,14 +26289,14 @@
   },
   {
     "name": "nvidia-580xx-utils",
-    "version": "580.196.07-1",
+    "version": "580.196.11-1",
     "origin": "artix-galaxy",
-    "sha256": "fa34c48ed18593e66a93c45c1b7120b02d621cb9a4e914b5edfd3025f7edb48c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-utils-580.196.07-1-x86_64.pkg.tar.zst",
+    "sha256": "899c1306fb09a8987dd975e100dcd4460344bc69556dddef87638dd295f79008",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver",
       "nvidia-utils",
-      "nvidia-utils=580.196.07",
+      "nvidia-utils=580.196.11",
       "opengl-driver",
       "nvidia-libgl"
     ],
@@ -26844,10 +26844,10 @@
   },
   {
     "name": "opencl-nvidia-580xx",
-    "version": "580.196.07-1",
+    "version": "580.196.11-1",
     "origin": "artix-galaxy",
-    "sha256": "a2b88f6cba43ab63f6bc3661fd8e3ce633fd9d07bd805c80cec96ab9c9916401",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opencl-nvidia-580xx-580.196.07-1-x86_64.pkg.tar.zst",
+    "sha256": "b1c935c963c7b626e4a56b8c07d9dfe17508bff54d448a9b13f3e5642bdc4796",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opencl-nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst",
     "provides": [
       "opencl-driver",
       "opencl-nvidia"
@@ -28690,10 +28690,10 @@
   },
   {
     "name": "pluma",
-    "version": "1.28.1-3",
+    "version": "1.28.1-4",
     "origin": "artix-galaxy",
-    "sha256": "f5a37cdce005a5dc19f95e68c403d6945ca8e0da910e52deebc7d1d024ee0142",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/pluma-1.28.1-3-x86_64.pkg.tar.zst",
+    "sha256": "6de6b212eeb0958029f2508fab0cc10967ad36acfe092aab0e1e65dfba76aa0d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/pluma-1.28.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -28712,7 +28712,7 @@
       "libxml2",
       "mate-desktop",
       "pango",
-      "zenity"
+      "xenity"
     ],
     "optdepends": [
       "python-gobject: for External Tools, Python Console, Quick Open, Snippets plugins"
