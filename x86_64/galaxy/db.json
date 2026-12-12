@@ -32743,6 +32743,26 @@
     "conflicts": []
   },
   {
+    "name": "sl-artixinstall-git",
+    "version": "0.5.0.56-1",
+    "origin": "artix-galaxy",
+    "sha256": "5efbbe352562f7a2ac555d8144f7f38ff9552c13df2b528732660dd04c1967ed",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sl-artixinstall-git-0.5.0.56-1-any.pkg.tar.zst",
+    "provides": [
+      "sl-artixinstall",
+      "artixinstall"
+    ],
+    "depends": [
+      "python",
+      "python-textual"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "sl-artixinstall",
+      "sl-archinstall"
+    ]
+  },
+  {
     "name": "smokeping",
     "version": "2.9.0-1.1",
     "origin": "artix-galaxy",
@@ -34226,10 +34246,10 @@
   },
   {
     "name": "thunderbird",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "5269e4213a57a70f4d05ef3dd243e57c5777725449eaf958865c30c9ec4411dd",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "59a4e64d6da2479d2ab64be9eefccfb258be15f7bb3bbac797254982e9048644",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -34293,819 +34313,819 @@
   },
   {
     "name": "thunderbird-i18n-af",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "7973539d30231c4353739243ff9f261dca7bf567906c193c1fec8dd03357630c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-af-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "382ad16b0fa09e9f3c6b68a830f407bee089bf9b5f4f68b2cd35d136d2ce45f9",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-af-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ar",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "585b067dadfc8c205ae8791fc8d24470cdebfb432e28ed8afb027144ae33d536",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ar-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "000558bbb2caec49486e8b9a0d05db8e90a0f3410b0bb9b2d8f287be36104a0d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ar-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ast",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e3932409e9d2558796bcb7227a9d28d99dbfeef6fa90521768d30cc3a92e6ce4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ast-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "85a03e206c9271a4c525d062df98d61569c03d13e30a59acf865e092445b2b48",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ast-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-be",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "1b20c57755af07f11e9d4a0e11feb74dbd7da9e4bbb36c7743cdb5b123be92ba",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-be-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d7f01567ed156d0804aaf3c0f6c299229f11e18e1bcd2b5c28279337307d995a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-be-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-bg",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "6ea9f7afd3bf2d5b33e2302a93a75f117c7428fe46186a062e7b3fbc5fad7b5e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-bg-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f88cb4b9d46af2d7fe35b752c080e829b1e5d5abafb2025c0849918b65237919",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-bg-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-br",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d017bb20e15a2bd9c19ce54b9e7b6155291a11cf19c5ff048dafb2216fb99e6b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-br-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "111bbd1feae13d154d66952cf9f70500db4799122f200c77e40797d22829a7b3",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-br-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ca",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "6dca4121910e353f089b8b69514b0622a88fafd7364e4f1d201ce8cc00cbbcc0",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ca-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "ffee858e62b9fb72703bd1a04b4187118a09e347c386e8bd576a8be144c70cda",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ca-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-cak",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "1b7f2470b4ee78524e3d7a174eebeec79b36bed34177dadf4c73277a889a8f11",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cak-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "7ce2e05aa8315d8ecda489323bcedb2a83f659dd9a42d55ce49a04c850d19bd2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cak-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-cs",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "4a346b41ff13535e963c87740c0a2d1d054769315a0738eb6863efbdbff06ed4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cs-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f651eb76ee2e9710374530e27417d1e6ed55ae2a8571688f60c4f8bbbda91a18",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cs-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-cy",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "3eaa67bb0c2f8be31f00d47ffeb1c92956ad0d7170e1fcbffe964b9e66a4e5e1",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cy-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "271a53c2946d47b867ed8a1b6b5c49354da164d9bdd6faec59be3a7ef804c350",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-cy-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-da",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "877f57fdb25e74c218952f9b855b124906e79d6c1cc590e4e01df1428284a589",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-da-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "a05de1ecd6bd148c3d0a4b1374561998eafed5887022099813f37fbb3d83ff2d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-da-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-de",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "99bfca153e670617faefa36a10ca57af374dcfbbaf1899ba9e424221190696ad",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-de-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f0fb9ac7bda382cf216cc6827672e4038ba27d8584447fc79eb6f1be8e4f11fa",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-de-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-dsb",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "41fcb88ba6013c443d6cbe8648e2ac116d161a8d3b6bb812fda6660250fc913e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-dsb-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f4a3f1608b6c9b2c664f8569c778167960bb3a63baa6eef65b4e4fee89821470",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-dsb-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-el",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "41a2669193a91c97b40f1c8d33c57088029a19fe8d33b625a4a8d24f73975d01",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-el-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "33e671b182652e5d5968db869ed4db48c5ccd916ac89e77d784d563a0a06d181",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-el-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-en-gb",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "795e58a54036dde2330ff5bd100432a7c75a102d2c1a4e2644719d274ba26c8c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-en-gb-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "378aad3d800ca220640b52855a001532dcdfce2b663a3fc2f8b9c0e2c6eb030d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-en-gb-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-en-us",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "fed8040a2e5e4d4ed6ac78b8ac0f9f8c04d1900afcdbb75deb32e317f85d1cde",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-en-us-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "898b700251610dab6f58674e6f93575d380044efcad478a241529ea497680bea",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-en-us-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-es-ar",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e510ebc3c109e9594766a623cb4dd5fbddcad9a7b15fb355f5a919a367d6aeef",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-es-ar-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c917eb45a640df5556e3b4d9a57c33c2e5e0a41ac2b4f1a1d3e5ae1987a66bee",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-es-ar-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-es-es",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "a3541254c6a0339c6e0e792bd3a632cfb5836b04cb0b8ee49cd8bb8b46891cb0",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-es-es-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "e7f945da9d3b8ac088d587db865ce2866667809c855becc7ab0265379c363384",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-es-es-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-et",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "488f08ffb6d8691d76336a51bfdb4461d4b3caac4c4dcb01b85c638d42b30165",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-et-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "57fc72152b6c93fbd5022ddd6f1407cfb6a30e18431f127511f3e447288656c6",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-et-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-eu",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "1578a67c02b0568312e96cdf627e41ce1247316a283a2dc461e4da2a2fdfca02",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-eu-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "5f9a5fd4a455208840554d5cda6cdf6934c1067bcba62755fd28b2d2390a7db9",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-eu-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-fi",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "801b7d0b837c4a32c51f492a753b673cad2b87e999bf1cc4ca489bf5e350a75f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fi-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "08239bbac7e61ec570c7fae7ef6323786fc6ff72e505dfac4ef592fab4140b9b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fi-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-fr",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e6af3347806fbb659e6b25bbe25be29a4a987258d7dd2cec1ab2887fbc96bfd2",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fr-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "e9b93f2131547798f56e83536b403c59866e881eaab0fade80b3289c1fe85b5b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fr-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-fy-nl",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "ec985f1f314431dbb9bc90dc0a392578be96a54301fa15897dc971d8d3fc8c3f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fy-nl-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c2a6e97dc8fd1dd856c0a6c956e7fcf87a6e781b1d395b0d26bc3db8914b364e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-fy-nl-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ga-ie",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "5801991d1fda62aac698f3ad4559a18125eb3bff00632fbd30ffa838593b783b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ga-ie-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "6dfbed9acb8ab11c34ef9200a65085f327832a73b26220c78d1080c602a4a454",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ga-ie-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-gd",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "5991bdcc7681d6ca472da4833d09da8b78bb844ad9769e296acc959165a05f70",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-gd-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b5d48571293b003356c64fed6874926809200fe1478790270a1564b9e4fd1a34",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-gd-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-gl",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "f5bec028cbe1a4e3fa8910b33b7cb65b67491904c1906669548ab387af76623d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-gl-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c3cd53facd87f73408d0f8a85ec48f4427a8b30c9596dd42b9aed1c640385cbc",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-gl-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-he",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "fcbd60b167a156083dd94219a2cb3e2234e363abac7abaf6d880f75ccb070edc",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-he-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "256b4a7f5213302db49113a7cb600d738a43077cce4994fce47922dac05c64e8",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-he-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-hr",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d5a199650e11d1fcb8ff3be636ffef1a96325be38dd6cf013197cd4b5fa67ac9",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hr-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "90265e0fe8b63236ef2fc658469938501e5a19005565610a6ec4289f51bad30a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hr-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-hsb",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "236b477d373ad5b2ddfaab8e615bf3d7307fcd6c0a29de18c560efcf1f80aae1",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hsb-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "429d99f6de0d23578b828011ea018bc4ac4fb572a622944307856330c5d491bc",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hsb-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-hu",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "fc7d9c8147fe9b749e6b0332afbb0495b2e021a62151b12c321be12519b25d46",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hu-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b24b26dc1f823ec4bd481f66b960b6c960f9304116fd349f3aa90d8a6a77804f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hu-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-hy-am",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "bc70acb60df69ba5ae3e69cdb7eea0419ceb3b14cf63a3e44ef7a4d309ea4741",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hy-am-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "266a86f6f294b059a590907588d462e55c19048cf40733a1bd670c039f33bfc6",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-hy-am-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-id",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d678c45c6a1a72464562848d96ca4f964bf30736c51ad47678d90fc3bbdec50f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-id-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "604f82b75fb94d2b100f6af15c46640ca46d8a29b2d221b92019ed63631ced54",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-id-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-is",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "106d8204496d25cc1971dd892946aa7ce1b0cceab4b581421e55ca35ba7fb9ee",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-is-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b3653d536d0e08b621d3a36ed13ea929f53e522481dd63b38f1d8335855856c6",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-is-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-it",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e3d69d8e3b5a1e909354ae9afc5222fb76fcbd663f0ada5edc89cfb00baa3221",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-it-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "13dbfd4166eab83d9be363e3d0f46f1b8b19e792cf3936258632a8043dec6234",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-it-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ja",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "87a3706113a97f2489ddb0375231e3405144c4ef0ec7d83c8b267b267e31d948",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ja-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "e1030b85a664d7fec6f146c532502841a3f9d30dc5ec230dbd3d1f3ce08b2654",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ja-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ka",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "a1e6279f2240c771ead80ddd5079b4ac909642bec335e8260a83715530716066",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ka-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "dd5bcf7b3637251e3bd107e41f282a3f660e9cbb5470c131d966bc73f0cf092a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ka-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-kab",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "2727a8b1ddc48f1d5b04d299ed01088a0f73429c1000f1ac5284f75b17fc5954",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-kab-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "5b4623953e0c893698cc475f9d27d97f055936d72a39abc0c33171c38d4db3e1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-kab-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-kk",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "fd738b715201839ef1999b070b4bc242190306dfc10cfcef1942441b5ca38a24",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-kk-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "38937616bc9abfdea6f1405881fa0d43a6617b86a22b009673c6427bd984a2b1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-kk-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ko",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d63f1ca1594fb05e270dbd053d6437a9315f281f79fc66e84a1dfeeb43c57e88",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ko-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "8b223b97e77e18ceff05bd577930356d98359116ba6b4b905246829e175c3a61",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ko-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-lt",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d02cfb9ab2741ad8ff18382e2672a96014629955ede03904d329c780e0cca1f7",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-lt-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "26abc1d464ce452730656d4334fec27c443599294f303edee31c3a797d9bbbe0",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-lt-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ms",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "735ca474473b5de457afba01976a4c9421f696257978f1a2aec417db0af1de87",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ms-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c25867ae18b4184651448243a6f26bcb0b4c2687e8248b660ac1f9a69d754d91",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ms-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-nb-no",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "8070bfe51137408ad2758e1fa645023f2f89333cc939a346773aead146bbcdba",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nb-no-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "023edfb5774a9b90bafcc0c4f6bc706e483fb9b37a276f90f342bc9c8612952a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nb-no-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-nl",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "c30bc5a4fd3d7fe5d68773f0e273e75f15d59bf53e6eea3dce63b3a9089d4e71",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nl-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "68b3284bdd88c37a72217e54a3c18a04c124e74ae2ef98526b3c6e9e48556c5d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nl-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-nn-no",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "16d6af98c4c9656b1ce062b02009a13132db0c52ebff72a4e1bfd6f088f51239",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nn-no-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "fb528104d1f49b1999caca96c123d4bb35203ee2f4403e38eadc97a9237d8f04",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-nn-no-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-pa-in",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "dd903945f3e6ebc6c63d0cc3f8e0dfa17b533fa2375d123e977ab449279bef83",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pa-in-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "816061b8332f86efa0753d5aa5dd24cfb75f47c86aaec0350ee4d41ca50d06cc",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pa-in-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-pl",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "3481ce864f0e5c3511e498a35554ad393993e94bf2ba715cd6d1e8451a934f38",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pl-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "a497a315fdd6b7cf5e580d3594a836cc275e11bcd5c212d878c95a09b5dc5ebe",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pl-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-pt-br",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "4e3e63559492c796d1a6c858c3cfbc0e30d79605ed0707339877fcad472e899b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pt-br-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "4389eabd653b04a580a21f6f6f2e6fe881ea7a75eb1881f40b839a4c8c8fe0af",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pt-br-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-pt-pt",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "07719b21f717a996cec86980fa312f803d8b2b5111a88dcdac1a3f1d4b3d87cd",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pt-pt-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "82b86ec1b086ae5375411cb5e1a64d9ce5850e7e6c4380960f746e9acd4d65e2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-pt-pt-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-rm",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "45647879e348ca8b154122e0ac99af1336f852f29a3c7a60434b3eb997197027",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-rm-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "aac51b23de366de4ed5f6bbdb98e508877ac1b99904c662c19acaa08faef52fe",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-rm-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ro",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "417ca85075fd33f9dc150e2160566ac03d3112666db7a16b558800ec79f3c1b8",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ro-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "1791a3f99d1c65851d99f361b5346f783ebcdc2ff8bcad0bd0b098bdb64bc368",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ro-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-ru",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "ac8faada5de3f0941b8a4ab60ea2d2de7f07e0dee0d8c7ea6df4510ec0595f6a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ru-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "4e0ee45a6d24e5d83cf537ff124eed75804050a753d80bebe5900fe9d4d9c9b7",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-ru-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-sk",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "de541f286f4f1f185d64bf399fa7485d2b1d9e4d22fd0b8360905957a469d59d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sk-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d0acc9b43377764df2843df25af206404b54748643c708377c9a4b6107322d1f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sk-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-sl",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "16c5573e9033d3f4925ea99ed51bbd310f8fb734316f281b0ba93e9dc681dbf3",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sl-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "db9018c6847113bda57e8f9dcb1a04467aba7a35f691ece66c8352971921b026",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sl-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-sq",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "a23f0be832f84f010d60a8ab3e25fb35d45da9ce24faf31560249c9c3a70298a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sq-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "e66da5a068c65bcdf761fe17aea56370e1da9fcc91bf2c2e6b7ec4c69589517b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sq-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-sr",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "7a7efc7b25aa1424d82b28037939c6ec4dbfd4d363c528152575dbb8912daf65",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sr-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "0ef13321ff51b07a571605ecd29e6836ffcfa5826b858084b9dac799528cebfb",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sr-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-sv-se",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "987238206195f2c7fcfa9338d35c1445660022ce13f725946cdc415e2b0d2d3e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sv-se-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "15cffbcf557e6d65f3084cc96328ff94d5e08a1075fe1dbed38efcf9bb4ceff2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-sv-se-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-th",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "5a4de171ff141bed7fe4581705d9606872c9704da581a462053033266686e00f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-th-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "4217d0f7f2fb84f3580358fad27785eff3fce050ed67fc56be2694877b35a9ee",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-th-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-tr",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "1583ea007ca58a72dc65cd52b85dfa6c14b92ba5ff13ba73b4ba1a9f5670bb1a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-tr-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "6137055654295dd29bde22bcf273ab5ac6c35f4b1901a3c20736c395453034d1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-tr-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-uk",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "258195b3957a2e11a2e4a581fbbe5d3a5f673d75f85134fa9135b1e707e72974",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-uk-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "3cfb68af835c436eca7ddbdc17e2b0aab252ea7ad063e8d29472afc593ba46d7",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-uk-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-uz",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "3ee565963f59908bf9872dea0f99875ff7f3cc3c4ec8ba999fdbab2697beb259",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-uz-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "9d9309a9198136f42baf1bdee49a44bbe2fd5b5b21cd8e17b3b98ec46196b129",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-uz-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-vi",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e621e15ed364ef91bfc17690b96a6b58f07053b5f686f6413c945e958f5eba1d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-vi-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "cb809722b327fd81916ed6160a5d003c5bbc8fd09552b8535f142bf2228b77e1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-vi-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-zh-cn",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "82326d8b3d8b3417d7a036fedefb72089e3da3e04051629bf47e6682d922bc39",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-zh-cn-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b5f4fee35b68bf489a08864f29868a16ccacec0c9bf6d60cfdb27dad10d0342f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-zh-cn-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "thunderbird-i18n-zh-tw",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "origin": "artix-galaxy",
-    "sha256": "0398ab03f852c00ca484ddcb0278f298c02a5d138d3cd78e45f05f73b5575564",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-zh-tw-161.0-1-x86_64.pkg.tar.zst",
+    "sha256": "71a7254b5cea9da2b5194c476fbb653e4e041999b40a815cd40f322c54543d12",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunderbird-i18n-zh-tw-162.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "thunderbird>=161.0"
+      "thunderbird>=162.0"
     ],
     "optdepends": [],
     "conflicts": []
