@@ -216,10 +216,10 @@
   },
   {
     "name": "anki",
-    "version": "26.09.5-1",
+    "version": "26.11-2",
     "origin": "artix-galaxy",
-    "sha256": "337c930b47b311ab5a748a6587f7fe35ad4e392effb507856f9945b7d5011a25",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/anki-26.09.5-1-x86_64.pkg.tar.zst",
+    "sha256": "5540576ad0433848f7232786c8748991864a9550e08eb7f45c74869d20c1dea2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/anki-26.11-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -232,7 +232,6 @@
       "python-flask-cors",
       "python-jsonschema",
       "python-markdown",
-      "python-orjson",
       "python-protobuf",
       "python-pyqt6",
       "python-pyqt6-webengine",
@@ -249,7 +248,8 @@
       "lame: record sound",
       "mpv: play sound. prefered over mplayer",
       "mplayer: play sound",
-      "texlive-most: render LaTex in cards"
+      "texlive-most: render LaTeX in cards",
+      "python-orjson: faster DB operations"
     ],
     "conflicts": []
   },
@@ -1448,17 +1448,17 @@
   },
   {
     "name": "bleachbit",
-    "version": "6.0.6-1",
+    "version": "6.0.7-1",
     "origin": "artix-galaxy",
-    "sha256": "18ee7b750cf3288895c1c6aa1bb7adea0fc8948b693a2b3d7f69bdb6d40c5d40",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/bleachbit-6.0.6-1-any.pkg.tar.zst",
+    "sha256": "8490a5686da061ed0fb1310cf1df71cf2ee9677d03b130c7654a2e8a6d56d5e7",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/bleachbit-6.0.7-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
       "gtk3",
       "pango",
       "python",
-      "python-chardet",
+      "python-charset-normalizer",
       "python-gobject",
       "python-psutil",
       "python-requests",
@@ -19526,10 +19526,10 @@
   },
   {
     "name": "libsidplayfp",
-    "version": "3.1.2-1",
+    "version": "3.2.0-1",
     "origin": "artix-galaxy",
-    "sha256": "06f8555b0cbfbe832a0b059420af4a5e3bef32612fb7decb529ad994e86b0834",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libsidplayfp-3.1.2-1-x86_64.pkg.tar.zst",
+    "sha256": "6a1d33303b66badccc9a82455428c001039fd6d966de1d2c14250c83a5ce4065",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libsidplayfp-3.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libsidplayfp.so=7-64",
       "libstilview.so=0-64"
@@ -27327,10 +27327,10 @@
   },
   {
     "name": "orage",
-    "version": "4.20.3-2",
+    "version": "4.20.4-1",
     "origin": "artix-galaxy",
-    "sha256": "fd33fac525a437ec545dd7b60b93021c98c2141f234c7b77c98dc69db528421f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/orage-4.20.3-2-x86_64.pkg.tar.zst",
+    "sha256": "e9cc404196c1bf428019a4b7cc097e870c98bb4bdcb2d677b1e9223d6eeea893",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/orage-4.20.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -32650,10 +32650,10 @@
   },
   {
     "name": "signal-desktop",
-    "version": "8.37.0-1",
+    "version": "8.38.0-1",
     "origin": "artix-galaxy",
-    "sha256": "d5dc0464403ba8b00d3f517446ebb54d584efeffcdd809ad40aca6930ecfe596",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/signal-desktop-8.37.0-1-x86_64.pkg.tar.zst",
+    "sha256": "74ff5313a56b6fd21cb0f4f388225ed87076478e05a76ec92a9bf973e3429cab",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/signal-desktop-8.38.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
@@ -33950,12 +33950,14 @@
   },
   {
     "name": "sysbench",
-    "version": "1.0.20-2",
+    "version": "1.0.20-3",
     "origin": "artix-galaxy",
-    "sha256": "e8b60b015eb96c1b5b6f63f7e23ee31ccddbacede50e838348fedd580de60a4a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sysbench-1.0.20-2-x86_64.pkg.tar.zst",
+    "sha256": "467874f3e86bfda54f6ade510bec5bf7be3e2e1d512f588449b580205b589693",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sysbench-1.0.20-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
+      "glibc",
+      "libgcc",
       "luajit",
       "mariadb-libs",
       "postgresql-libs"
@@ -34170,10 +34172,10 @@
   },
   {
     "name": "thunar",
-    "version": "4.20.10-1",
+    "version": "4.20.11-1",
     "origin": "artix-galaxy",
-    "sha256": "c3f3c998c50076986250a323b990efc0152b08b2ada97f2b88b1737454fb2f55",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunar-4.20.10-1-x86_64.pkg.tar.zst",
+    "sha256": "e736ef7ee4f2099843eb68041241e82162cbd645936c794a69a326a46da56f19",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/thunar-4.20.11-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "desktop-file-utils",
@@ -39701,10 +39703,10 @@
   },
   {
     "name": "zed",
-    "version": "1.31.0-1",
+    "version": "1.32.0-1",
     "origin": "artix-galaxy",
-    "sha256": "058412be4ca19980722ef02f7da05ddccb94e676a00e531d63e0a466333450a5",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/zed-1.31.0-1-x86_64.pkg.tar.zst",
+    "sha256": "8fe618d565d4634352bd6c5113158a66b426ac4b284b02cfae2e5965e1a4bfa2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/zed-1.32.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",

@@ -3092,13 +3092,13 @@
   },
   {
     "name": "atomicparsley",
-    "version": "20240608.083822.1ed9031-1",
+    "version": "20240608.083822.1ed9031-2",
     "origin": "artix-world",
-    "sha256": "028e8368b521f72df547554b6898b957f0d9637ac015ad1ce2ede918dbd75c21",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/atomicparsley-20240608.083822.1ed9031-1-x86_64.pkg.tar.zst",
+    "sha256": "a88af8e7b5915d7e8ddc0879ebfb3124a5165c1afc39420445e43bd3b2df063e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/atomicparsley-20240608.083822.1ed9031-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "gcc-libs",
+      "libstdc++",
       "zlib"
     ],
     "optdepends": [],
@@ -4605,10 +4605,10 @@
   },
   {
     "name": "bear",
-    "version": "4.3.0-1",
+    "version": "4.3.1-1",
     "origin": "artix-world",
-    "sha256": "53c0f3e5a68cf122914fa96707bcff22fc4622b0f1a01ab71b29d8eb4b6c98d7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bear-4.3.0-1-x86_64.pkg.tar.zst",
+    "sha256": "aafa0558ca742dd6322de306b7d242e6db593db5e1730de5b6f41fbe0c318727",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bear-4.3.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "sh",
@@ -9883,10 +9883,10 @@
   },
   {
     "name": "dart-sass",
-    "version": "1.108.2-1",
+    "version": "1.109.0-1",
     "origin": "artix-world",
-    "sha256": "e1199fad4e0d418d8d5352794055418684a96d0a52738566683fbf9b737f90e3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dart-sass-1.108.2-1-x86_64.pkg.tar.zst",
+    "sha256": "5f2c475288f7d5bacd4f13836ad0c2dc9963c803c253e200da2688cb2a5b01bb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dart-sass-1.109.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "sass"
     ],
@@ -11050,10 +11050,10 @@
   },
   {
     "name": "dnsmasq",
-    "version": "2.93-1",
+    "version": "2.93-2",
     "origin": "artix-world",
-    "sha256": "a1cf513f3cbd41b98dd4ba687eb077898b0c183561f5673dae2c197d1b1141ca",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dnsmasq-2.93-1-x86_64.pkg.tar.zst",
+    "sha256": "b3a58d4b9ef62addb375dd3d445478417cdcf3d4d137f36175b08ebe7d4be668",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dnsmasq-2.93-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -18647,10 +18647,10 @@
   },
   {
     "name": "github-cli",
-    "version": "2.106.1-1",
+    "version": "2.107.0-1",
     "origin": "artix-world",
-    "sha256": "0e6a245e12985af48172a9f11913992a9fbb7b80c12102496a9c31f855b199f3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/github-cli-2.106.1-1-x86_64.pkg.tar.zst",
+    "sha256": "950af7efb7a33210c79847a7db2e3249ffdbe9554d87829de30067f87796e0d7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/github-cli-2.107.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -30708,10 +30708,10 @@
   },
   {
     "name": "jxrlib",
-    "version": "1.4.7-1",
+    "version": "1.4.8-1",
     "origin": "artix-world",
-    "sha256": "ffc4ce3a8fd2e613a882554ff53996879f2fc6239ad00341811b1b6750ba5526",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jxrlib-1.4.7-1-x86_64.pkg.tar.zst",
+    "sha256": "1914ae0b011ca93f3ffcd7b60700a16d0f7640accd2558e8486f293517b5471f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/jxrlib-1.4.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -46341,10 +46341,10 @@
   },
   {
     "name": "librist",
-    "version": "0.2.20-1",
+    "version": "0.2.21-1",
     "origin": "artix-world",
-    "sha256": "63c0952059ac0500eb7017a42f78f7c614e75b842ccad0b51c0bc32d1ec18cf6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.20-1-x86_64.pkg.tar.zst",
+    "sha256": "436296f093b906afdb18f17261c21054c9526def5b2fa43d28cf4d15a40e96c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.21-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cjson",
@@ -56401,10 +56401,10 @@
   },
   {
     "name": "nginx",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "56668e55b7dc622738357ee66e13812101564b0bec1c41791403b9a1da121686",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "ad9e8928ea43419809fbb73cf6e54ae00230eda46e0de4be7e1c3266d407979f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -56444,13 +56444,13 @@
   },
   {
     "name": "nginx-mod-geoip",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "d562f0469e12ed57d54d43b8289f955349c65b366f1ac596d2af2033414e21d4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-geoip-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "1cd2acee2554935a31a8b443bb7d325075c0193bf784dfd0a4c8542b5fe655be",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-geoip-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc",
       "geoip"
     ],
@@ -56459,13 +56459,13 @@
   },
   {
     "name": "nginx-mod-image-filter",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "7556cb6581d4839d62c5a7225982d798d5825d213e2db74f578c58adc4762dc9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-image-filter-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "93fa5e6483bd41c538ae8b1f51c9c960058989a22984a20e7bb90c8dc05112c1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-image-filter-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc",
       "gd"
     ],
@@ -56474,13 +56474,13 @@
   },
   {
     "name": "nginx-mod-mail",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "de43ebb2a6fd8b013b43969ad9c732a52a364a4b743b2985f2bd312bffff6e5c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-mail-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "73af164894154f6a4eba498265517488a2efc964859d8f5d6ca9ea970b4756ed",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-mail-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc"
     ],
     "optdepends": [],
@@ -56488,13 +56488,13 @@
   },
   {
     "name": "nginx-mod-perl",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "1b29e06aff3b31fe7688283227b71a33e60185bda952a0b4cc6206b69361ae17",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-perl-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "332e81401f7b329587ed605c24d511bc91436b6af0794f94fcf2b85309ef412e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-perl-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc",
       "perl"
     ],
@@ -56503,13 +56503,13 @@
   },
   {
     "name": "nginx-mod-stream",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "4fdc576ace62af45f292bd97b81a0b1b46e46ec1c00b6b63382db77c81b14706",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-stream-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "583bf1989ad5c1d1a01e0c707444b99089559ee7846801b4923af26d2d36fead",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-stream-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc"
     ],
     "optdepends": [],
@@ -56517,13 +56517,13 @@
   },
   {
     "name": "nginx-mod-xslt",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "f2c9bc91f6d80ebe9cb3b4e1949af9c4c15f0a5dcba448d1c5628ece8dec13d3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-xslt-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "91fac0fe29d8979757d5d2d77838decbc2d2dcc30def006c57ec7daff0a479ab",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-mod-xslt-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "nginx=1.30.8",
+      "nginx=1.30.9",
       "glibc",
       "libxml2",
       "libxslt"
@@ -56587,10 +56587,10 @@
   },
   {
     "name": "nginx-src",
-    "version": "1.30.8-1",
+    "version": "1.30.9-1",
     "origin": "artix-world",
-    "sha256": "3732afa94904d523bfb83d0d8070a71d796424852fa19805539281c000dd918b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-src-1.30.8-1-x86_64.pkg.tar.zst",
+    "sha256": "f8f7cdacead947984fefbd47cd10046180013691e67695caa0017912a637f606",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nginx-src-1.30.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -97741,10 +97741,10 @@
   },
   {
     "name": "quill",
-    "version": "14.0.0-1",
+    "version": "14.1.0-1",
     "origin": "artix-world",
-    "sha256": "6eda6ba8430e38b2f476818496b204adaeec5cf85758a15cc80b2d07e324e33d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/quill-14.0.0-1-any.pkg.tar.zst",
+    "sha256": "6befd4bdb3b3fc30de973315c9ba72046ec17286c0251a1b0ffe520ba575bdd0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/quill-14.1.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -98301,10 +98301,10 @@
   },
   {
     "name": "rclone",
-    "version": "1.76.0-1",
+    "version": "1.76.1-1",
     "origin": "artix-world",
-    "sha256": "f975d58d013b1fef7a45eb51aa3e9b8d0f04244679e974a9b6e6d1fceb3d1506",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rclone-1.76.0-1-x86_64.pkg.tar.zst",
+    "sha256": "0364edfa26072cccdb071eb602a59d7613b1eeee31865c9fc7754219d3c8f20f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rclone-1.76.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -100831,10 +100831,10 @@
   },
   {
     "name": "ruby-chef-utils",
-    "version": "19.5.22-1",
+    "version": "19.5.25-1",
     "origin": "artix-world",
-    "sha256": "3ca4608fc4967aa2683783247be45f45b26a32bf4e21921c20b8202c1c321837",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-chef-utils-19.5.22-1-any.pkg.tar.zst",
+    "sha256": "ffb4068a1ef813840d1ee816ba2db1ef54d344bd4a2026b68a1ba3e6386189e8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-chef-utils-19.5.25-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -102280,10 +102280,10 @@
   },
   {
     "name": "ruby-mime-types",
-    "version": "3.7.0-1",
+    "version": "3.7.1-1",
     "origin": "artix-world",
-    "sha256": "d120cfce8622d265cdabdd35578c12d71cfeeeb81cfc694248c722cf756d54e9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-mime-types-3.7.0-1-any.pkg.tar.zst",
+    "sha256": "e099870208442f5d6dc4fff79b6eaa81b501bd3820f263d0664e607ad831d4d3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-mime-types-3.7.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -102294,10 +102294,10 @@
   },
   {
     "name": "ruby-mime-types-data",
-    "version": "3.2026.1103-1",
+    "version": "3.2026.1202-1",
     "origin": "artix-world",
-    "sha256": "89faa5d16d0ae9a8be90cbbdfe18b5858e201dee65fdf5b4464c64e83fad115e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-mime-types-data-3.2026.1103-1-any.pkg.tar.zst",
+    "sha256": "502aa6531217fe6d10c0b0cb478402c2067e1c9f57171de3baf162ef7d1859eb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-mime-types-data-3.2026.1202-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby"
@@ -103864,10 +103864,10 @@
   },
   {
     "name": "ruby-rss",
-    "version": "0.3.3-1",
+    "version": "0.3.4-1",
     "origin": "artix-world",
-    "sha256": "0e46bc65e846ad381efc5d9e545b7df2705c75b533d7e2cf55542a09c5cefc91",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rss-0.3.3-1-any.pkg.tar.zst",
+    "sha256": "56da6ed07301fdf45a1720fbab2d3ceec61afc6b018e966c16cf6cd393266417",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rss-0.3.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby-rexml"
@@ -104813,10 +104813,10 @@
   },
   {
     "name": "ruby-timecop",
-    "version": "0.9.11-1",
+    "version": "0.9.12-1",
     "origin": "artix-world",
-    "sha256": "32ce91cac92597d5233b9577c3c2929520010a023d9d4cb2a101a633b6990907",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-timecop-0.9.11-1-any.pkg.tar.zst",
+    "sha256": "88801fb1c0aa4fa688b836d68621091c4322acfa357cde9a7eb309bd47124c95",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-timecop-0.9.12-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby"
@@ -104826,16 +104826,17 @@
   },
   {
     "name": "ruby-tins",
-    "version": "1.62.0-1",
+    "version": "1.63.0-2",
     "origin": "artix-world",
-    "sha256": "9c7ea19b4bcf072a96965716e3fa59d24538692e6166a376d73c737851eb0304",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-tins-1.62.0-1-any.pkg.tar.zst",
+    "sha256": "dc5bd6ede20aeb68277bfe5751a7556996d15afaadf48d6ca89b1a03a61fec97",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-tins-1.63.0-2-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
       "ruby-bigdecimal",
       "ruby-sync",
-      "ruby-mize"
+      "ruby-mize",
+      "ruby-irb"
     ],
     "optdepends": [],
     "conflicts": []
@@ -118593,10 +118594,10 @@
   },
   {
     "name": "tmux",
-    "version": "3.8-1",
+    "version": "3.8_a-1",
     "origin": "artix-world",
-    "sha256": "5d5259746b2b17e37d2384d8dd613803ddf08f47d6689ff06839118eba953fd7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmux-3.8-1-x86_64.pkg.tar.zst",
+    "sha256": "b8d68ecf76bcd80dfe07c394e05778a222d478d6fd8df237294f05e803482b92",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tmux-3.8_a-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libevent",
@@ -125605,10 +125606,10 @@
   },
   {
     "name": "wit-bindgen",
-    "version": "0.64.0-1",
+    "version": "0.64.1-1",
     "origin": "artix-world",
-    "sha256": "901f21defdac6a949af498e903dbde4ca339eab1e80db0ba89f3e4521f7df2ad",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wit-bindgen-0.64.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f6165d8984134ed69c7b3d4aaa5d6485e1ba66e55a914854a5e9ef3105f37104",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wit-bindgen-0.64.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cargo",
@@ -129913,10 +129914,10 @@
   },
   {
     "name": "zxing-cpp",
-    "version": "3.2.1-1",
+    "version": "3.2.2-1",
     "origin": "artix-world",
-    "sha256": "11e976d917cc5a06b285afd8be094355308c49f8b11f4494e8054f0ffce14436",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/zxing-cpp-3.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "bb4d2f64d49c2be9fe536d636ea067674ec862b986ec799314f5e331833f5946",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/zxing-cpp-3.2.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
