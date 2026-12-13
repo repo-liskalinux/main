@@ -2489,15 +2489,15 @@
   },
   {
     "name": "certbot",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "cc0084872ea1955840ddc4ed0c7e8db5d207396b58b287ddaae5f76d7d7a71dc",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "78be8e57cd5876d27b2557fc845c95d5c0e67609295e93722ffde1aaac04e6d2",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ca-certificates",
       "python",
-      "python-acme=5.10.0",
+      "python-acme=5.11.0",
       "python-configargparse",
       "python-configobj",
       "python-cryptography",
@@ -2514,14 +2514,14 @@
   },
   {
     "name": "certbot-apache",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "69812acd4383e2a22d3334f2237e9e0019767c8a3a838db14609786140c6716a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-apache-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "267820b8f7ba168d61f725322384ac0b8236ea5caff4c7bcd6e59950ad5d9865",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-apache-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-augeas"
     ],
     "optdepends": [],
@@ -2529,14 +2529,14 @@
   },
   {
     "name": "certbot-dns-cloudflare",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "5d42027eabd7114afb05bb24c784d081398ccc9b1b82db049eed9f1f210e4354",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-cloudflare-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "a187e0d3d0942344a599b5b723a68349f3a3468af8562b745e049fb9e5e57f8d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-cloudflare-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-cloudflare"
     ],
     "optdepends": [],
@@ -2544,14 +2544,14 @@
   },
   {
     "name": "certbot-dns-digitalocean",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "a0c7c51d3c340c066c424de4a09a31cd1dd1bd5116b74cf0bc73d6ec2833d02e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-digitalocean-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "d9ad0bf908bc2883dd19f8585165b594221d59dc2a1e0cb9806074a972cea570",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-digitalocean-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-digitalocean"
     ],
     "optdepends": [],
@@ -2559,14 +2559,14 @@
   },
   {
     "name": "certbot-dns-dnsimple",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "23f8c12c4338e7ba8812898b28bc34f0c73b85b4a74599d0e362e690ef27cc60",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-dnsimple-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "023b5359a97d8073f8cb630a3b723e95c6ff1bced0833910a1728ce93aeb93ac",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-dnsimple-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2574,14 +2574,14 @@
   },
   {
     "name": "certbot-dns-dnsmadeeasy",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "20431d4f6a82d881eb9ab13ad83b9269384514d8b1cebb0c6e525db7f9cf9c1e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-dnsmadeeasy-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "a4e2604d9bd679d925023c4055ae99c268092b1f052a9c8460339e8d0b35128e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-dnsmadeeasy-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2589,14 +2589,14 @@
   },
   {
     "name": "certbot-dns-gehirn",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "b36af4cb3cb15ff23f763d6333f498c98f1159c79e00c0b9cb2d707c3eb439cf",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-gehirn-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "386a53ee507b88defeb7e91e6804c98d3707b06442b2d1f7d805e8c764fbc9f1",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-gehirn-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2604,14 +2604,14 @@
   },
   {
     "name": "certbot-dns-google",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "ca3538e240065db8a8ba09f9ffa8445d89bd8759e866f6689b751371f314fdf6",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-google-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "a8fe4b016588fb18a27dc82cab3414088b86980774ced9fd6cd401064ae40ba3",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-google-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-google-api-python-client",
       "python-httplib2"
     ],
@@ -2620,14 +2620,14 @@
   },
   {
     "name": "certbot-dns-linode",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "cf5de882df0616cd64c8b70324a2e492472e67cb1474a54f6b69f6fe1e5b5180",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-linode-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "19673eab6e8b0acdfb7d87f941438d3f37afd56a57f19309b6dad4181ca8fd1d",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-linode-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2635,14 +2635,14 @@
   },
   {
     "name": "certbot-dns-luadns",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "46877c3f8cf0f46495ac69e463098108b820e0f2ab9bc24c2b254418a44da27d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-luadns-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "aef372e6bc1a2c924ac8b0aa6aac259426e390a1bebc3f9d53a7f4bd809455ad",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-luadns-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2650,14 +2650,14 @@
   },
   {
     "name": "certbot-dns-nsone",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "68e7834ff89c1ea53b43f0c29f4a9e001ed43be3b4d0aec1d153380ec674680f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-nsone-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "78f245278633ba492665d6aba76ca959f24b927d468a8d4a0f6b2b6375568e9a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-nsone-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2665,14 +2665,14 @@
   },
   {
     "name": "certbot-dns-ovh",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "1653e0cc77f775b767de640dd56a5b3cf4ff50d68d8a80f8fbc37f9c485f8385",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-ovh-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "244f80916138ef5c8ad17e45efda19b9835bcd47473a55e326e49adb17abd72b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-ovh-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2680,14 +2680,14 @@
   },
   {
     "name": "certbot-dns-rfc2136",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "0600007dcc37ee101726c411a371f671c7f8c1219ae77cccbac33aa7a5eafa86",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-rfc2136-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "69a39ff027ef3d61060cae6619d1d7ceb602dbe84100b08d4a6b69d8f36e7739",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-rfc2136-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-dnspython"
     ],
     "optdepends": [],
@@ -2695,14 +2695,14 @@
   },
   {
     "name": "certbot-dns-route53",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "c5b8dfb9a3b74962064780e538666c0467885f46da757edc2877a9ee53465f2b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-route53-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "968dc3262fe103f496947d70dd9c2d6291cfad6ec60effb6234b54fe172f95d0",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-route53-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-boto3"
     ],
     "optdepends": [],
@@ -2710,14 +2710,14 @@
   },
   {
     "name": "certbot-dns-sakuracloud",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "3eb8125592250943c4c14c8bcf4bd523680024f6d56dfd97b155da3e0e0839ab",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-sakuracloud-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "5ec62981411862e1f2ff8d2201513d74758fd4f207cb4454b46f11912889565a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-dns-sakuracloud-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "dns-lexicon"
     ],
     "optdepends": [],
@@ -2725,14 +2725,14 @@
   },
   {
     "name": "certbot-nginx",
-    "version": "5.10.0-1",
+    "version": "5.11.0-1",
     "origin": "artix-galaxy",
-    "sha256": "4e0c19095bdffc3cff009030e69717bd1cdc792101ce2fec08f1b7139a06aa61",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-nginx-5.10.0-1-any.pkg.tar.zst",
+    "sha256": "df204ea921e8e82b17deb3ad58686cf9b7ed5650f564e8bf811bb6b425ccd99e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/certbot-nginx-5.11.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "certbot=5.10.0",
-      "python-acme=5.10.0",
+      "certbot=5.11.0",
+      "python-acme=5.11.0",
       "python-pyopenssl",
       "python-pyparsing"
     ],
@@ -14519,10 +14519,10 @@
   },
   {
     "name": "libreoffice-fresh",
-    "version": "26.8.3-1",
+    "version": "26.8.3-2",
     "origin": "artix-galaxy",
-    "sha256": "8a80573a68da500890fa377d546bf93664fc4ad5a4cd839f7594d8c78439f27f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-fresh-26.8.3-1-x86_64.pkg.tar.zst",
+    "sha256": "986eb0a00960d54bba53712ac521207e6a82d8c0c6daead2ddf1f2bad99e5935",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-fresh-26.8.3-2-x86_64.pkg.tar.zst",
     "provides": [
       "libreoffice",
       "libreoffice-en-US"
@@ -16287,10 +16287,10 @@
   },
   {
     "name": "libreoffice-fresh-sdk",
-    "version": "26.8.3-1",
+    "version": "26.8.3-2",
     "origin": "artix-galaxy",
-    "sha256": "8760be61a0ad1e899daa1285cb38068a56ac10cd004ad1b2d773461b8ce97e67",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-fresh-sdk-26.8.3-1-x86_64.pkg.tar.zst",
+    "sha256": "b2be135c0afc3286371f74cf7d9a41cf9059a10b272a78a8862fea843ca97ff0",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-fresh-sdk-26.8.3-2-x86_64.pkg.tar.zst",
     "provides": [
       "libreoffice-sdk"
     ],
@@ -16870,10 +16870,10 @@
   },
   {
     "name": "libreoffice-still",
-    "version": "26.2.7-4",
+    "version": "26.2.7-5",
     "origin": "artix-galaxy",
-    "sha256": "ff1a50fdbb7c86f853b0fbbf32cc9acbaee305c18053b9a833ee22a775a02b8c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-still-26.2.7-4-x86_64.pkg.tar.zst",
+    "sha256": "7bff96775b5db329ef9e7950d8532df72ab75d268b9154a223820d16b2329ed9",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-still-26.2.7-5-x86_64.pkg.tar.zst",
     "provides": [
       "libreoffice",
       "libreoffice-en-US"
@@ -18566,10 +18566,10 @@
   },
   {
     "name": "libreoffice-still-sdk",
-    "version": "26.2.7-4",
+    "version": "26.2.7-5",
     "origin": "artix-galaxy",
-    "sha256": "285ba746e8d73227b7890ba789a76a8730b6677633a1eaffa467058bf32004f0",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-still-sdk-26.2.7-4-x86_64.pkg.tar.zst",
+    "sha256": "6a9e3226645327bfcd62fdf0bb1777e68cc5097e15f7af67147320c8ee35c786",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libreoffice-still-sdk-26.2.7-5-x86_64.pkg.tar.zst",
     "provides": [
       "libreoffice-sdk"
     ],
@@ -32232,10 +32232,10 @@
   },
   {
     "name": "scribus",
-    "version": "1.6.7-2",
+    "version": "1.6.7-3",
     "origin": "artix-galaxy",
-    "sha256": "07f1beb6fc44f15ad799aa5a6b50350054d3cc47867824c66ec786f3fbb13e70",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/scribus-1.6.7-2-x86_64.pkg.tar.zst",
+    "sha256": "0830b54f84673358142d28ebd2486dbe888cda7482e2f55ad896a81d351a98d4",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/scribus-1.6.7-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -32281,7 +32281,7 @@
       "podofo",
       "libpodofo.so=5-64",
       "poppler",
-      "libpoppler.so=166-64",
+      "libpoppler.so=167-64",
       "python",
       "qt5-base",
       "zlib",
@@ -33477,10 +33477,10 @@
   },
   {
     "name": "stress-ng",
-    "version": "0.22.02-1",
+    "version": "0.22.03-1",
     "origin": "artix-galaxy",
-    "sha256": "85a07409864bed458133c0efb9e473abfabe4206e0dfbd5ddc75b32ab118e800",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/stress-ng-0.22.02-1-x86_64.pkg.tar.zst",
+    "sha256": "a7d632944818ffc77d246f6c8ed1cd589ed2744bee24b0c4b69168c99284f7cb",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/stress-ng-0.22.03-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "acl",
@@ -36864,13 +36864,13 @@
   },
   {
     "name": "ungoogled-chromium",
-    "version": "158.0.8127.107-1",
+    "version": "159.0.8154.58-1",
     "origin": "artix-galaxy",
-    "sha256": "ef9039a8a95e0719a1f1dbd0bc293e59c5d7a24c97bc0370a16204049bb174a4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-158.0.8127.107-1-x86_64.pkg.tar.zst",
+    "sha256": "c15b37d91bcbaf573ecbc4e040621f93ebaa3c504de1ad47139afac4a4580641",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-159.0.8154.58-1-x86_64.pkg.tar.zst",
     "provides": [
-      "chromium=158.0.8127.107",
-      "chromedriver=158.0.8127.107"
+      "chromium=159.0.8154.58",
+      "chromedriver=159.0.8154.58"
     ],
     "depends": [
       "alsa-lib",
@@ -37122,10 +37122,10 @@
   },
   {
     "name": "v2ray-domain-list-community",
-    "version": "20261210040053-1",
+    "version": "20261212083538-1",
     "origin": "artix-galaxy",
-    "sha256": "53af36f6e39d82d07048fd0d095cc4a097b8f89291f933c522aac817bce044dd",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261210040053-1-any.pkg.tar.zst",
+    "sha256": "fe9eaf9029d8777c2eb2b1323d584d3355f96d323814b9a6b7d16c59fe46642c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261212083538-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
