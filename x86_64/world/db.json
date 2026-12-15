@@ -7614,16 +7614,16 @@
   },
   {
     "name": "clang",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "eade30ed690e6f94116dd49a366307311955e29cd6aafc9c27e931b36786af13",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clang-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "3329c7a432665a081923f8b82a8707ac1031da1f444dfc10273b69e52574e0ea",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clang-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [
-      "clang-analyzer=23.1.5",
-      "clang-tools-extra=23.1.5"
+      "clang-analyzer=23.1.7",
+      "clang-tools-extra=23.1.7"
     ],
     "depends": [
-      "clang-libs=23.1.5-1",
+      "clang-libs=23.1.7-1",
       "llvm-libs",
       "llvm",
       "gcc",
@@ -7642,10 +7642,10 @@
   },
   {
     "name": "clang-libs",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "3caf031bf2d4f8a0c23b0ee10d6e2a90b4768aaadc502e3de80348a0f0dacbf6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clang-libs-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "4f854d413015ed98865d9cc28a6d1545ec0860de6c83c2301e59d64a0291b075",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clang-libs-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs"
@@ -8473,10 +8473,10 @@
   },
   {
     "name": "compiler-rt",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "e94effc257e0295f696ae4fb3774dda9fdebb0cf33d69c23e757ec28ede68aaf",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/compiler-rt-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "6b8bec2956961cf05d634bb6128a5da5faa3eae36a8a2637fca145bc7255e84e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/compiler-rt-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -11023,10 +11023,10 @@
   },
   {
     "name": "dns-lexicon",
-    "version": "3.26.0-1",
+    "version": "3.28.0-1",
     "origin": "artix-world",
-    "sha256": "f8249dc60c95fe7094cb723ba862accd1725966e7b454e732f7968e8950cc082",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dns-lexicon-3.26.0-1-any.pkg.tar.zst",
+    "sha256": "ff21a1d432ad1330318369d72abfc6cfd5fec3c3f5d85e9692f548405c242ad6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dns-lexicon-3.28.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python-beautifulsoup4",
@@ -12439,10 +12439,10 @@
   },
   {
     "name": "egl-x11",
-    "version": "1.0.6-1",
+    "version": "1.0.7-1",
     "origin": "artix-world",
-    "sha256": "cf06051834115b7e9067bf827aceca18b64372be7153adb29d14bee27bd45181",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/egl-x11-1.0.6-1-x86_64.pkg.tar.zst",
+    "sha256": "5aaa2961f63f8bed9226438aa56441005d13afbdf4e9f3ac00db90b71d8df965",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/egl-x11-1.0.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "eglexternalplatform",
@@ -12577,10 +12577,10 @@
   },
   {
     "name": "elinks",
-    "version": "0.20.1-1",
+    "version": "0.20.1.1-1",
     "origin": "artix-world",
-    "sha256": "f5b26fafe40ab920e444a286f0d84b599f6f2f56a657915fe3d3788fea99f6ed",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/elinks-0.20.1-1-x86_64.pkg.tar.zst",
+    "sha256": "191e0f4e5e542716740d81226205f5b5eb06ff9aa6e71aae163f0fc1306a10ba",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/elinks-0.20.1.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -24315,10 +24315,10 @@
   },
   {
     "name": "gtksourceview5",
-    "version": "5.22.0-1",
+    "version": "5.22.1-1",
     "origin": "artix-world",
-    "sha256": "a42173cb1d858807453cf0b97e8c73266aa3dca26fc9fa9781931d66eae23742",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gtksourceview5-5.22.0-1-x86_64.pkg.tar.zst",
+    "sha256": "ba61283cbb320c1eb6b27953e63de42d27597da7e4268e36a88cde211a5bd00d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gtksourceview5-5.22.1-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgtksourceview-5.so=0-64"
     ],
@@ -27594,10 +27594,10 @@
   },
   {
     "name": "imagemagick",
-    "version": "7.1.2.37-1",
+    "version": "7.1.2.38-1",
     "origin": "artix-world",
-    "sha256": "3c9f503b7320844083ed7c932134523fa5f58b610661f76abf68df403a95eb80",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imagemagick-7.1.2.37-1-x86_64.pkg.tar.zst",
+    "sha256": "cf7c1b98467bfbf2117a13411f6b8331348f73ad6a4aee006ca99c4393e3905c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imagemagick-7.1.2.38-1-x86_64.pkg.tar.zst",
     "provides": [
       "libmagick"
     ],
@@ -40537,13 +40537,13 @@
   },
   {
     "name": "libc++",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "1729c40f289bc527c3c24e1526e0ca227779f95fc9a6b7a749e9be3621e9497e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libc++-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "2c04c274b0a0b804a36ce293618f2656be81f3cb8112b3fc46b5eacef64d295f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libc++-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libc++abi=23.1.5-1",
+      "libc++abi=23.1.7-1",
       "libgcc",
       "glibc"
     ],
@@ -40552,10 +40552,10 @@
   },
   {
     "name": "libc++abi",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "a8201663314e778277663bd0d7119dd122ca8199c145d6c2261e348abc2845bb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libc++abi-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "83ef36856fb54ff7fc5d48513d45569529148927c0af36d690be31f994d05da0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libc++abi-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -40832,10 +40832,10 @@
   },
   {
     "name": "libclc",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "ee41fe868ade7deef8291e95dbdc963a475a3c3ce366250ade33196da58c6b04",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libclc-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "ae440308e0b1eb0d7149710bdc7bb761d2d9217e2a5c403d0d7b26fb852b9bc1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libclc-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -49570,10 +49570,10 @@
   },
   {
     "name": "lld",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "99faa9d3d925a6e3efcca9a5f9394d6486f1c9a3bdd4013f6b96eaf4862da57e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lld-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "c3a08795ccea1933d065ee2d1beb0cc509884c4315814c9339af415f525e5416",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lld-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -49651,10 +49651,10 @@
   },
   {
     "name": "lldb",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "fcab561ed7c4bfdc27b4fd99eb9fd60cacb02d7911d29289fbba065efb07ddb9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lldb-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "415c83dca817fb5098bb20ec98c371842b8bae9dc5fba2e16b865887c2195924",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lldb-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -49686,10 +49686,10 @@
   },
   {
     "name": "llvm",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "9950817bc4fee4e58b14b124d0a297d35f0041d9d54b58096215a17cf3db5b6e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "3ed705465087e966a036f77004174ef1eb7265f152b5306ba686ebaccc88b31a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -49705,10 +49705,10 @@
   },
   {
     "name": "llvm-bolt",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "856a1877ecc5700ab7d7c9eb2bbff76eb137cb36f39455a46c24738f6b837370",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-bolt-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "65e1cf9d880c1606a748c0e80aed9bd28aa37751cd21f6296b5014c7721da7f8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-bolt-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -49760,10 +49760,10 @@
   },
   {
     "name": "llvm-libs",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "9e1f5814c4c582610994d2d108a63d8066f48f137168a8a0d4585dbb1ab3dd39",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-libs-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "77a2b113951c6322d2e5596affb9b59d602058e9e860800b88efc8f59f5bea74",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-libs-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [
       "libLLVM.so=23.1-64",
       "libLTO.so=23.1-64",
@@ -49784,10 +49784,10 @@
   },
   {
     "name": "llvm-lit",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "748632626d59401174a44695cda01ca0b50193c6101e884d4ea24f7021485e3e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-lit-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "675d4953c07ea40dc236bc57e9f618a568295717ebd99891358464b1f0477b34",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/llvm-lit-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python"
@@ -58016,10 +58016,10 @@
   },
   {
     "name": "offload",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "61badb96143f09a6eff4c4b933db1836ff354d56de5bc8b913730d5031a99967",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/offload-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "b47042e71e01761c2bafb1f92120c7702e9cd726df7be062d460a9ec02760343",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/offload-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -58028,7 +58028,7 @@
       "glibc",
       "libstdc++",
       "libgcc",
-      "openmp>=23.1.5"
+      "openmp>=23.1.7"
     ],
     "optdepends": [
       "cuda: offloading to NVIDIA GPUs",
@@ -59159,10 +59159,10 @@
   },
   {
     "name": "openmp",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "ef5fef7468633af0725d56d7d50adbbfb7b1d4d95c757e0ae9f9d1e7e855efef",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openmp-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "dc50316bff7f46e42694e91a77566374e35e7a70fdcdb231a8ffa039847a2bc5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openmp-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -69046,10 +69046,10 @@
   },
   {
     "name": "polly",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "34ec89db85848f65164cef2b45a30578d3abb4db06a9414f84b45ab97735758f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/polly-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "21500de0cf3a889d77ef8e6bc10e81897d55e105fb7038a98b358c17bbc76d37",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/polly-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm-libs",
@@ -70471,10 +70471,10 @@
   },
   {
     "name": "psutils",
-    "version": "3.3.17-1",
+    "version": "3.3.18-1",
     "origin": "artix-world",
-    "sha256": "707b0d1a20be309888cbf82730d66c1bca3d79a5700c679969f283695a4839cb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/psutils-3.3.17-1-any.pkg.tar.zst",
+    "sha256": "bf19b59b8f063060d4c06eeafa3e1d724e0767a539ebbecc7bc074a77da52241",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/psutils-3.3.18-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libpaper",
@@ -99721,10 +99721,10 @@
   },
   {
     "name": "rssguard",
-    "version": "5.3.0-1",
+    "version": "5.3.1-1",
     "origin": "artix-world",
-    "sha256": "fe9185e6cbaf238c6dc7f8ed621549208103c3b97659a479f26725bee68411d9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rssguard-5.3.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c65a8443d1918582fba8536177cb771f04bb82bee9ac28eabf2a63126d1cecc5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rssguard-5.3.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -124582,10 +124582,10 @@
   },
   {
     "name": "wasi-compiler-rt",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "e8e65c2364461f71ad091d5a44af636c014478ae547f37fca6468f281bd63e86",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-compiler-rt-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "4ee589a23a44afde9b9dcfbfd77cbb96033ce0a249ce5e7286286b1ece1b8a53",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-compiler-rt-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "wasi-libc"
@@ -124606,25 +124606,25 @@
   },
   {
     "name": "wasi-libc++",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "c4b1cc07c1959dd8bc7d39f4e95a7d5eb856f04ef21d86c8f639a9c7c36955e7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-libc++-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "c092c349724cea6d8a70b6f213418888f0fef4c7d6ac24121fb763323869bcbb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-libc++-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "wasi-libc",
       "wasi-compiler-rt",
-      "wasi-libc++abi=23.1.5-1"
+      "wasi-libc++abi=23.1.7-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "wasi-libc++abi",
-    "version": "23.1.5-1",
+    "version": "23.1.7-1",
     "origin": "artix-world",
-    "sha256": "27325ce089d0a6d9c4eb5402567dfaaf1f9331d89080bc3bced2b9a2701f2875",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-libc++abi-23.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "3b10add7a714d7e7cd89a3ef3373581cd0009c1330eec075b72775287711cf02",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasi-libc++abi-23.1.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "wasi-libc",
@@ -125034,10 +125034,10 @@
   },
   {
     "name": "weechat",
-    "version": "4.10.5-1",
+    "version": "4.10.6-1",
     "origin": "artix-world",
-    "sha256": "1a07d66f604425344b33f93f7bae3a30b6d5bb31fa8b9794459324cd5542cc06",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weechat-4.10.5-1-x86_64.pkg.tar.zst",
+    "sha256": "028abd1d05315eb13dbbe1973a4bc8481cc48463cd8ebd1e8c6efc206cb7c801",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weechat-4.10.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
@@ -125756,10 +125756,10 @@
   },
   {
     "name": "wpewebkit",
-    "version": "2.54.4-1",
+    "version": "2.54.5-1",
     "origin": "artix-world",
-    "sha256": "d0a3ec9858f8b4fd563d41d12a4bfba2b2f61c22d678b0d387b63098c6fd6051",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.4-1-x86_64.pkg.tar.zst",
+    "sha256": "1118a65d270e8cbf1135a94d3b0a34378daf31caf026db68f1f998aa4de838d0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.5-1-x86_64.pkg.tar.zst",
     "provides": [
       "libWPEWebKit-2.0.so=1-64"
     ],
