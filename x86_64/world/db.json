@@ -7855,10 +7855,10 @@
   },
   {
     "name": "cloud-init",
-    "version": "26.2-1",
+    "version": "26.2.1-1",
     "origin": "artix-world",
-    "sha256": "e758387bdeeecdb24fbac0abeadf14d3923b3cfe8a82a764e6000b37679320d0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloud-init-26.2-1-any.pkg.tar.zst",
+    "sha256": "62d66f2a50046eb49d0f2eb2eb0da480964e331b27cc0406d7947b22598ac8c2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloud-init-26.2.1-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -7887,10 +7887,10 @@
   },
   {
     "name": "cloud-init-openrc",
-    "version": "26.2-1",
+    "version": "26.2.1-1",
     "origin": "artix-world",
-    "sha256": "158718fdf17edbe5e0ef7e0cad6e1b9ba5cfcf64eaad65520318db6501fe3565",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloud-init-openrc-26.2-1-any.pkg.tar.zst",
+    "sha256": "09884519775a4acbc449cb50341caf348fe75cf68ce82571969de07f84b92019",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloud-init-openrc-26.2.1-1-any.pkg.tar.zst",
     "provides": [
       "init-cloud-init"
     ],
@@ -25916,10 +25916,10 @@
   },
   {
     "name": "hugin",
-    "version": "2026.0.0-1",
+    "version": "2026.0.0-2",
     "origin": "artix-world",
-    "sha256": "de0864ffe2b46db95dd764711b30ecdfbe78cb04d3998a42c4614052e047fa8d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hugin-2026.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "ca510b5fdc20487f7b97bb0b4146809f2771490f90b16711df81bc3389e8e9b5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hugin-2026.0.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "enblend-enfuse",
@@ -42883,10 +42883,10 @@
   },
   {
     "name": "libheif",
-    "version": "1.23.7-1",
+    "version": "1.23.7-2",
     "origin": "artix-world",
-    "sha256": "84023f8645d4da88475c3d78845cbf3e5a2ab2d6078296fef40f7ae88543a1e8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libheif-1.23.7-1-x86_64.pkg.tar.zst",
+    "sha256": "152623945ecc405d960d566d1d9e9ab24ba746b2067634c626559c7518c0a6b8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libheif-1.23.7-2-x86_64.pkg.tar.zst",
     "provides": [
       "libheif.so=1-64"
     ],
@@ -42906,7 +42906,7 @@
       "x264",
       "libx264.so=165-64",
       "x265",
-      "libx265.so=217-64"
+      "libx265.so=224-64"
     ],
     "optdepends": [
       "libjpeg-turbo: for heif-dec and heif-enc",
@@ -59822,10 +59822,10 @@
   },
   {
     "name": "openvswitch",
-    "version": "4.0.0-2",
+    "version": "4.0.1-1",
     "origin": "artix-world",
-    "sha256": "8c50ffd6074442e82af028995a58824b4fa8ece10ca243958653ad53617036a2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvswitch-4.0.0-2-x86_64.pkg.tar.zst",
+    "sha256": "3555d67215d938b2f0e0fc8f8fa0c798748a7907d4fc7730924435675e0554c6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvswitch-4.0.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "openssl",
@@ -71219,10 +71219,10 @@
   },
   {
     "name": "python-acme",
-    "version": "5.11.0-1",
+    "version": "5.12.0-1.1",
     "origin": "artix-world",
-    "sha256": "5f2d69335dc9ebcc7f6a76fa937431187ae08b082629f3391b6c71c373893aff",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-acme-5.11.0-1-any.pkg.tar.zst",
+    "sha256": "c8c32f289cfadc4fd41ff544f20a74554d40910f974ec4b61ad1dad466dd7cfa",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-acme-5.12.0-1.1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -79198,10 +79198,10 @@
   },
   {
     "name": "python-josepy",
-    "version": "2.3.0-1",
+    "version": "2.4.0-1",
     "origin": "artix-world",
-    "sha256": "352f244f78c436777286191c7ed8e08926f1f3af33b5cf67c3a77c56248a02bc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-josepy-2.3.0-1-any.pkg.tar.zst",
+    "sha256": "2122c1b4a58e853143f60bfd672963a7ef90cd3c03c5495730665a125ad5c585",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-josepy-2.4.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -92183,24 +92183,24 @@
   },
   {
     "name": "python-uv",
-    "version": "0.13.15-1",
+    "version": "0.13.16-1",
     "origin": "artix-world",
-    "sha256": "20fa89e4edd35304b2b7f2aa96307277175cd627b34e378652d3661b35728be7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-uv-0.13.15-1-x86_64.pkg.tar.zst",
+    "sha256": "b09518563627d8ade8c6925c0035fd39438f0342e612fe9eec2e72eedd49cc5d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-uv-0.13.16-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
-      "uv=0.13.15"
+      "uv=0.13.16"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "python-uv-build",
-    "version": "0.13.15-1",
+    "version": "0.13.16-1",
     "origin": "artix-world",
-    "sha256": "f1232b4c7cf49ab97481d49194f1a44cb8de4430b5759029809b893a53ab7a1e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-uv-build-0.13.15-1-x86_64.pkg.tar.zst",
+    "sha256": "ca67ee7be060f8ca29a900a40a40727df0c3431d4ff9adc2ca13acbdc86c3326",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-uv-build-0.13.16-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bzip2",
@@ -96513,6 +96513,21 @@
     "provides": [],
     "depends": [
       "libpng"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
+    "name": "qrtfreader",
+    "version": "1.0.0-1",
+    "origin": "artix-world",
+    "sha256": "43da3f31edab00a4c62cc0d8497044ddac6cd6a49149327ba9dcc6256615f468",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qrtfreader-1.0.0-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "libstdc++",
+      "qt6-base"
     ],
     "optdepends": [],
     "conflicts": []
@@ -120477,10 +120492,10 @@
   },
   {
     "name": "upower",
-    "version": "1.91.5-1",
+    "version": "1.91.6-1",
     "origin": "artix-world",
-    "sha256": "370da0a835b10b686420f8c933e1d353a5008c44b3b0852a0feba327258d3727",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/upower-1.91.5-1-x86_64.pkg.tar.zst",
+    "sha256": "800c9b1a33dbd0eee24b51fad9e92ef891e3d6d77da583ce6679bd9868ab9e00",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/upower-1.91.6-1-x86_64.pkg.tar.zst",
     "provides": [
       "libupower-glib.so=3-64"
     ],
@@ -120810,10 +120825,10 @@
   },
   {
     "name": "uv",
-    "version": "0.13.15-1",
+    "version": "0.13.16-1",
     "origin": "artix-world",
-    "sha256": "295745cff289d9275a6fb25a2d9885f33367f83e9cebafd9d99d2732fc258990",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/uv-0.13.15-1-x86_64.pkg.tar.zst",
+    "sha256": "3f0ae3981d4800a4ccfb1d6d776ae06f4fc3a4d079a9e3c6bcb812259fb9c4f4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/uv-0.13.16-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bzip2",
