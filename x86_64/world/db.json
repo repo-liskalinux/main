@@ -11885,6 +11885,29 @@
     "conflicts": []
   },
   {
+    "name": "dragon-media-backend",
+    "version": "0.90.1-1",
+    "origin": "artix-world",
+    "sha256": "f922299afb921b9afe71cf45c799b13f3c6dd3ab8185edaa78ec6d9875faca03",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dragon-media-backend-0.90.1-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "ffmpeg",
+      "glibc",
+      "kcoreaddons",
+      "ki18n",
+      "kio",
+      "libgcc",
+      "libpulse",
+      "libstdc++",
+      "qt6-base",
+      "qt6-declarative",
+      "sdl3"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
     "name": "dsfmt",
     "version": "2.2.5-1",
     "origin": "artix-world",
@@ -35191,6 +35214,20 @@
       "festival: text-to-speech support",
       "flite: alternative/lightweight text-to-speech support"
     ],
+    "conflicts": []
+  },
+  {
+    "name": "kissfft",
+    "version": "131.2.0-3",
+    "origin": "artix-world",
+    "sha256": "e6c2ebb79c11fcbdde58f514bbd033a82d920ed15cb9ce1040aac81c79c57e3f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kissfft-131.2.0-3-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "libgomp"
+    ],
+    "optdepends": [],
     "conflicts": []
   },
   {
@@ -121577,10 +121614,10 @@
   },
   {
     "name": "virt-install",
-    "version": "5.1.0-4",
+    "version": "5.1.0-5",
     "origin": "artix-world",
-    "sha256": "3ad42fe5516251f7cbb6791d82ce67194462b04c3a98cb863eb5472265defb48",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/virt-install-5.1.0-4-any.pkg.tar.zst",
+    "sha256": "3999293212d267887c1de8dd51f4f1dc54507f85f28bc1c51567b06947da2284",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/virt-install-5.1.0-5-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cpio",
@@ -121598,10 +121635,10 @@
   },
   {
     "name": "virt-manager",
-    "version": "5.1.0-4",
+    "version": "5.1.0-5",
     "origin": "artix-world",
-    "sha256": "08a64e5d8cab58a1504034814f13347b98ad7703b544bd329cde67bbdcceb5c0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/virt-manager-5.1.0-4-any.pkg.tar.zst",
+    "sha256": "438beef6ce5433517c279cbb9d536240e740b6e64789a8f4742006c0df5f993d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/virt-manager-5.1.0-5-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "virt-install=5.1.0",
