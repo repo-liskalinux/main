@@ -483,13 +483,13 @@
   },
   {
     "name": "aspnet-runtime",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "4d077665eb0003aae4e797fdf7b516017e1b43ae6c16c6a837149c24d7213671",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-runtime-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "929eba8043e5c051d16cc29b36b730b0f938b52a1da1dc730710dbb37016540c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-runtime-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "aspnet-runtime=10.0",
-      "aspnet-runtime-10.0"
+      "aspnet-runtime=11.0",
+      "aspnet-runtime-11.0"
     ],
     "depends": [
       "dotnet-runtime"
@@ -498,15 +498,15 @@
       "bash-completion: Bash completion support"
     ],
     "conflicts": [
-      "aspnet-runtime-10.0"
+      "aspnet-runtime-11.0"
     ]
   },
   {
     "name": "aspnet-runtime-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "7e8776c90420988a528f89463580359195fcae53112d036191bfcc50d6bd7d22",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-runtime-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "12131944eeaf9ab7865ff84b70f41261f5c073b94557ae22df7af24828fc1695",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-runtime-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "aspnet-runtime=10.0"
     ],
@@ -537,13 +537,13 @@
   },
   {
     "name": "aspnet-targeting-pack",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "041c4d9da9229b1f4b4361904754d0b3d9208dabe342f65e0175b1ba890b4c28",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-targeting-pack-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "fb8d32809e66aa052ede89d0cc82884a1c69508b0c5a98675711b348a4c395ab",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-targeting-pack-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "aspnet-targeting-pack=10.0",
-      "aspnet-targeting-pack-10.0"
+      "aspnet-targeting-pack=11.0",
+      "aspnet-targeting-pack-11.0"
     ],
     "depends": [
       "dotnet-targeting-pack"
@@ -552,15 +552,15 @@
       "bash-completion: Bash completion support"
     ],
     "conflicts": [
-      "aspnet-targeting-pack-10.0"
+      "aspnet-targeting-pack-11.0"
     ]
   },
   {
     "name": "aspnet-targeting-pack-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "01e63ba1c112cc30b07c307fadea6ea6a2dd04884bbe04d9ec9596c4788c7dad",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-targeting-pack-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "9ade9fe7b18d8b4238690651acc4f384155c62a5fcefbf8b62623b903d08a326",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/aspnet-targeting-pack-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "aspnet-targeting-pack=10.0"
     ],
@@ -4648,10 +4648,10 @@
   },
   {
     "name": "dotnet-host",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "60d87c20a844db3c188ca51ef3cb1a400c103dbfcb04e40016461736a8851a43",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-host-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "74d275d74e1b2d27d7052c4a4ef4812e0978759d2f9d8b9426c0bcde7bb35f40",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-host-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -4665,13 +4665,13 @@
   },
   {
     "name": "dotnet-runtime",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "4014780a461cdc70fa5ad6921d561a6e1c75ced48c87ade71e7a4b3cdf3d2d81",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-runtime-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "c0b58cacbb5ba2b66d6395d268642865a3e468bc0d585f6e548310875534e434",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-runtime-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "dotnet-runtime=10.0",
-      "dotnet-runtime-10.0"
+      "dotnet-runtime=11.0",
+      "dotnet-runtime-11.0"
     ],
     "depends": [
       "dotnet-host",
@@ -4688,15 +4688,15 @@
       "lttng-ust2.12: CoreCLR tracing"
     ],
     "conflicts": [
-      "dotnet-runtime-10.0"
+      "dotnet-runtime-11.0"
     ]
   },
   {
     "name": "dotnet-runtime-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "67e560933589a5492348fb7115e23ab78b164e11c178a250c0aafe60e5048db9",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-runtime-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "0df35953bf9704d5c505673815283ecc1e0933a7bc76809155fc5720044a8fbd",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-runtime-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "dotnet-runtime=10.0"
     ],
@@ -4743,13 +4743,13 @@
   },
   {
     "name": "dotnet-sdk",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "4fea92406f67e476c554fb8b868f50fe3dc6ba8914dfb20ae8e437ce603b63ba",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-sdk-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "0582551cb2887319871dd618b2f0f9cd1d075cd3818446d599df29dcb380413c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-sdk-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "dotnet-sdk=10.0",
-      "dotnet-sdk-10.0"
+      "dotnet-sdk=11.0",
+      "dotnet-sdk-11.0"
     ],
     "depends": [
       "dotnet-runtime",
@@ -4762,15 +4762,15 @@
       "aspnet-targeting-pack: Build ASP.NET Core applications"
     ],
     "conflicts": [
-      "dotnet-sdk-10.0"
+      "dotnet-sdk-11.0"
     ]
   },
   {
     "name": "dotnet-sdk-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "d3c2639f978de61b4e7147d0c75fe45defcb92df1ed0452899c2585e3858f478",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-sdk-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "81147b7c1ad4d7e6dcbb7cc5673ce6d606f46e734cc227f212c45cc7a2418a7b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-sdk-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "dotnet-sdk=10.0"
     ],
@@ -4810,28 +4810,28 @@
   },
   {
     "name": "dotnet-source-built-artifacts",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "cc284d7c8b0131f68afcd9a4babfe76b75002262158a4c05f2902be04b6670de",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-source-built-artifacts-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "ded93fc1dbda0d11585a47b777349129d10cde6aac7c0f1040afb9ab516c36fc",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-source-built-artifacts-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "dotnet-source-built-artifacts=10.0",
-      "dotnet-source-built-artifacts-10.0"
+      "dotnet-source-built-artifacts=11.0",
+      "dotnet-source-built-artifacts-11.0"
     ],
     "depends": [],
     "optdepends": [
       "bash-completion: Bash completion support"
     ],
     "conflicts": [
-      "dotnet-source-built-artifacts-10.0"
+      "dotnet-source-built-artifacts-11.0"
     ]
   },
   {
     "name": "dotnet-source-built-artifacts-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "b417e55e0c6163b25aa62f2db13d11c63e7dd34c281e8a618ece205925756f24",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-source-built-artifacts-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "876bf77b332db4d40a78546bcd3155915ab7b653716582e887f56e0c29296994",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-source-built-artifacts-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "dotnet-source-built-artifacts=10.0"
     ],
@@ -4858,28 +4858,28 @@
   },
   {
     "name": "dotnet-targeting-pack",
-    "version": "10.0.14.sdk114-2",
+    "version": "11.0.1.sdk101-1",
     "origin": "artix-galaxy",
-    "sha256": "13b05584081d472f1674d5f4d76ccd344189ca9cb1d9e0110e6f7a4fc5eecfcf",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-targeting-pack-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "c77cf841710206a94b0797a182d18c3fe30106dfb8e68cedbfbff7412d8dda7e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-targeting-pack-11.0.1.sdk101-1-x86_64.pkg.tar.zst",
     "provides": [
-      "dotnet-targeting-pack=10.0",
-      "dotnet-targeting-pack-10.0"
+      "dotnet-targeting-pack=11.0",
+      "dotnet-targeting-pack-11.0"
     ],
     "depends": [],
     "optdepends": [
       "bash-completion: Bash completion support"
     ],
     "conflicts": [
-      "dotnet-targeting-pack-10.0"
+      "dotnet-targeting-pack-11.0"
     ]
   },
   {
     "name": "dotnet-targeting-pack-10.0",
-    "version": "10.0.14.sdk114-2",
+    "version": "10.0.16.sdk116-1",
     "origin": "artix-galaxy",
-    "sha256": "d55158e999a92a3cf2468c80086dcdc7674e883dd0b1fd432c66ab3eea023050",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-targeting-pack-10.0-10.0.14.sdk114-2-x86_64.pkg.tar.zst",
+    "sha256": "3ce4ac688f771ad51b24913ffd3fb46ccf51941b8542a03c2fe2efb876518249",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/dotnet-targeting-pack-10.0-10.0.16.sdk116-1-x86_64.pkg.tar.zst",
     "provides": [
       "dotnet-targeting-pack=10.0"
     ],
@@ -11277,10 +11277,10 @@
   },
   {
     "name": "goverlay",
-    "version": "2.0-1",
+    "version": "2.1.1-1",
     "origin": "artix-galaxy",
-    "sha256": "61071cb724ebe489211e69dd439985db54122846d166a815cb4d8c7753b75ec4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/goverlay-2.0-1-x86_64.pkg.tar.zst",
+    "sha256": "6a35a01151320384c3ab089fd5b56d25eb69f07edaeb26c80d6de5e7d9c9bc2c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/goverlay-2.1.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glu",
@@ -30870,10 +30870,10 @@
   },
   {
     "name": "radicale",
-    "version": "3.9.0-1",
+    "version": "3.9.3-1",
     "origin": "artix-galaxy",
-    "sha256": "47412debab1f465f93c1cb3bc430475770cf420a224870f019724361ffd443e5",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/radicale-3.9.0-1-any.pkg.tar.zst",
+    "sha256": "81282c2d9d9fafa73c5163f993aecc4ddce9eaf1c83935f6dfb32feca14e3185",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/radicale-3.9.3-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
