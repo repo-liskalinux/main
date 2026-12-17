@@ -1050,10 +1050,10 @@
   },
   {
     "name": "avidemux-cli",
-    "version": "2.8.1-13",
+    "version": "2.8.1-14",
     "origin": "artix-galaxy",
-    "sha256": "d183af78cca3ec2f4038f11d28e33f9f298cb01ce343e8e6e42c2ca7b6dcf5fc",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/avidemux-cli-2.8.1-13-x86_64.pkg.tar.zst",
+    "sha256": "0489a3905be07f9409235364d3f420826d31710de0f31f914d0abffa17c92377",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/avidemux-cli-2.8.1-14-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fontconfig",
@@ -1088,10 +1088,10 @@
   },
   {
     "name": "avidemux-qt",
-    "version": "2.8.1-13",
+    "version": "2.8.1-14",
     "origin": "artix-galaxy",
-    "sha256": "d65b0862f97f066b71b22879145bee4d0b8fe5c1b8dfa22527f0533749e90a42",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/avidemux-qt-2.8.1-13-x86_64.pkg.tar.zst",
+    "sha256": "eb3a96838217c2d1dbcf88ad50cfe327e74d1b5381f8dca2529bc4c488c65dee",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/avidemux-qt-2.8.1-14-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "avidemux-cli=2.8.1",
@@ -1274,69 +1274,6 @@
     "conflicts": [
       "batticonplus",
       "cbatticon"
-    ]
-  },
-  {
-    "name": "bcc",
-    "version": "0.37.0-2",
-    "origin": "artix-galaxy",
-    "sha256": "57c5eaab87de28d77985ea1e6bc018de90a5b54d848f6be923c4312388b46222",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/bcc-0.37.0-2-x86_64.pkg.tar.zst",
-    "provides": [
-      "libbcc.so=0-64",
-      "libbcc_bpf.so=0-64"
-    ],
-    "depends": [
-      "clang",
-      "glibc",
-      "libbpf",
-      "libbpf.so=1-64",
-      "libelf",
-      "libgcc",
-      "libstdc++",
-      "llvm-libs",
-      "xz"
-    ],
-    "optdepends": [
-      "linux-headers: build modules against the Arch kernel",
-      "linux-lts-headers: build modules against the LTS kernel",
-      "linux-zen-headers: build modules against the ZEN kernel",
-      "linux-hardened-headers: build modules against the HARDENED kernel",
-      "luajit: Lua bindings for BCC"
-    ],
-    "conflicts": []
-  },
-  {
-    "name": "bcc-examples",
-    "version": "0.37.0-2",
-    "origin": "artix-galaxy",
-    "sha256": "687d6601da24b118f815c6f6f836e3bfb50de86ea7e09e69dddbe0346b17aeec",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/bcc-examples-0.37.0-2-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "python",
-      "python-bcc"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
-    "name": "bcc-libbpf-tools",
-    "version": "0.37.0-2",
-    "origin": "artix-galaxy",
-    "sha256": "c3ea8065f3691b646cbf5efb68dd8ece08dea51f1c7569132ebc8718d9354e38",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/bcc-libbpf-tools-0.37.0-2-x86_64.pkg.tar.zst",
-    "provides": [
-      "bcc-tools"
-    ],
-    "depends": [
-      "glibc",
-      "libelf",
-      "zlib"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "bcc-tools"
     ]
   },
   {
@@ -1578,10 +1515,10 @@
   },
   {
     "name": "boinc",
-    "version": "8.2.15-5",
+    "version": "8.2.15-6",
     "origin": "artix-galaxy",
-    "sha256": "22f63fb2eeeb6176a568a0085c5fde7477f8b12691dbcb451200ea5614a4364c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/boinc-8.2.15-5-x86_64.pkg.tar.zst",
+    "sha256": "95ccb5959e6078a245e03593a3f63a94ea6d3179cacd207fc19f23b836e671b8",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/boinc-8.2.15-6-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
@@ -1627,10 +1564,10 @@
   },
   {
     "name": "boinc-nox",
-    "version": "8.2.15-5",
+    "version": "8.2.15-6",
     "origin": "artix-galaxy",
-    "sha256": "5ab07148b540c76cb384bec6e838917f06d04b7ea1c7dbda25fa452458c4131a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/boinc-nox-8.2.15-5-x86_64.pkg.tar.zst",
+    "sha256": "3e6daf42fc703b11309839ad3dd089ed0f569f50d479334a4f717f6c09c2fe02",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/boinc-nox-8.2.15-6-x86_64.pkg.tar.zst",
     "provides": [
       "boinc"
     ],
@@ -6469,10 +6406,10 @@
   },
   {
     "name": "fceux",
-    "version": "2.8.0-1",
+    "version": "2.8.1-2",
     "origin": "artix-galaxy",
-    "sha256": "180fbf516682fc87552c3094d60ba8b1109d6c89c7b08859a54bd65b8517c575",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fceux-2.8.0-1-x86_64.pkg.tar.zst",
+    "sha256": "5987efc0ce5c07c08e39539a1f0521cb5f4bf3c60f8ff1f7aa3130cc8094a8ba",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fceux-2.8.1-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gd",
@@ -12631,10 +12568,10 @@
   },
   {
     "name": "jellyfin-ffmpeg",
-    "version": "1:8.1.3p2-3",
+    "version": "1:8.1.3p2-4",
     "origin": "artix-galaxy",
-    "sha256": "1966cf44e2283123ea66c4710e7e4d77c2fa0d4e923574ddb9030b39ecbff90c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/jellyfin-ffmpeg-1:8.1.3p2-3-x86_64.pkg.tar.zst",
+    "sha256": "f350c2222d0705cb6942459a396532356cd1ef224cff6cc471ec6518614ab7ac",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/jellyfin-ffmpeg-1:8.1.3p2-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -12664,7 +12601,7 @@
       "libwebp",
       "libx11",
       "libx264.so=165-64",
-      "libx265.so=217-64",
+      "libx265.so=224-64",
       "libxext",
       "libxml2",
       "libzimg.so=2-64",
@@ -29580,23 +29517,6 @@
     "conflicts": []
   },
   {
-    "name": "python-bcc",
-    "version": "0.37.0-2",
-    "origin": "artix-galaxy",
-    "sha256": "d9fab357376ee1a97bd19cc4203919b00c67758fece38b30dd92f3ce8a3f06df",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-bcc-0.37.0-2-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "bcc",
-      "python"
-    ],
-    "optdepends": [
-      "python-netaddr: Network address representation and manipulation",
-      "python-pyroute2: Netlink and Linux network configuration"
-    ],
-    "conflicts": []
-  },
-  {
     "name": "python-cjkwrap",
     "version": "2.2-12",
     "origin": "artix-galaxy",
@@ -34097,10 +34017,10 @@
   },
   {
     "name": "tenacity",
-    "version": "1.3.5-2",
+    "version": "1.3.5-3",
     "origin": "artix-galaxy",
-    "sha256": "875f57e57d5f231c9cda6715ed7f208ea900b021e60a21c0f52c30b5b5cba49e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/tenacity-1.3.5-2-x86_64.pkg.tar.zst",
+    "sha256": "cff41bb1750aceadb282cf5141950307e43015cb3294ce4daea8ed8eeca0a788",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/tenacity-1.3.5-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "flac",
