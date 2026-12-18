@@ -39506,10 +39506,10 @@
   },
   {
     "name": "ldb",
-    "version": "2:4.25.3-1",
+    "version": "2:4.25.4-1",
     "origin": "artix-world",
-    "sha256": "ecb20d8a34eb5833477958c79251f5c23799268aed4e29815cebc464e7c2afc3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ldb-2:4.25.3-1-x86_64.pkg.tar.zst",
+    "sha256": "caa300350ebe59cf8f91573938d01059c14a6886404a35dd0aee3e56c97355b2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ldb-2:4.25.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "libldb.so=2-64"
     ],
@@ -48055,10 +48055,10 @@
   },
   {
     "name": "libwbclient",
-    "version": "2:4.25.3-1",
+    "version": "2:4.25.4-1",
     "origin": "artix-world",
-    "sha256": "58628e91613751830cda01018726829218f11696ae6cd3970e5531fdf9ad4689",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libwbclient-2:4.25.3-1-x86_64.pkg.tar.zst",
+    "sha256": "664954d4c2d3deacb044dbc08c0ac6e3746b3330e097c13ff2b47e1fdaf6a60a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libwbclient-2:4.25.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libbsd"
@@ -105807,10 +105807,10 @@
   },
   {
     "name": "samba",
-    "version": "2:4.25.3-1",
+    "version": "2:4.25.4-1",
     "origin": "artix-world",
-    "sha256": "306ea63f6718d8d78fc1cc1b750ab669f9e23668a880cd67a4760b34d164a1e9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/samba-2:4.25.3-1-x86_64.pkg.tar.zst",
+    "sha256": "f8c896e93ac44aa90b8ef309afcd671053dac9211261036213b6d5622a009c62",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/samba-2:4.25.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gnutls>=2.4.1",
@@ -105826,7 +105826,7 @@
       "libwbclient",
       "popt",
       "python",
-      "smbclient>=4.25.3",
+      "smbclient>=4.25.4",
       "talloc",
       "tdb"
     ],
@@ -107515,10 +107515,10 @@
   },
   {
     "name": "smbclient",
-    "version": "2:4.25.3-1",
+    "version": "2:4.25.4-1",
     "origin": "artix-world",
-    "sha256": "dc0db206fa3e8f4ede6f5261a1e586c11940afa0a04aab2d87500e3961c1e439",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/smbclient-2:4.25.3-1-x86_64.pkg.tar.zst",
+    "sha256": "04510129e9123fc4629ce617bfec27c3b1d0c304c45362609046ed15457d5b3f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/smbclient-2:4.25.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cifs-utils",
@@ -110263,10 +110263,10 @@
   },
   {
     "name": "talloc",
-    "version": "2.5.0-2",
+    "version": "2.6.0-1",
     "origin": "artix-world",
-    "sha256": "17f22f92133492c09c64d8eb86ec95a2357369f91a75ddf3c763041afa3359eb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/talloc-2.5.0-2-x86_64.pkg.tar.zst",
+    "sha256": "931e19abd9672cb6016974d7dc9ec189a43298afb64813539121cc86af608391",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/talloc-2.6.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -110381,10 +110381,10 @@
   },
   {
     "name": "tdb",
-    "version": "1.4.15-2",
+    "version": "1.4.16-1",
     "origin": "artix-world",
-    "sha256": "31b2350ffa6983faf9c9c99c24f93590dfbea05abbc5a86ab8fbbbcc3cb8406b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tdb-1.4.15-2-x86_64.pkg.tar.zst",
+    "sha256": "f7badc541fd85dfe595d9fa2dff2abf8b9852ccccceeb8556f833d6eb7062959",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tdb-1.4.16-1-x86_64.pkg.tar.zst",
     "provides": [
       "libtdb.so=1-64"
     ],
