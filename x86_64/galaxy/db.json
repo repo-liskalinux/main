@@ -25632,13 +25632,13 @@
   },
   {
     "name": "mullvad-vpn",
-    "version": "2026.5-1",
+    "version": "2026.6-1",
     "origin": "artix-galaxy",
-    "sha256": "46d930b0d4ea0c86e3bddbc3f99b7592114f94e938557144445dc2563152eee4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mullvad-vpn-2026.5-1-x86_64.pkg.tar.zst",
+    "sha256": "c7f6e650f36c9aa019ea79c99e1fcb1d83a346a88dc057738e194c4aefa381f8",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mullvad-vpn-2026.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "electron41",
+      "electron42",
       "hicolor-icon-theme",
       "mullvad-vpn-daemon"
     ],
@@ -25649,10 +25649,10 @@
   },
   {
     "name": "mullvad-vpn-daemon",
-    "version": "2026.5-1",
+    "version": "2026.6-1",
     "origin": "artix-galaxy",
-    "sha256": "32a6b42aef248095d4ce791e8d3f16000feec9a9d5d2335ea9abe58fb98dd5af",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mullvad-vpn-daemon-2026.5-1-x86_64.pkg.tar.zst",
+    "sha256": "e660d99a0f05ffe493e8304889eb5a70bdb748da60c2d5a0da6ec9fb08d2d641",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mullvad-vpn-daemon-2026.6-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dbus",
@@ -32689,6 +32689,26 @@
     ],
     "optdepends": [],
     "conflicts": []
+  },
+  {
+    "name": "sl-artixinstall",
+    "version": "0.5.0.56-2",
+    "origin": "artix-galaxy",
+    "sha256": "8845bd71660bf8bc6fe4915c7a4b25dfbb35889cd92fe7fceb7369ed0bc1ab17",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sl-artixinstall-0.5.0.56-2-any.pkg.tar.zst",
+    "provides": [
+      "sl-artixinstall",
+      "artixinstall"
+    ],
+    "depends": [
+      "python",
+      "python-textual"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "sl-artixinstall",
+      "sl-archinstall"
+    ]
   },
   {
     "name": "sl-artixinstall-git",
