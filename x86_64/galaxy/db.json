@@ -19579,20 +19579,6 @@
     "conflicts": []
   },
   {
-    "name": "libtg_owt",
-    "version": "1:r572.a9aea5d-1",
-    "origin": "artix-galaxy",
-    "sha256": "f68d7a9622c877bef876dbdeea9e04e5b7b5b9af2edd7345fd372eb8701caf6c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libtg_owt-1:r572.a9aea5d-1-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "libdrm",
-      "libxdamage"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
     "name": "libtree",
     "version": "3.1.1-1",
     "origin": "artix-galaxy",
@@ -32036,38 +32022,6 @@
     "conflicts": []
   },
   {
-    "name": "salt",
-    "version": "3007.1-1",
-    "origin": "artix-galaxy",
-    "sha256": "256c61485584acecf287de14457df1b588cba78570f04c96b2d6547c342d409e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/salt-3007.1-1-any.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "python-jinja",
-      "python-jmespath",
-      "python-msgpack",
-      "python-yaml",
-      "python-markupsafe",
-      "python-requests",
-      "python-distro",
-      "python-psutil",
-      "python-packaging",
-      "python-looseversion",
-      "python-pyzmq",
-      "python-m2crypto",
-      "python-importlib-metadata",
-      "python-pycryptodomex"
-    ],
-    "optdepends": [
-      "dmidecode: decode SMBIOS/DMI tables",
-      "python-pygit2: gitfs support"
-    ],
-    "conflicts": [
-      "salt-zmq",
-      "salt-raet"
-    ]
-  },
-  {
     "name": "salt-dinit",
     "version": "20211102-4",
     "origin": "artix-galaxy",
@@ -37091,10 +37045,10 @@
   },
   {
     "name": "v2ray-domain-list-community",
-    "version": "20261216140025-1",
+    "version": "20261217204955-1",
     "origin": "artix-galaxy",
-    "sha256": "fb32de8fa54e458e3f81a6dcff88fb0e54aa4a6448b01589fd3a24fb609d0843",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261216140025-1-any.pkg.tar.zst",
+    "sha256": "6ea15bb75f946b369eea291a805f506aac6d24e15c4bfae348ea181fedb48bec",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261217204955-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
