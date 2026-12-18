@@ -16923,10 +16923,10 @@
   },
   {
     "name": "gamescope",
-    "version": "3.17.1-1",
+    "version": "3.17.2-1",
     "origin": "artix-world",
-    "sha256": "f8df603db22f67b30945810566833d1fba17ae5f89276739173b9667796cf038",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.1-1-x86_64.pkg.tar.zst",
+    "sha256": "df0294db78aee67093dd76fae4ae7bca8446247a1b9d12ba6eaa3f0b9e0b9ba4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -44428,10 +44428,10 @@
   },
   {
     "name": "libmediainfo",
-    "version": "26.10-1.1",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "e9092ba0aacb3a1acb8d57c92fbe9ea87dd3327b0aa7e2b2987d1ad8c445c542",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libmediainfo-26.10-1.1-x86_64.pkg.tar.zst",
+    "sha256": "f06ab8eb6b37cb17dd4825bea6c9a06032fa7dabef6ab872170a7bd039245dd9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libmediainfo-26.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -46444,10 +46444,10 @@
   },
   {
     "name": "librevenge",
-    "version": "0.0.6-1",
+    "version": "0.0.7-1",
     "origin": "artix-world",
-    "sha256": "ba533c27015d3af9631e17c069ca51b53115e696185af53234a08282d45ee26e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librevenge-0.0.6-1-x86_64.pkg.tar.zst",
+    "sha256": "564c7af220aa62ffd8af1fb62cb5b6512a03b982b6e280eb97cf15e9316f5b69",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librevenge-0.0.7-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "zlib",
@@ -47290,10 +47290,10 @@
   },
   {
     "name": "libtorrent",
-    "version": "0.16.29-1",
+    "version": "0.16.30-1",
     "origin": "artix-world",
-    "sha256": "32976bb020e14c8732bb20b0830c1dcfc4ec90f22b09c16a5e9c465abdfe5cbc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-0.16.29-1-x86_64.pkg.tar.zst",
+    "sha256": "27cf3d45f409208b2bc2202aa4e2ea090f5bef26f05e8b7b7b61d00a580bc4a8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-0.16.30-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "openssl"
@@ -49059,10 +49059,10 @@
   },
   {
     "name": "libzen",
-    "version": "0.4.41-3",
+    "version": "0.4.42-1",
     "origin": "artix-world",
-    "sha256": "a7a79f454de7552211c1c972fcbcce9b69a81db8800011365a7eea47f2a89f62",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libzen-0.4.41-3-x86_64.pkg.tar.zst",
+    "sha256": "581d1283f7c205323f05d57591643d866856a36dd55807c227336e439227b113",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libzen-0.4.42-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -53157,13 +53157,13 @@
   },
   {
     "name": "mediainfo",
-    "version": "26.10-2",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "d56dfba03573a03da7d13a93190f69a822dab0bed5451cf2e4eaf2dbf4cdfcdd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mediainfo-26.10-2-x86_64.pkg.tar.zst",
+    "sha256": "814f63f822a8d1868ea22caf8b5d9b5dbc8e1f9335c7dfce3948acfbc3f04aa3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mediainfo-26.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libmediainfo=26.10",
+      "libmediainfo=26.12",
       "libzen",
       "libstdc++",
       "libgcc",
@@ -53174,13 +53174,13 @@
   },
   {
     "name": "mediainfo-gui",
-    "version": "26.10-2",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "f1b26f386a1e39f6a17d781ca7bed66648cd9cad00a954c0bf464e476bb05bb5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mediainfo-gui-26.10-2-x86_64.pkg.tar.zst",
+    "sha256": "c000be9f243125334fa0be815cc703821cf0cea834b7605b8492b62dfa4ae103",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mediainfo-gui-26.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libmediainfo=26.10",
+      "libmediainfo=26.12",
       "libzen",
       "libstdc++",
       "libgcc",
@@ -100189,13 +100189,13 @@
   },
   {
     "name": "rtorrent",
-    "version": "0.16.29-1",
+    "version": "0.16.30-1",
     "origin": "artix-world",
-    "sha256": "d1f09848caf999d02d4d46a7cc208774dd768581cb3d25e90ab6d14ad39294b1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rtorrent-0.16.29-1-x86_64.pkg.tar.zst",
+    "sha256": "6dda446a2b2496b658e3f7dc0be5fbe92e26aa00a23d46388067ff8c2b637346",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rtorrent-0.16.30-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "libtorrent=0.16.29",
+      "libtorrent=0.16.30",
       "curl",
       "tinyxml2"
     ],
