@@ -27096,10 +27096,10 @@
   },
   {
     "name": "opensips",
-    "version": "4.0.3-1",
+    "version": "4.0.4-1",
     "origin": "artix-galaxy",
-    "sha256": "6d8b0c967265f7e6432e49f517d0f73eeb03c3ca96f2a33df866d5e21374f37c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opensips-4.0.3-1-x86_64.pkg.tar.zst",
+    "sha256": "e46e0e8f49c73b92abb6c61ff261c242b1046d3b37ce893effb1b8c5be4f4dea",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opensips-4.0.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -27982,10 +27982,10 @@
   },
   {
     "name": "perl-business-isbn-data",
-    "version": "20261128.001-1",
+    "version": "20261218.001-1",
     "origin": "artix-galaxy",
-    "sha256": "da0ae1b1e2dd2887d6908c1d7feeee8b8d9bb202a1db45bf760f19bf15ef9b55",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/perl-business-isbn-data-20261128.001-1-any.pkg.tar.zst",
+    "sha256": "3ac86fef98d876f1e339fe77788db36fdd8523bccfaabb1ab8f1e753a208f472",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/perl-business-isbn-data-20261218.001-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl",
@@ -29264,10 +29264,10 @@
   },
   {
     "name": "prosody",
-    "version": "1:13.0.8-1",
+    "version": "1:13.0.9-1",
     "origin": "artix-galaxy",
-    "sha256": "0777ae06fd1054793a115bf79e7d4331ff8b5ab65404a0915541df414178320e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/prosody-1:13.0.8-1-x86_64.pkg.tar.zst",
+    "sha256": "b54ef6e33b8aa693ff50e5d52eed9c72f8f54c4823970295f1226d5c29249750",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/prosody-1:13.0.9-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lua54",
@@ -29608,10 +29608,10 @@
   },
   {
     "name": "python-icalendar",
-    "version": "7.3.2-1",
+    "version": "7.3.3-1",
     "origin": "artix-galaxy",
-    "sha256": "1730a6f25b41d5f42a5dfa67b6c27c0808d4e4bdf90f06ba6e31ae7d6079e4c3",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-icalendar-7.3.2-1-any.pkg.tar.zst",
+    "sha256": "ec794aa12faa68b571d2998f14b91c9ba06fc2b33e14948cc6ac5c4a1b4723b0",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-icalendar-7.3.3-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -36787,13 +36787,13 @@
   },
   {
     "name": "ungoogled-chromium",
-    "version": "159.0.8154.58-1",
+    "version": "159.0.8154.107-1",
     "origin": "artix-galaxy",
-    "sha256": "c15b37d91bcbaf573ecbc4e040621f93ebaa3c504de1ad47139afac4a4580641",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-159.0.8154.58-1-x86_64.pkg.tar.zst",
+    "sha256": "e372823dd0ecedf1ddba32932aaff0586b2ff404b54e57621c4667d6eedd0b0b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-159.0.8154.107-1-x86_64.pkg.tar.zst",
     "provides": [
-      "chromium=159.0.8154.58",
-      "chromedriver=159.0.8154.58"
+      "chromium=159.0.8154.107",
+      "chromedriver=159.0.8154.107"
     ],
     "depends": [
       "alsa-lib",
@@ -36846,7 +36846,6 @@
       "minizip",
       "opus",
       "double-conversion",
-      "libxslt",
       "harfbuzz",
       "freetype2"
     ],
