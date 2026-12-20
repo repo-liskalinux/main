@@ -13277,10 +13277,10 @@
   },
   {
     "name": "konform-browser",
-    "version": "1:153.9.0.100-1",
+    "version": "1:153.9.0.101-1",
     "origin": "artix-galaxy",
-    "sha256": "75aa8cfc619e5e885dbc1ab90e313f22b3265522cbd1c9340658ae9caed341ba",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/konform-browser-1:153.9.0.100-1-x86_64.pkg.tar.zst",
+    "sha256": "0e9a79bad4918149a09934ac49189fb209541dbc7fe9d897465109161004b80f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/konform-browser-1:153.9.0.101-1-x86_64.pkg.tar.zst",
     "provides": [
       "konform-browser"
     ],
@@ -36787,13 +36787,13 @@
   },
   {
     "name": "ungoogled-chromium",
-    "version": "159.0.8154.107-1",
+    "version": "159.0.8154.112-1",
     "origin": "artix-galaxy",
-    "sha256": "e372823dd0ecedf1ddba32932aaff0586b2ff404b54e57621c4667d6eedd0b0b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-159.0.8154.107-1-x86_64.pkg.tar.zst",
+    "sha256": "433d000e19c8484679c061e7c75bfc326e876d544225e9d0305f11a8a9692e43",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/ungoogled-chromium-159.0.8154.112-1-x86_64.pkg.tar.zst",
     "provides": [
-      "chromium=159.0.8154.107",
-      "chromedriver=159.0.8154.107"
+      "chromium=159.0.8154.112",
+      "chromedriver=159.0.8154.112"
     ],
     "depends": [
       "alsa-lib",
@@ -36846,6 +36846,7 @@
       "minizip",
       "opus",
       "double-conversion",
+      "libxslt",
       "harfbuzz",
       "freetype2"
     ],
