@@ -790,10 +790,10 @@
   },
   {
     "name": "atril",
-    "version": "1.28.7-3",
+    "version": "1.28.8-1",
     "origin": "artix-galaxy",
-    "sha256": "90c9144f6c6b554c64ab8d6692751745158295bc35ad71bc43a1105896111821",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/atril-1.28.7-3-x86_64.pkg.tar.zst",
+    "sha256": "c0c34553403b2ecfe1913f1a425249216f57a6778e50fd5b786b0c373ed63690",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/atril-1.28.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -13373,31 +13373,6 @@
     "conflicts": []
   },
   {
-    "name": "lact",
-    "version": "0.10.1-1",
-    "origin": "artix-galaxy",
-    "sha256": "e1be60f6a0e8be4ecd38e13c6f48bcf258ba0c9ad5c3a455e5c8165c5e40e9f9",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-0.10.1-1-x86_64.pkg.tar.zst",
-    "provides": [
-      "lact-libadwaita"
-    ],
-    "depends": [
-      "hwdata",
-      "libdisplay-info",
-      "libgcc",
-      "libstdc++",
-      "glibc",
-      "gtk4",
-      "libadwaita",
-      "vulkan-tools",
-      "ocl-icd"
-    ],
-    "optdepends": [],
-    "conflicts": [
-      "lact-libadwaita"
-    ]
-  },
-  {
     "name": "lact-dinit",
     "version": "20261203-1",
     "origin": "artix-galaxy",
@@ -22671,10 +22646,10 @@
   },
   {
     "name": "mate-desktop",
-    "version": "1.28.2-3",
+    "version": "1.28.3-1",
     "origin": "artix-galaxy",
-    "sha256": "dd233e19eb55bea15d6471c15fef5e953902ac2557fb5ab4cee5197b4410af8a",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mate-desktop-1.28.2-3-x86_64.pkg.tar.zst",
+    "sha256": "6a5cd4d2240645c5e81c82e59fb7cf3be504a64e8d188da8e582d2f7721503fb",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mate-desktop-1.28.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -22810,10 +22785,10 @@
   },
   {
     "name": "mate-panel",
-    "version": "1.28.7-4",
+    "version": "1.28.8-1",
     "origin": "artix-galaxy",
-    "sha256": "2856a0a98d38f42edf23db1dff2775213019c431114d20916b0a5b1839faafd7",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mate-panel-1.28.7-4-x86_64.pkg.tar.zst",
+    "sha256": "2b8102592855d574baad081a6f19af0ef619354e6b73f257e601cff533e98808",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/mate-panel-1.28.8-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -26124,10 +26099,10 @@
   },
   {
     "name": "nushell",
-    "version": "0.117.0-2.1",
+    "version": "0.118.0-1",
     "origin": "artix-galaxy",
-    "sha256": "de444c551c39d7bab3720adff1c45e43334742a47df6094ab72a410d4978a5ad",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nushell-0.117.0-2.1-x86_64.pkg.tar.zst",
+    "sha256": "5bf6842cec68178c4e6ff980f992af70cc3e737296f165e205024f8943ff873a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nushell-0.118.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
@@ -26174,10 +26149,10 @@
   },
   {
     "name": "nvidia-580xx",
-    "version": "580.196.11-1",
+    "version": "580.196.11-3",
     "origin": "artix-galaxy",
-    "sha256": "6093090d7c3b68dfb6ca0d433a7516d95c8ec916774b3b9bff97fbb27a177e8c",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst",
+    "sha256": "127556236bdddd702172887fbfa1bfc438a433fc1b3930b80bb48e3a2eb7d1d4",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-580.196.11-3-x86_64.pkg.tar.zst",
     "provides": [
       "NVIDIA-MODULE",
       "nvidia",
@@ -26196,10 +26171,10 @@
   },
   {
     "name": "nvidia-580xx-dkms",
-    "version": "580.196.11-1",
+    "version": "580.196.11-2",
     "origin": "artix-galaxy",
-    "sha256": "9e01799f5c5ff1e0798ab44667a265097a1d7a2b62a6ea60e3378bceac65a311",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
+    "sha256": "5b6c89c2ec7881d3c07567a32b5e27aed1cec19d83f559e8c6fbe78721b30169",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-dkms-580.196.11-2-x86_64.pkg.tar.zst",
     "provides": [
       "NVIDIA-MODULE",
       "nvidia"
@@ -26240,10 +26215,10 @@
   },
   {
     "name": "nvidia-580xx-utils",
-    "version": "580.196.11-1",
+    "version": "580.196.11-2",
     "origin": "artix-galaxy",
-    "sha256": "899c1306fb09a8987dd975e100dcd4460344bc69556dddef87638dd295f79008",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
+    "sha256": "6a820564fbb8c60fafcf16ff68748aa05900c6fd8ec06740b109f5ec73f0768b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/nvidia-580xx-utils-580.196.11-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver",
       "nvidia-utils",
@@ -26795,10 +26770,10 @@
   },
   {
     "name": "opencl-nvidia-580xx",
-    "version": "580.196.11-1",
+    "version": "580.196.11-2",
     "origin": "artix-galaxy",
-    "sha256": "b1c935c963c7b626e4a56b8c07d9dfe17508bff54d448a9b13f3e5642bdc4796",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opencl-nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst",
+    "sha256": "63d5db055ec45c5de5e9a6335fed8261e3757f2dcdd01f7b9fe6d4fae4f2fb97",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/opencl-nvidia-580xx-580.196.11-2-x86_64.pkg.tar.zst",
     "provides": [
       "opencl-driver",
       "opencl-nvidia"
@@ -37047,10 +37022,10 @@
   },
   {
     "name": "v2ray-domain-list-community",
-    "version": "20261220034142-1",
+    "version": "20261221094014-1",
     "origin": "artix-galaxy",
-    "sha256": "1086d5a673523a8b161aab136aa4bec75d9d83db8fcebd72f97319c390b681d4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261220034142-1-any.pkg.tar.zst",
+    "sha256": "43b9af88003ac052776470813e322674d46611670bbea1b819c28d7dee4e9fab",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/v2ray-domain-list-community-20261221094014-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
