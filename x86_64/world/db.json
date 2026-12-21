@@ -41829,10 +41829,10 @@
   },
   {
     "name": "libfabric",
-    "version": "2.7.0-1",
+    "version": "2.8.0-1",
     "origin": "artix-world",
-    "sha256": "e15bc2c197c7a6d2181693bfc38f2db261d189dbbf6b8f5297c64a084c5b2d16",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libfabric-2.7.0-1-x86_64.pkg.tar.zst",
+    "sha256": "38b690584634cb1b523d11e5d067496d0f6e30bbaf5e68add54fdd85907505b0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libfabric-2.8.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -53550,10 +53550,10 @@
   },
   {
     "name": "meson",
-    "version": "1.12.1-2",
+    "version": "1.13.0-1",
     "origin": "artix-world",
-    "sha256": "337de098709dac757c3c74e60b3454e0545a2f313107d568e8fa89682a4295d7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/meson-1.12.1-2-any.pkg.tar.zst",
+    "sha256": "c50da07a4018549136ab0a49ab5cc33bc92e166d18503b1249d55ec4b4cccc8a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/meson-1.13.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -110315,6 +110315,22 @@
     "conflicts": []
   },
   {
+    "name": "taplo-cli",
+    "version": "0.10.0-2",
+    "origin": "artix-world",
+    "sha256": "b790b97f6a3b253a34a3f3cca29b429f1a454d7d1deaf34fc7d0874cba7c6a61",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/taplo-cli-0.10.0-2-x86_64.pkg.tar.zst",
+    "provides": [
+      "taplo"
+    ],
+    "depends": [
+      "libgcc",
+      "openssl"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
     "name": "task",
     "version": "3.6.0-1",
     "origin": "artix-world",
@@ -125492,6 +125508,22 @@
     "depends": [
       "bluez-libs",
       "glibc"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
+    "name": "wild",
+    "version": "0.11.0-1",
+    "origin": "artix-world",
+    "sha256": "42dfa7ced9d8b0a2bdf34c6f097160f38f163c1bc46ffd7c971587f2cbb3aa3f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wild-0.11.0-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "libgcc",
+      "libgcc_s.so=1-64",
+      "zstd"
     ],
     "optdepends": [],
     "conflicts": []
