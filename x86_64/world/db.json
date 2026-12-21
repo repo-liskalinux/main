@@ -1978,10 +1978,10 @@
   },
   {
     "name": "appstream",
-    "version": "1.2.3-1",
+    "version": "1.2.4-1",
     "origin": "artix-world",
-    "sha256": "30dd3c4c691a26b696e3a01f4a8d59416c4f35f0a2f2c38cbe928ac1e36b622b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appstream-1.2.3-1-x86_64.pkg.tar.zst",
+    "sha256": "9e5eb935100a8d97e3363cb9ffc72a8b2e880072b538f8d2a002cbb565379a79",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appstream-1.2.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -2037,10 +2037,10 @@
   },
   {
     "name": "appstream-qt",
-    "version": "1.2.3-1",
+    "version": "1.2.4-1",
     "origin": "artix-world",
-    "sha256": "bbd72d6b24c0b0b084c2b27c87f1b2d7a1e9541131cfd29483f6bc432a37c470",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appstream-qt-1.2.3-1-x86_64.pkg.tar.zst",
+    "sha256": "f9a33f9c6256ef5d773b9c31a883f9db2fd51446f62f39dbea15db76fbfd7041",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appstream-qt-1.2.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "appstream",
@@ -17030,6 +17030,24 @@
     "conflicts": []
   },
   {
+    "name": "gcovr",
+    "version": "8.9-1",
+    "origin": "artix-world",
+    "sha256": "076bbfeb7781d9f158e926bc20899618da56e076d1c9e826dacb15a0a3474e8b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gcovr-8.9-1-any.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "python",
+      "python-jinja",
+      "python-lxml",
+      "gcc",
+      "python-colorlog",
+      "python-pygments"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
     "name": "gcr",
     "version": "3.41.2-2",
     "origin": "artix-world",
@@ -24006,10 +24024,10 @@
   },
   {
     "name": "gthumb",
-    "version": "4.0.3-3",
+    "version": "4.0.4-1",
     "origin": "artix-world",
-    "sha256": "bb3abe8dd5104b77d24f3db3c8cbd64f86cb856c6923e0cd62d35ab52057f0c1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gthumb-4.0.3-3-x86_64.pkg.tar.zst",
+    "sha256": "a113559c54b8bbf567825312edc591ba0c4dd78b4b6314713f9f9650ea29b70b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gthumb-4.0.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -25124,10 +25142,10 @@
   },
   {
     "name": "handbrake",
-    "version": "1.11.2-2",
+    "version": "1.12.0-1",
     "origin": "artix-world",
-    "sha256": "022ef832d15f38f7c5f4d195bf8e276d83ee4fc5bc58b2e45b81df5c07e24edc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/handbrake-1.11.2-2-x86_64.pkg.tar.zst",
+    "sha256": "eaf1afd276217a9ea43ca746ba1b8307c4c7cc7b126d77fdd4116854b4f2f8d2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/handbrake-1.12.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "desktop-file-utils",
@@ -25165,10 +25183,10 @@
   },
   {
     "name": "handbrake-cli",
-    "version": "1.11.2-2",
+    "version": "1.12.0-1",
     "origin": "artix-world",
-    "sha256": "247b4e114f063e51d41da3c0a126282e073ca672f08105d7be2042b8d573d30b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/handbrake-cli-1.11.2-2-x86_64.pkg.tar.zst",
+    "sha256": "b7850790603a288740bc1d2f6e82d3af4ce1bae46e04c659f34644d206135bc0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/handbrake-cli-1.12.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libxml2",
@@ -109257,10 +109275,10 @@
   },
   {
     "name": "sushi",
-    "version": "51.2-1",
+    "version": "51.3-1",
     "origin": "artix-world",
-    "sha256": "e870663a1aa24bc5121c3e5f36a26c1cdee955ed159dee1756ddaa79dc4e07be",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sushi-51.2-1-x86_64.pkg.tar.zst",
+    "sha256": "e049c982a2c85b37bd037b33545e380c6888ba7e4f6a6aa24aa4d2b9309d816d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/sushi-51.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -109274,6 +109292,7 @@
       "gstreamer",
       "gtk4",
       "harfbuzz",
+      "hicolor-icon-theme",
       "libgcc",
       "libx11",
       "pango",
@@ -124805,6 +124824,21 @@
     "conflicts": []
   },
   {
+    "name": "wabt",
+    "version": "1.0.42-2",
+    "origin": "artix-world",
+    "sha256": "0b1f9c6de229091a93f37b43db7fbfe1f24107d5fb3c0d014c41d71c0ebca176",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wabt-1.0.42-2-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "libgcc",
+      "libstdc++"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
     "name": "waf",
     "version": "2.1.9-2",
     "origin": "artix-world",
@@ -124912,6 +124946,21 @@
     "depends": [
       "glibc",
       "libgcc"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
+    "name": "wasmtime",
+    "version": "51.0.2-1",
+    "origin": "artix-world",
+    "sha256": "2699a9220350e241c1d570d66d7338522f15a1a9d71c61ef62ddfe95be104c6d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasmtime-51.0.2-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "libgcc",
+      "zstd"
     ],
     "optdepends": [],
     "conflicts": []
