@@ -71179,10 +71179,10 @@
   },
   {
     "name": "pyqt-builder",
-    "version": "1.21.0-1",
+    "version": "1.22.0-1",
     "origin": "artix-world",
-    "sha256": "eaff59a3711fa4225272dcb90fc786aa1f7221ec7d8fd2c8033fde9b509f3e9f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pyqt-builder-1.21.0-1-any.pkg.tar.zst",
+    "sha256": "b337ee8cbae2fd8e42be9d3209eaf886e51c0c2ed9dfdabda25a6ae0060ebda7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/pyqt-builder-1.22.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",
@@ -86094,10 +86094,10 @@
   },
   {
     "name": "python-pyqt5-sip",
-    "version": "12.20.1-1",
+    "version": "12.20.2-1",
     "origin": "artix-world",
-    "sha256": "a1c6a99366eb8b0997a5557bce8e1633f4b580c559fd74e4eeedaa0f46474afa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt5-sip-12.20.1-1-x86_64.pkg.tar.zst",
+    "sha256": "73fd33eda450b32ddb8be93117822b8db8ea77fb7b5553c893175de126f90b1d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt5-sip-12.20.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -86108,10 +86108,10 @@
   },
   {
     "name": "python-pyqt6",
-    "version": "6.12.1-2.1",
+    "version": "6.12.2-1",
     "origin": "artix-world",
-    "sha256": "077f0fe008f0c6cc117587c3780d4e0bfe9fc12df2d4259c4fe6708f9f9d35e0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt6-6.12.1-2.1-x86_64.pkg.tar.zst",
+    "sha256": "68f9e0e4190fe5033b1a8e6ef14c85ac35b63eea898e5bbfca6ab8d7a2c3b73e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt6-6.12.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "qt6-python-bindings"
     ],
@@ -86216,10 +86216,10 @@
   },
   {
     "name": "python-pyqt6-sip",
-    "version": "13.13.1-1",
+    "version": "13.13.2-1",
     "origin": "artix-world",
-    "sha256": "3002eb207b24502f6e4480cd6c1ba6122cbf9b5f656bd2c9fbb10fb337fbf25e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt6-sip-13.13.1-1-x86_64.pkg.tar.zst",
+    "sha256": "e917f72f7f8a06ed9e0bc840ec46c630a712b0a0d0b040a1e2533affcf81b8ea",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pyqt6-sip-13.13.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -127275,30 +127275,31 @@
   },
   {
     "name": "xf86-video-intel",
-    "version": "1:2.99.917+939+g4a64400e-2",
+    "version": "1:2.99.917+939+g4a64400e-3",
     "origin": "artix-world",
-    "sha256": "1319167505af65245620c1249753ee0541c8ce0c2614cf572003c65aead86cec",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xf86-video-intel-1:2.99.917+939+g4a64400e-2-x86_64.pkg.tar.zst",
+    "sha256": "efbe1353a509cb7648118042ea7e18e9a3caab86db872611fe3a38247ef9a4e4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xf86-video-intel-1:2.99.917+939+g4a64400e-3-x86_64.pkg.tar.zst",
     "provides": [
       "xf86-video-intel-uxa",
       "xf86-video-intel-sna"
     ],
     "depends": [
-      "mesa",
-      "libxvmc",
-      "pixman",
-      "xcb-util>=0.3.9",
-      "libudev",
-      "libxcb",
-      "libxfixes",
-      "libxshmfence",
+      "glibc",
       "libdrm",
-      "libxrender",
+      "libpciaccess",
       "libx11",
+      "libxcb",
       "libxdamage",
       "libxext",
-      "libpciaccess",
-      "glibc"
+      "libxfixes",
+      "libxfont2",
+      "libxrender",
+      "libxshmfence",
+      "libxvmc",
+      "mesa",
+      "pixman",
+      "libudev",
+      "xcb-util"
     ],
     "optdepends": [
       "libxrandr: for intel-virtual-output",
