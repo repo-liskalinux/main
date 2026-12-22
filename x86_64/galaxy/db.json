@@ -3442,10 +3442,10 @@
   },
   {
     "name": "cosmic-comp",
-    "version": "1:1.12.0-1",
+    "version": "1:1.12.0-2",
     "origin": "artix-galaxy",
-    "sha256": "c34ae0d1be9e59c9afd0d9e3547828b2f32a7b662e3b1d3000229094b79367c1",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/cosmic-comp-1:1.12.0-1-x86_64.pkg.tar.zst",
+    "sha256": "c2702240c2ba05298a53b8dd4946a6dc77dce7307ca8a0b2dd5ad035282bc71b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/cosmic-comp-1:1.12.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fontconfig",
@@ -13105,10 +13105,10 @@
   },
   {
     "name": "kodi",
-    "version": "21.3-14",
+    "version": "21.3-15.1",
     "origin": "artix-galaxy",
-    "sha256": "749e7c5bbc8ee42f561b2043ce967e7a2e2ee23308262322027bc70d2a24b8f5",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-21.3-14-x86_64.pkg.tar.zst",
+    "sha256": "37a018106ffd38b4598ba933b8d02ab09cd9623f67b6e2cf9afb0729f4b3a1e5",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-21.3-15.1-x86_64.pkg.tar.zst",
     "provides": [
       "kodi-common",
       "kodi-x11",
@@ -13169,10 +13169,10 @@
   },
   {
     "name": "kodi-dev",
-    "version": "21.3-14",
+    "version": "21.3-15.1",
     "origin": "artix-galaxy",
-    "sha256": "64479b033d8c79f96e7089ed435294399d7b23716bb1e5f41ff4e4699746b832",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-dev-21.3-14-x86_64.pkg.tar.zst",
+    "sha256": "fd5d7ba94eddb7af4abda8601e2d9f0941ba7dbbcfb0fc38218616b3a2e00a43",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-dev-21.3-15.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "kodi"
@@ -13182,10 +13182,10 @@
   },
   {
     "name": "kodi-eventclients",
-    "version": "21.3-14",
+    "version": "21.3-15.1",
     "origin": "artix-galaxy",
-    "sha256": "d977de7466ee3d1fb6bdbd944df09096d9548d5c7dc07a67505b9cc5de75fea8",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-eventclients-21.3-14-x86_64.pkg.tar.zst",
+    "sha256": "9989d7539ed28e491fec05b46078b4a38cd89acca743e753d7dc483f2f42ca8a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-eventclients-21.3-15.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -13196,10 +13196,10 @@
   },
   {
     "name": "kodi-gles",
-    "version": "21.3-14",
+    "version": "21.3-15.1",
     "origin": "artix-galaxy",
-    "sha256": "0de72263bed481c31285ff04b47229317a1925f31cf0c9bc53334341d6bcbf4f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-gles-21.3-14-x86_64.pkg.tar.zst",
+    "sha256": "043c73623b62fc001c69c39acad9c6f8c398b5d066b76cf9039198f309aa449e",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-gles-21.3-15.1-x86_64.pkg.tar.zst",
     "provides": [
       "kodi-common",
       "kodi-x11",
@@ -13261,10 +13261,10 @@
   },
   {
     "name": "kodi-tools-texturepacker",
-    "version": "21.3-14",
+    "version": "21.3-15.1",
     "origin": "artix-galaxy",
-    "sha256": "bb7e2a70a8db4370fba93a49996a6fd3f10ba1b2e2bf1467b79fa2ef790e82bb",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-tools-texturepacker-21.3-14-x86_64.pkg.tar.zst",
+    "sha256": "14db40eba968ba56dbc797421662423802da09b10fbbc9780aab9cb65bdcb24f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/kodi-tools-texturepacker-21.3-15.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libpng",
@@ -13371,6 +13371,31 @@
       "xorg-xwayland: X11 application support"
     ],
     "conflicts": []
+  },
+  {
+    "name": "lact",
+    "version": "0.10.1-2.1",
+    "origin": "artix-galaxy",
+    "sha256": "d55791eeea2743f480a214b8ab23159a8358271296e73a61f6de87f72eadab34",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lact-0.10.1-2.1-x86_64.pkg.tar.zst",
+    "provides": [
+      "lact-libadwaita"
+    ],
+    "depends": [
+      "hwdata",
+      "libdisplay-info",
+      "libgcc",
+      "libstdc++",
+      "glibc",
+      "gtk4",
+      "libadwaita",
+      "vulkan-tools",
+      "ocl-icd"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "lact-libadwaita"
+    ]
   },
   {
     "name": "lact-dinit",
@@ -13814,10 +13839,10 @@
   },
   {
     "name": "libcrypto-awslc",
-    "version": "5.18.0-1",
+    "version": "5.19.0-1",
     "origin": "artix-galaxy",
-    "sha256": "de1b864b300adeb3d8ed581a33edead838d60e54a1dec8370c77d80650356207",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libcrypto-awslc-5.18.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f724d3cfaff6abdae7314a89e8e8b941b8ccd11716bfc2ebf7d7211841796d95",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libcrypto-awslc-5.19.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "aws-lc",
       "libcrypto-awslc.so=1-64"
@@ -19758,10 +19783,10 @@
   },
   {
     "name": "libxfce4windowing",
-    "version": "4.20.7-1",
+    "version": "4.20.7-2",
     "origin": "artix-galaxy",
-    "sha256": "e5d6901fa155d2b24978295c9a08c7ac4a8ecc27647c89bb3983943b9ed7b235",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libxfce4windowing-4.20.7-1-x86_64.pkg.tar.zst",
+    "sha256": "9671a1e1d757809676ab99bf46470c4bdd8dac88229ac244b756369b606a4e72",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libxfce4windowing-4.20.7-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gdk-pixbuf2",
@@ -29333,10 +29358,10 @@
   },
   {
     "name": "protontricks",
-    "version": "1.14.1-1",
+    "version": "1.15.2-1",
     "origin": "artix-galaxy",
-    "sha256": "b8fbb9f005e20170d95433748ea9f175ac4a6279fcbbb0526f8b5f52cb7a07a2",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/protontricks-1.14.1-1-any.pkg.tar.zst",
+    "sha256": "d70e045649798fee90182e409adc3b4b2cd4fcb48a5dab8d65b8396a2ecf884b",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/protontricks-1.15.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "python",

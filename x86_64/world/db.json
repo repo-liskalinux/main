@@ -2134,10 +2134,10 @@
   },
   {
     "name": "aquamarine",
-    "version": "0.16.0-1",
+    "version": "0.16.0-2",
     "origin": "artix-world",
-    "sha256": "0ef00b8bdcb41d313fad288cc20e70eb2f80bffe56e1c1a9a5ed89243b633102",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/aquamarine-0.16.0-1-x86_64.pkg.tar.zst",
+    "sha256": "207b039f401306b60265ff16b0a120cab5b2702affa8851ecc7083e9c7d79673",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/aquamarine-0.16.0-2-x86_64.pkg.tar.zst",
     "provides": [
       "libaquamarine.so=15-64"
     ],
@@ -2148,7 +2148,7 @@
       "hyprutils",
       "libhyprutils.so=13-64",
       "libdisplay-info",
-      "libdisplay-info.so=3-64",
+      "libdisplay-info.so=4-64",
       "libdrm",
       "libglvnd",
       "libEGL.so=1-64",
@@ -4519,10 +4519,10 @@
   },
   {
     "name": "bazel",
-    "version": "9.3.3-1",
+    "version": "9.4.0-1",
     "origin": "artix-world",
-    "sha256": "1e1169d9a51f7be71c2a839a00ccd4920629f5ee525e63519364edc40b018397",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bazel-9.3.3-1-x86_64.pkg.tar.zst",
+    "sha256": "d7243570a4cbf3f16b503966432c81d80dc7edff9e679186d33ab7211a351971",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/bazel-9.4.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "java-environment=21",
@@ -6195,10 +6195,10 @@
   },
   {
     "name": "brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "bbbeb4c8e0e718e751c50b1427ecd6472220c8e4325bc87e5ebc5ad8b22747e4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "2d10e4f8ed49271e8cbf2ebbab3d1b5d3a7744e6becb5fa8e0a23c7d18979bba",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [
       "libbrlapi.so=0.8-64"
     ],
@@ -6322,10 +6322,10 @@
   },
   {
     "name": "brltty-udev-generic",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "fb3cb6ce041fc1ae988b16bb766245d9d15f879407400ab9b57c8003207697dc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-udev-generic-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "cd12ce74d05ba259e0112c080a5cd853885796145e0c0cf4256a1a3fa3eba083",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-udev-generic-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1"
@@ -6833,10 +6833,10 @@
   },
   {
     "name": "camlp-streams",
-    "version": "5.0.1-13",
+    "version": "5.0.1-14",
     "origin": "artix-world",
-    "sha256": "332fae55f97685dbe94f0134ed2d217cbdba27148fb336e6c50510a87b00ad9e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/camlp-streams-5.0.1-13-x86_64.pkg.tar.zst",
+    "sha256": "9c4a45a9b52d8255ff4108ae7510225da0ecccf98db9e681dc6b6b26f7df3aa2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/camlp-streams-5.0.1-14-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml",
@@ -11940,10 +11940,10 @@
   },
   {
     "name": "dracut-brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "e0d96831115a8647a2d81de6d8c0fb8ea1fa5e894f6e3a9b0bafb8868e581503",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dracut-brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "d5804aa4a6be5b09a298d351202373192c417f21823fbda3e31cbdd37e00d8a8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dracut-brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -12093,10 +12093,10 @@
   },
   {
     "name": "dune",
-    "version": "3.25.0-1",
+    "version": "3.25.0-2",
     "origin": "artix-world",
-    "sha256": "ccab3d4983539efd9156d563fbd84ed25de07c0bfc8912522dc9c2284f7db588",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dune-3.25.0-1-x86_64.pkg.tar.zst",
+    "sha256": "587277392290a48b72f048efacbf6313551215e746662c35fb5cc2e8e2824187",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dune-3.25.0-2-x86_64.pkg.tar.zst",
     "provides": [
       "dune-configurator"
     ],
@@ -13484,10 +13484,10 @@
   },
   {
     "name": "erlang-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "8339d96a984cbd6c443b3b517d523ec6d2a3624e366522a61d754bae4da19b7b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/erlang-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "9c03121ad67f4b1b9ed6e87a7d7ec32eff1468c92654817cd768369cf8296a37",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/erlang-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -15804,10 +15804,10 @@
   },
   {
     "name": "fluidsynth",
-    "version": "2.6.3-1",
+    "version": "2.6.4-1",
     "origin": "artix-world",
-    "sha256": "62092032d7534b3aed488c181e6c35ef470cf9bfa21a968492dbce9708ca1285",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/fluidsynth-2.6.3-1-x86_64.pkg.tar.zst",
+    "sha256": "c4a99a4d472a0e6a1d51597df35dddf3bf5765748153a6349267c4e7539fb10a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/fluidsynth-2.6.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "libfluidsynth.so=3-64",
       "soundfont-synthesizer"
@@ -16923,10 +16923,10 @@
   },
   {
     "name": "gamescope",
-    "version": "3.17.2-1",
+    "version": "3.17.3-1",
     "origin": "artix-world",
-    "sha256": "df0294db78aee67093dd76fae4ae7bca8446247a1b9d12ba6eaa3f0b9e0b9ba4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.2-1-x86_64.pkg.tar.zst",
+    "sha256": "0bcf8228d242e2863e09ee1c9df6ca83cb2962371f84a6f2de0d93c26b9d4c37",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -25873,10 +25873,10 @@
   },
   {
     "name": "hivex",
-    "version": "1.3.24-9",
+    "version": "1.3.24-10",
     "origin": "artix-world",
-    "sha256": "f7a1f0c86cc68517124066d107d046ffd9e7db1415545b01ed2f6bea0fa48976",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hivex-1.3.24-9-x86_64.pkg.tar.zst",
+    "sha256": "3d1f0865f792ccba050527ee9c17f3d7f0b25dae8b940e3d5fefd7d43676cfa7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hivex-1.3.24-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -29295,10 +29295,10 @@
   },
   {
     "name": "java-brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "e61c1255d1b4c2f651b78b42dcdcd2ccf43d1a96e541a80b8a63154b6e1ecdd1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "33ac97b06e61575ef8a452e3a7b85d4c6e3d9197a3e87f87d1964910ffa810f7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -29372,10 +29372,10 @@
   },
   {
     "name": "java-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "45bd0e27d8daf171508cb5f13dd9ede2f11353cd8cebcef39890d3c582bb5069",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "389145ba051ac78ac299a56ce3e328dad16b6dd04f1609187e07a67abe3d8d07",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -39097,10 +39097,10 @@
   },
   {
     "name": "kwin",
-    "version": "6.8.4-1",
+    "version": "6.8.4-3",
     "origin": "artix-world",
-    "sha256": "f3242942008d310e8e050e8b9d2b71aadeb31f18e2fc46cd024262227ae45f76",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kwin-6.8.4-1-x86_64.pkg.tar.zst",
+    "sha256": "e4956c80db445da0c78384bab2ac2e842ba05734c8d71f39a93069c1dcc0f282",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kwin-6.8.4-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "aurorae",
@@ -41396,12 +41396,12 @@
   },
   {
     "name": "libdisplay-info",
-    "version": "0.3.0-1",
+    "version": "0.4.0-1",
     "origin": "artix-world",
-    "sha256": "b865d1b367c9613e8488f964f1a1a5382ce34ab9d23d6cf81777b19badd33b9e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libdisplay-info-0.3.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d313006ef9c10e39194fb9a3a23854cdba7cec870e8a288fd0846533f6bd2172",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libdisplay-info-0.4.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libdisplay-info.so=3-64"
+      "libdisplay-info.so=4-64"
     ],
     "depends": [
       "glibc"
@@ -42809,10 +42809,10 @@
   },
   {
     "name": "libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "90f83f87b80e09591bc9db579e94fdfa4cc1f23e5a28e97354b9d72eaf0af632",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "3d23b9788938c13c962a10f675375b60348780cfdf7fa573bf7cc158d6ad1e1f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [
       "libguestfs.so=0-64"
     ],
@@ -50593,10 +50593,10 @@
   },
   {
     "name": "lua-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "1ab485eb4f4d60a8d61d2f3d7ffac10032b742a0b47cc52f86f4691c2ec06b07",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lua-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "7eb8c9bd82bcc58b17100b6db0788710ef48304265d7227ecd087f2ed31691ad",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lua-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -53463,13 +53463,13 @@
   },
   {
     "name": "mesa",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "63e311e9eea98a6b9ef4bab757e32580a0dee72cd990ddeab903129e940ff5ae",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mesa-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "66098d8204289284a35155bed388bbc2e4e908fb109ef98366501d9613e7ff59",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mesa-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
-      "libva-mesa-driver=1:26.3.2-1",
-      "mesa-libgl=1:26.3.2-1",
+      "libva-mesa-driver=1:26.3.2-2",
+      "mesa-libgl=1:26.3.2-2",
       "libva-driver",
       "opengl-driver"
     ],
@@ -54812,10 +54812,10 @@
   },
   {
     "name": "mpv",
-    "version": "1:0.42.0-3",
+    "version": "1:0.42.0-4",
     "origin": "artix-world",
-    "sha256": "39257f41c267a77033225c8a8d488705d984f33149090b6fcd027d9deb710b33",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mpv-1:0.42.0-3-x86_64.pkg.tar.zst",
+    "sha256": "115d8e72d0f9b7e53fbaaf7b10a73ab5325810ecd4c8bac7824c3f7eb89e7720",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mpv-1:0.42.0-4-x86_64.pkg.tar.zst",
     "provides": [
       "libmpv.so=2-64"
     ],
@@ -54871,7 +54871,7 @@
       "libavfilter.so=12-64",
       "libavformat.so=63-64",
       "libavutil.so=61-64",
-      "libdisplay-info.so=3-64",
+      "libdisplay-info.so=4-64",
       "libswresample.so=7-64",
       "libswscale.so=10-64",
       "libjack.so=0-64",
@@ -55369,10 +55369,10 @@
   },
   {
     "name": "mutter",
-    "version": "51.2-1",
+    "version": "51.2-2",
     "origin": "artix-world",
-    "sha256": "1111a08ed0d1a0e49b52e62840da98e2a579e7140d702e7c1655978bf7636a38",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-51.2-1-x86_64.pkg.tar.zst",
+    "sha256": "309eb81300e25bf3ec2cfca54a65073fc5427f8115cc4844bdae1f39c8956738",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-51.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "libmutter-51.so=0-64"
     ],
@@ -55442,10 +55442,10 @@
   },
   {
     "name": "mutter-devkit",
-    "version": "51.2-1",
+    "version": "51.2-2",
     "origin": "artix-world",
-    "sha256": "dc24362244c8279a9eacc461e835f45a3d5a17363c2f790a20a6246f70231515",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-devkit-51.2-1-x86_64.pkg.tar.zst",
+    "sha256": "b3619dfa0cb0883a0d7989a7d400c6026abef3a574134cd439316ca6a20f65cd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mutter-devkit-51.2-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -56803,10 +56803,10 @@
   },
   {
     "name": "niri",
-    "version": "26.04-1",
+    "version": "26.04-2",
     "origin": "artix-world",
-    "sha256": "75e12e6b184a49cfb161f993951509040f8d223e15a352ac7bb20255a5558b76",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/niri-26.04-1-x86_64.pkg.tar.zst",
+    "sha256": "4ed4c3cd64dba74e72e998d8c5017ce983858d96bf9b8a7f3a30fb052ca4b557",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/niri-26.04-2-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -57914,10 +57914,10 @@
   },
   {
     "name": "ocaml",
-    "version": "5.5.0-1",
+    "version": "5.5.2-1",
     "origin": "artix-world",
-    "sha256": "d9bf0086d19e817ac2d98c5248f53f5282b0e0eb8042e5b3609f83eb6dce8d32",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-5.5.0-1-x86_64.pkg.tar.zst",
+    "sha256": "1a037541b590988f093747d40a8218787240702490bbc92fe759b5a6dfc8a9da",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-5.5.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -57928,10 +57928,10 @@
   },
   {
     "name": "ocaml-augeas",
-    "version": "0.7-3",
+    "version": "0.7-4",
     "origin": "artix-world",
-    "sha256": "ce420c6f33d04f6fc9889bc35a406b435c71931c9459e677d5cbaefa6e522384",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-augeas-0.7-3-x86_64.pkg.tar.zst",
+    "sha256": "ef31929b5a530b641806438920f129d95e7ee612154d896ea7974bc2fe865a5d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-augeas-0.7-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "augeas",
@@ -57942,10 +57942,10 @@
   },
   {
     "name": "ocaml-bigarray-compat",
-    "version": "1.1.0-9",
+    "version": "1.1.0-10",
     "origin": "artix-world",
-    "sha256": "13ff6407790cb683eebf06e4508a08d3345249bf94e83881f3f3ce041308d7c3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-bigarray-compat-1.1.0-9-x86_64.pkg.tar.zst",
+    "sha256": "73c19059a75648013e870679522ce4091591f590bcfac398df0ec925ada6d74d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-bigarray-compat-1.1.0-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml"
@@ -57955,10 +57955,10 @@
   },
   {
     "name": "ocaml-brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "94b592f1fa224db6ec701ce5a647bafaf4d28f13a98f4ff9a927a6c01cc1055e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "e08e8833700513e5f7ebb83f63cb73bc3f19a0cb7c27e31302431f34d307ff0c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -57970,10 +57970,10 @@
   },
   {
     "name": "ocaml-compiler-libs",
-    "version": "5.5.0-1",
+    "version": "5.5.2-1",
     "origin": "artix-world",
-    "sha256": "38e2cb0bc27be45316be04bc14cd51831ffaf3e9bb1d75d542da6fbb3f3b49dc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-compiler-libs-5.5.0-1-x86_64.pkg.tar.zst",
+    "sha256": "97863b7bd113a247e37e95d42858ef5d6f93b334cd20c61390636388a5e66df7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-compiler-libs-5.5.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml"
@@ -57983,10 +57983,10 @@
   },
   {
     "name": "ocaml-csexp",
-    "version": "1.5.2-10",
+    "version": "1.5.2-11",
     "origin": "artix-world",
-    "sha256": "3f66eba6a53907ced187c936eaf18409330c86d7c59c055ec54e56cf98393375",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-csexp-1.5.2-10-x86_64.pkg.tar.zst",
+    "sha256": "90d3b4bde52426b51f2285c03259d1e94eab3da92a8ac4c0be805d52c52d9990",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-csexp-1.5.2-11-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -57999,10 +57999,10 @@
   },
   {
     "name": "ocaml-ctypes",
-    "version": "0.24.0-2",
+    "version": "0.24.0-3",
     "origin": "artix-world",
-    "sha256": "05a4a1a20d8a4bbd183a862a1ad98cedb139f612a872159920c0875a962c6c9e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-ctypes-0.24.0-2-x86_64.pkg.tar.zst",
+    "sha256": "c0efdb75856f215279b8842fb6b01d58c68a9df601cd5b5057ba72225cacf212",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-ctypes-0.24.0-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml",
@@ -58015,10 +58015,10 @@
   },
   {
     "name": "ocaml-findlib",
-    "version": "1.9.8-7",
+    "version": "1.9.8-8",
     "origin": "artix-world",
-    "sha256": "7c42efa7ce144159982829563a2930479a1e5deef501cb4e730b0dfcc5a2522f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-findlib-1.9.8-7-x86_64.pkg.tar.zst",
+    "sha256": "04f28a18395ecd171ee7c7c8bcb8dcf4618b2589abbb50c0442a60d17ec16b3c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-findlib-1.9.8-8-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml-compiler-libs"
@@ -58028,10 +58028,10 @@
   },
   {
     "name": "ocaml-integers",
-    "version": "0.8.0-1",
+    "version": "0.8.0-2",
     "origin": "artix-world",
-    "sha256": "eb0d6fe8174e6c19e943aeaa2c35fcbfa3a9f983a4d24fc13ff60174bab67b6e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-integers-0.8.0-1-x86_64.pkg.tar.zst",
+    "sha256": "d6a8934159acd998139ffe435bf6785ad8fee91a3bd0e9f4e63805829a67d07a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-integers-0.8.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml-stdlib-shims"
@@ -58041,10 +58041,10 @@
   },
   {
     "name": "ocaml-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "8c95ace5dcf3154b2c7053eb0e3cdd28413a5035ed390fac0504ae88aed15e38",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "70c5525f8e8991562227d3fd0ab0a5d5d437bd14088d572e14495b2e66d1364a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -58057,10 +58057,10 @@
   },
   {
     "name": "ocaml-pp",
-    "version": "2.0.0-6",
+    "version": "2.0.0-7",
     "origin": "artix-world",
-    "sha256": "51f838cfca87b9ef9d2f37b2e60c92d7d773b94f00a1675752fe50cd22518cdc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-pp-2.0.0-6-x86_64.pkg.tar.zst",
+    "sha256": "ac5095aa8691d90e366d1ec424b8572033a7847947f4b4372b24f485acc389f5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-pp-2.0.0-7-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -58070,10 +58070,10 @@
   },
   {
     "name": "ocaml-re",
-    "version": "1.14.0-3",
+    "version": "1.14.0-4",
     "origin": "artix-world",
-    "sha256": "c08bf10ac2604953427109ff19fcd2e7646d028302883a1f16615d2c21c81e6b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-re-1.14.0-3-x86_64.pkg.tar.zst",
+    "sha256": "bc8eb119229497dae83c134f451315146244e0511f32f1909131259c48c06e00",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-re-1.14.0-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml"
@@ -58083,10 +58083,10 @@
   },
   {
     "name": "ocaml-result",
-    "version": "1.5-17",
+    "version": "1.5-18",
     "origin": "artix-world",
-    "sha256": "a23a4214c7599840b68413d5684baa01aa2d05613389be972f1bd02969bd975a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-result-1.5-17-x86_64.pkg.tar.zst",
+    "sha256": "86db40f252cee5c8cb3c767388298bd88918601d919f4044894e812a1a33dd30",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-result-1.5-18-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml"
@@ -58096,10 +58096,10 @@
   },
   {
     "name": "ocaml-stdlib-shims",
-    "version": "0.3.0-14",
+    "version": "0.3.0-15",
     "origin": "artix-world",
-    "sha256": "dda9143de074fa5cee7ba23bee8715676f7af0ce5728abc317c9f449bf5ff131",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-stdlib-shims-0.3.0-14-x86_64.pkg.tar.zst",
+    "sha256": "3599d8a16247c644b567d5f9a81f411a0150f3041d23fa1602404b31e182c3c0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-stdlib-shims-0.3.0-15-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml",
@@ -58110,10 +58110,10 @@
   },
   {
     "name": "ocaml-topkg",
-    "version": "1.1.1-1",
+    "version": "1.1.1-2",
     "origin": "artix-world",
-    "sha256": "6d1a977b795dd68d40b3d0c7f2bf41635c74a8d7dbba893e3811fe06e0d37638",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-topkg-1.1.1-1-x86_64.pkg.tar.zst",
+    "sha256": "157839f0b4e3c5a5e2cb9fff176fb9e978f9f4973a93d62ffc8338b0ee9d331c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-topkg-1.1.1-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml",
@@ -58124,10 +58124,10 @@
   },
   {
     "name": "ocamlbuild",
-    "version": "0.16.1-7",
+    "version": "0.16.1-8",
     "origin": "artix-world",
-    "sha256": "be0975a503e79a20e660b9f429a741d85fd51fa92d6ed6c21e64cea145d3d6af",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocamlbuild-0.16.1-7-x86_64.pkg.tar.zst",
+    "sha256": "56069859d7adab3ac5d9942e8cf11f22d02729178411efa1e188c27c16b4ca1b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocamlbuild-0.16.1-8-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ocaml",
@@ -58448,10 +58448,10 @@
   },
   {
     "name": "opam",
-    "version": "2.6.1-1",
+    "version": "2.6.1-2",
     "origin": "artix-world",
-    "sha256": "999e64a6bfd6afd85cb0dbe142dff2e317c037293acb31f4925a4a3678703717",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opam-2.6.1-1-x86_64.pkg.tar.zst",
+    "sha256": "8717dd3c4d2df5284b55e646dc2e90cc8b4d98247b1bfb853124431e31bc709e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opam-2.6.1-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bubblewrap",
@@ -58706,10 +58706,10 @@
   },
   {
     "name": "opencl-mesa",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "bbb59deaf673550ca444d03447aee5ffc531296bb7c4d1c6256800d05127e3f8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opencl-mesa-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "afca867a25fe21cc147c38d6ed5bd21c4cf36e626b5e1991d252188f752ca65c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opencl-mesa-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "opencl-driver"
     ],
@@ -63436,10 +63436,10 @@
   },
   {
     "name": "perl-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "32c899ca7250c0593c43e8a134db57ce5425403543429215280d3ba89d55802f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "da6927f1db543467c788aec9fc4be7559b15943842a42a73ef366f4f4b829c1f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/perl-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -66817,10 +66817,10 @@
   },
   {
     "name": "php-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "1bd3634ca3dccce8f7e6dd1e8ece81d273bf269ade96e70e6171cb9094242ce5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "94d1c2c36017328ff996f51eeb365af90ff014da800af9fbee017812d9e9bc2b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/php-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -73235,10 +73235,10 @@
   },
   {
     "name": "python-brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "44954b159e85ba1075e4fb3d9086988a4efb5f403c64f3d185adc5b5a8d80207",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "6fd5ddff41a77a25982cfacd26ef0782031424815dc2ade8e104db1ff167cf99",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -80213,10 +80213,10 @@
   },
   {
     "name": "python-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "669b8f6c521d4657aa860c0936ff560a43275a30d3f736c50cebc5d7cb78fe1b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "c8cc59798131da5345a47b3746de1457ddc6d5246670a9bbaa4448142a06e141",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -94042,26 +94042,26 @@
   },
   {
     "name": "qemu-audio-alsa",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "4687a14380c81576c0e8794eba067df46b0d8700c0330dc09303f57594085117",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-alsa-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "af0377f51e84930fe81bb63f35045bc4944b27f329f075c3b91246116b1589bd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-alsa-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
       "libasound.so=2-64",
       "glibc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-dbus",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "d4ce6b7aabb3b98d8deb041ec9639a89881d106167a6f251a71257b5f1d5a56d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-dbus-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "d9a24020d1fb462350fb35688761327cfe8f4b31bb0e3e5b94f9d5217a538d08",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-dbus-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -94070,84 +94070,85 @@
       "libgobject-2.0.so=0-64",
       "libglib-2.0.so=0-64",
       "glibc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-jack",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "503cf8bb4406f64c34ed16892bb063e7410b535b1996ca2e63456a27d5bc8a58",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-jack-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "e4ae8e12df3d3d165d18fc92dbd22313aca7cc385c74c86338f8ad1e5a70f0b7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-jack-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "jack",
       "libgcc",
       "libjack.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-oss",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "b35f26950718047ddd8b761c6d37e0486b6f2b77effb2ec2331ff24219a5ee69",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-oss-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "1524ccca877f4635aea925efd5d7a126f2fcb79764dfe690e303019acb395039",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-oss-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-pa",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "bdeed62d2afb71e935283538ecebad90cf20ee0666a0449c0e31c24185d377f2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-pa-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "218322fcc34ad7e63b036fa334e0602ac6c6ad5b646d73555c305c0ab43f9e5e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-pa-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
+      "libgcc",
       "libpulse",
       "libpulse.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-pipewire",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "dd6e59e09348c3122013f9190b7f0c7653940f250e1f4e55c6d9a4bb7611a257",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-pipewire-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "2cba00ef734038aba9532be93bfd9a1099381a14fd4df81c5f2189e8d7095aa9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-pipewire-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libpipewire",
       "libpipewire-0.3.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-audio-sdl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "60423a6753c8fa8996b66503fed6e237d8f9232b1752a77c92640bc5bdf64623",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-sdl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "78cdd143770dff3c1cd27a92a14b9263dbf025e740f944ba1ba066c4dc6e7659",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-sdl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "sdl2"
     ],
     "optdepends": [],
@@ -94155,15 +94156,15 @@
   },
   {
     "name": "qemu-audio-spice",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "9b5136f86e2cffe7b2fbf119c8d4ac9865360fa5bc3ce4ff95568dd4962d4d57",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-spice-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "f18ba70933829218d10d8f180f18b584eefbfcfd5ebcc8f6e2922a44b8566fa2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-audio-spice-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "qemu-common=11.1.4-1",
-      "qemu-ui-spice-core=11.1.4-1",
+      "qemu-common=11.2.0-1",
+      "qemu-ui-spice-core=11.2.0-1",
       "spice",
       "libspice-server.so=1-64"
     ],
@@ -94172,17 +94173,17 @@
   },
   {
     "name": "qemu-base",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "a758a3c1c70f368b2498561a85d3730cb07a69498d4effc3be5c340f7637b4d9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-base-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "dddf5ffe8ee0f6d272c3766c8b78c86baa9f3d01858981f478a61176ca501314",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-base-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "qemu=11.1.4"
+      "qemu=11.2.0"
     ],
     "depends": [
-      "qemu-common=11.1.4-1",
-      "qemu-img=11.1.4-1",
-      "qemu-system-x86=11.1.4-1",
+      "qemu-common=11.2.0-1",
+      "qemu-img=11.2.0-1",
+      "qemu-system-x86=11.2.0-1",
       "virtiofsd"
     ],
     "optdepends": [
@@ -94259,114 +94260,114 @@
   },
   {
     "name": "qemu-block-curl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "2aa14c7f45bd336d1174b11a35eff772fcafe1c0d7c38763fc2b0a5cdbc1fc22",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-curl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "d910c82fcbf7eac1ca4b33709818260af771ae30c402f623cdeec96478bddd07",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-curl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
       "libcurl.so=4-64",
       "glibc",
       "libgcc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-block-dmg",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "f71bbd78a29874c2a4f2676374a0a1505289e65adb287fbaa175363afc4190b1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-dmg-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "4104f4564d6b85c6759f7796e70d565b6b65ae52c12464bd932bac4ce39e2004",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-dmg-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bzip2",
       "libbz2.so=1.0-64",
       "glibc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-block-iscsi",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "b6a2fc220cd58f172dee07fe61add21b65560bc7925cf91167eaa4dc5626877d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-iscsi-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "c45596e26f7066fe3abf832ae87736713bca87764f87dd4d60d5d8fc2d8b1599",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-iscsi-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
       "libiscsi",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-block-nfs",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "a5e3f8cd5253c631aee2dd502439d970a1f156f5dd95d9bdd2fe69db4ac464f7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-nfs-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "644a26a937ed5bf35f4ccaea3c5e54e2e82737aaccd16a8fe0098be2efc2e094",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-nfs-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
       "libnfs",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-block-ssh",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "d1cc0b829c3a8ea614d3d919f6c1e5709ef0a750920716793c0c53d75e265972",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-ssh-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7f75744c983fa4a7ca0e65ee9ea2715f0ea2205e097f08deb8e7518fa17d0dd1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-block-ssh-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
       "libssh",
       "libssh.so=4-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-chardev-baum",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "940fb15162db5f0ea2e39ac2d9c42717b9233c0fd8dccc6595504eaf67369523",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-chardev-baum-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "38769a27d22b29c98ef7d1e89a533bd28ba73ab17c9593c560d4f24a1eefb3ec",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-chardev-baum-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty",
       "libbrlapi.so=0.8-64",
       "glibc",
       "libgcc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-chardev-spice",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "35c0b426228c353da47d3acc8edb8d87a9631f7309f488c4b48596f729cd53a7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-chardev-spice-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "015004edaee15ebfde3d0ed789d649c778587dab0f9c40a58152d773503ede24",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-chardev-spice-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "qemu-common=11.1.4-1",
-      "qemu-ui-spice-core=11.1.4-1",
+      "qemu-common=11.2.0-1",
+      "qemu-ui-spice-core=11.2.0-1",
       "spice",
       "libspice-server.so=1-64"
     ],
@@ -94375,10 +94376,10 @@
   },
   {
     "name": "qemu-common",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ff45e13f1722811f44fbc719ff1ccf7d825c0ebe0877984dd23c93be4868a56f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-common-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "41a7c46af8e3675a27466f65ff4a20dc468cab2ae34ca96498ffa527d0a3b003",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-common-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -94399,51 +94400,51 @@
   },
   {
     "name": "qemu-desktop",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "91acc122f4cfa55697717195f73d86b55d61d5de73adfc4adcc1d64f5e98f097",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-desktop-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "3c2c4f9f216d822034aafa8fce9a046e5ce67d8bf1a0d1e97593ca34f12e0672",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-desktop-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "qemu=11.1.4"
+      "qemu=11.2.0"
     ],
     "depends": [
-      "qemu-base=11.1.4-1",
-      "qemu-audio-alsa=11.1.4-1",
-      "qemu-audio-dbus=11.1.4-1",
-      "qemu-audio-jack=11.1.4-1",
-      "qemu-audio-oss=11.1.4-1",
-      "qemu-audio-pa=11.1.4-1",
-      "qemu-audio-pipewire=11.1.4-1",
-      "qemu-audio-sdl=11.1.4-1",
-      "qemu-audio-spice=11.1.4-1",
-      "qemu-block-curl=11.1.4-1",
-      "qemu-block-dmg=11.1.4-1",
-      "qemu-block-nfs=11.1.4-1",
-      "qemu-block-ssh=11.1.4-1",
-      "qemu-chardev-spice=11.1.4-1",
-      "qemu-hw-display-qxl=11.1.4-1",
-      "qemu-hw-display-virtio-gpu=11.1.4-1",
-      "qemu-hw-display-virtio-gpu-gl=11.1.4-1",
-      "qemu-hw-display-virtio-gpu-rutabaga=11.1.4-1",
-      "qemu-hw-display-virtio-gpu-pci=11.1.4-1",
-      "qemu-hw-display-virtio-gpu-pci-gl=11.1.4-1",
-      "qemu-hw-display-virtio-gpu-pci-rutabaga=11.1.4-1",
-      "qemu-hw-display-virtio-vga=11.1.4-1",
-      "qemu-hw-display-virtio-vga-gl=11.1.4-1",
-      "qemu-hw-display-virtio-vga-rutabaga=11.1.4-1",
-      "qemu-hw-uefi-vars=11.1.4-1",
-      "qemu-hw-usb-host=11.1.4-1",
-      "qemu-hw-usb-redirect=11.1.4-1",
-      "qemu-hw-usb-smartcard=11.1.4-1",
-      "qemu-ui-curses=11.1.4-1",
-      "qemu-ui-dbus=11.1.4-1",
-      "qemu-ui-egl-headless=11.1.4-1",
-      "qemu-ui-gtk=11.1.4-1",
-      "qemu-ui-opengl=11.1.4-1",
-      "qemu-ui-sdl=11.1.4-1",
-      "qemu-ui-spice-app=11.1.4-1",
-      "qemu-ui-spice-core=11.1.4-1",
-      "qemu-vhost-user-gpu=11.1.4-1"
+      "qemu-base=11.2.0-1",
+      "qemu-audio-alsa=11.2.0-1",
+      "qemu-audio-dbus=11.2.0-1",
+      "qemu-audio-jack=11.2.0-1",
+      "qemu-audio-oss=11.2.0-1",
+      "qemu-audio-pa=11.2.0-1",
+      "qemu-audio-pipewire=11.2.0-1",
+      "qemu-audio-sdl=11.2.0-1",
+      "qemu-audio-spice=11.2.0-1",
+      "qemu-block-curl=11.2.0-1",
+      "qemu-block-dmg=11.2.0-1",
+      "qemu-block-nfs=11.2.0-1",
+      "qemu-block-ssh=11.2.0-1",
+      "qemu-chardev-spice=11.2.0-1",
+      "qemu-hw-display-qxl=11.2.0-1",
+      "qemu-hw-display-virtio-gpu=11.2.0-1",
+      "qemu-hw-display-virtio-gpu-gl=11.2.0-1",
+      "qemu-hw-display-virtio-gpu-rutabaga=11.2.0-1",
+      "qemu-hw-display-virtio-gpu-pci=11.2.0-1",
+      "qemu-hw-display-virtio-gpu-pci-gl=11.2.0-1",
+      "qemu-hw-display-virtio-gpu-pci-rutabaga=11.2.0-1",
+      "qemu-hw-display-virtio-vga=11.2.0-1",
+      "qemu-hw-display-virtio-vga-gl=11.2.0-1",
+      "qemu-hw-display-virtio-vga-rutabaga=11.2.0-1",
+      "qemu-hw-uefi-vars=11.2.0-1",
+      "qemu-hw-usb-host=11.2.0-1",
+      "qemu-hw-usb-redirect=11.2.0-1",
+      "qemu-hw-usb-smartcard=11.2.0-1",
+      "qemu-ui-curses=11.2.0-1",
+      "qemu-ui-dbus=11.2.0-1",
+      "qemu-ui-egl-headless=11.2.0-1",
+      "qemu-ui-gtk=11.2.0-1",
+      "qemu-ui-opengl=11.2.0-1",
+      "qemu-ui-sdl=11.2.0-1",
+      "qemu-ui-spice-app=11.2.0-1",
+      "qemu-ui-spice-core=11.2.0-1",
+      "qemu-vhost-user-gpu=11.2.0-1"
     ],
     "optdepends": [
       "qemu-user-static: for static user mode emulation of QEMU targets",
@@ -94482,65 +94483,65 @@
   },
   {
     "name": "qemu-emulators-full",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "1ec53ffc91f14c05c6b35a2c01ba40f25f44748a144f751868b15d3d03b5ceeb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-emulators-full-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "3b63526cbd174d8efd7e6ddf3cc15b396998c46618c4b90adce492ba9d993d55",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-emulators-full-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-system-aarch64=11.1.4-1",
-      "qemu-system-alpha=11.1.4-1",
-      "qemu-system-arm=11.1.4-1",
-      "qemu-system-avr=11.1.4-1",
-      "qemu-system-hexagon=11.1.4-1",
-      "qemu-system-hppa=11.1.4-1",
-      "qemu-system-loongarch64=11.1.4-1",
-      "qemu-system-m68k=11.1.4-1",
-      "qemu-system-microblaze=11.1.4-1",
-      "qemu-system-mips=11.1.4-1",
-      "qemu-system-or1k=11.1.4-1",
-      "qemu-system-ppc=11.1.4-1",
-      "qemu-system-riscv=11.1.4-1",
-      "qemu-system-rx=11.1.4-1",
-      "qemu-system-s390x=11.1.4-1",
-      "qemu-system-sh4=11.1.4-1",
-      "qemu-system-sparc=11.1.4-1",
-      "qemu-system-tricore=11.1.4-1",
-      "qemu-system-x86=11.1.4-1",
-      "qemu-system-xtensa=11.1.4-1",
-      "qemu-user=11.1.4-1"
+      "qemu-system-aarch64=11.2.0-1",
+      "qemu-system-alpha=11.2.0-1",
+      "qemu-system-arm=11.2.0-1",
+      "qemu-system-avr=11.2.0-1",
+      "qemu-system-hexagon=11.2.0-1",
+      "qemu-system-hppa=11.2.0-1",
+      "qemu-system-loongarch64=11.2.0-1",
+      "qemu-system-m68k=11.2.0-1",
+      "qemu-system-microblaze=11.2.0-1",
+      "qemu-system-mips=11.2.0-1",
+      "qemu-system-or1k=11.2.0-1",
+      "qemu-system-ppc=11.2.0-1",
+      "qemu-system-riscv=11.2.0-1",
+      "qemu-system-rx=11.2.0-1",
+      "qemu-system-s390x=11.2.0-1",
+      "qemu-system-sh4=11.2.0-1",
+      "qemu-system-sparc=11.2.0-1",
+      "qemu-system-tricore=11.2.0-1",
+      "qemu-system-x86=11.2.0-1",
+      "qemu-system-xtensa=11.2.0-1",
+      "qemu-user=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-full",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "93f0d7d4d014bfd538fb9b5117687420ba60b4a57b8937b788d6374af77a6f3a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-full-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "b88c85bcabde39b96a33b199159165ca219c061b7510ab14f1c886538e926f7d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-full-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "qemu=11.1.4"
+      "qemu=11.2.0"
     ],
     "depends": [
-      "qemu-audio-alsa=11.1.4-1",
-      "qemu-audio-dbus=11.1.4-1",
-      "qemu-audio-jack=11.1.4-1",
-      "qemu-audio-oss=11.1.4-1",
-      "qemu-audio-pa=11.1.4-1",
-      "qemu-audio-sdl=11.1.4-1",
-      "qemu-audio-spice=11.1.4-1",
-      "qemu-block-iscsi=11.1.4-1",
-      "qemu-chardev-baum=11.1.4-1",
-      "qemu-desktop=11.1.4-1",
-      "qemu-docs=11.1.4-1",
-      "qemu-emulators-full=11.1.4-1",
-      "qemu-hw-s390x-virtio-gpu-ccw=11.1.4-1",
-      "qemu-pr-helper=11.1.4-1",
-      "qemu-tests=11.1.4-1",
-      "qemu-tools=11.1.4-1",
-      "qemu-user=11.1.4-1",
-      "qemu-vmsr-helper=11.1.4-1"
+      "qemu-audio-alsa=11.2.0-1",
+      "qemu-audio-dbus=11.2.0-1",
+      "qemu-audio-jack=11.2.0-1",
+      "qemu-audio-oss=11.2.0-1",
+      "qemu-audio-pa=11.2.0-1",
+      "qemu-audio-sdl=11.2.0-1",
+      "qemu-audio-spice=11.2.0-1",
+      "qemu-block-iscsi=11.2.0-1",
+      "qemu-chardev-baum=11.2.0-1",
+      "qemu-desktop=11.2.0-1",
+      "qemu-docs=11.2.0-1",
+      "qemu-emulators-full=11.2.0-1",
+      "qemu-hw-s390x-virtio-gpu-ccw=11.2.0-1",
+      "qemu-pr-helper=11.2.0-1",
+      "qemu-tests=11.2.0-1",
+      "qemu-tools=11.2.0-1",
+      "qemu-user=11.2.0-1",
+      "qemu-vmsr-helper=11.2.0-1"
     ],
     "optdepends": [
       "qemu-user-static: for static user mode emulation of QEMU targets",
@@ -94550,10 +94551,10 @@
   },
   {
     "name": "qemu-guest-agent",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "1170fa95d1e042966a545d7e28c8e833025f739c0e8028239098a9fcf2d71377",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-guest-agent-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "434ae42b041d690beb6cae34e5e509a7f32979ff79e3c94e17022e728707359a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-guest-agent-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -94646,18 +94647,18 @@
   },
   {
     "name": "qemu-hw-display-qxl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "fd92069ba40c8fc530cc9db84278f4079d56646d46dd86006bfb897de141cd74",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-qxl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "aab61e9964239dae4199f71aafdf47995dd5d487e7a610adb03f2d365e647783",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-qxl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "pixman",
       "libgcc",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
-      "qemu-ui-spice-core=11.1.4-1",
+      "qemu-common=11.2.0-1",
+      "qemu-ui-spice-core=11.2.0-1",
       "spice",
       "libspice-server.so=1-64"
     ],
@@ -94666,31 +94667,32 @@
   },
   {
     "name": "qemu-hw-display-virtio-gpu",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "580c510f93e46967e0ce97bff447e1e76d635852dfbb66b5cd99559127d6439a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "0985ca5d989a312cd812579a98d8621be4492079dae106b65b848494d3abe9ed",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "pixman",
+      "libgcc",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-gpu-gl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6a8fa20cda6b8037b252e3c5555fa48cd97cf8b1186ccf77c140df1a03a9c02a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-gl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "f4b31d7983b71e1fe7b0cd9ddabf71d6e175acc7da3329604e253c9bb87f6936",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-gl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "virglrenderer"
     ],
     "optdepends": [],
@@ -94698,56 +94700,56 @@
   },
   {
     "name": "qemu-hw-display-virtio-gpu-pci",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "cb7a1cdff7d905e74fd559e90f3669636b3eccc9f1e1e0898f33aefa0172d129",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "b5cbe9c86f13504c85fb61a06a84c6f63be266e344da72bae9a7f3e7e027ee45",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-gpu-pci-gl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ed7d66c01a4d7e602ecf14b482b44556b3404d5397e5f31a1c901906cde26aff",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-gl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7c3d2353b0bd2a3567d0a384a78250029823d622a2b33702dc09b7470317a9bc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-gl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-gpu-pci-rutabaga",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "0122f3c9ade8d5ade0a18ae48a3bc003463be750d05c2866cc89ec827fe7c2be",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-rutabaga-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "af9a927c5cbb7e315a958ca60824fe8c2cb1a8c77f733c37c4ed28aed9856d69",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-pci-rutabaga-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-gpu-rutabaga",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "c473d97b0eaa1ef53760f45c57664f0ec9af36ec7e6adb390754432367154e0f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-rutabaga-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "dc69a7d799a5bdc72108450d56db41d37320ecde42761a9bf6a76973b6ad3fc7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-gpu-rutabaga-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "pixman",
       "libgcc",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rutabaga-ffi"
     ],
     "optdepends": [],
@@ -94755,100 +94757,100 @@
   },
   {
     "name": "qemu-hw-display-virtio-vga",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ab94290f5fb853be9592f57b04a148e96c17fa1982395e08f0dcbff7ff6f71d6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "e0ca9584cbb16ecc409a30cdce16d0eb498ebe80f56d8b858f5b8c82f3276ea3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-vga-gl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "62a7885c7ec1725a9535ca217f11c2891ff1f5e37e423b0ffa11a26db953f946",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-gl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "1a2eaa43a2bb85d3c7abbe8b23fecaf34527d18e1d9f47cc32627a27852d429d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-gl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-display-virtio-vga-rutabaga",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "7296e44aaffa7fdacb890b44cbb66b741ec0df4c33a0a0752d719b9d4465b250",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-rutabaga-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7abb78ccc09c421314b80e88371aca249828006d3449a225beb18447de92b3ee",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-display-virtio-vga-rutabaga-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-s390x-virtio-gpu-ccw",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "274196a030b1a24f02877381996ced923390f5c139625eaab45eebed37e3b385",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-s390x-virtio-gpu-ccw-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "df3da3a6689e96f6a5fec587d20cfc4aba5d9d0ed160b3779df0a437fbbf0d83",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-s390x-virtio-gpu-ccw-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-uefi-vars",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "3db90b87d301218c8b26953091bc00b3e92e1a0cf7b1f43489a7ee4e9f2698ac",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-uefi-vars-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7590161c28db59e5d92dec5d6872c147e5c6672b5b834e95581b1db39e8c22d8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-uefi-vars-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "gnutls",
       "libgcc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-usb-host",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "a9385e30f45347ff086d21319e20964d05533e3ece237e40b51864ca1889b06d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-host-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "26489fdaf3ec24b4f3a259a08d760ce75a0590af296407e3945d316db2763d7e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-host-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
       "libusb",
       "libusb-1.0.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-hw-usb-redirect",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "d14c3f3c838f4416d518cb7f0fa271ca9746afa4ecdb1cf81cd31c5edf0a99de",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-redirect-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7b72772645b40f3380dc20d40d2ca3554e84fef39f2fbb8da630f6d9a25b8847",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-redirect-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "usbredir"
     ],
     "optdepends": [],
@@ -94856,10 +94858,10 @@
   },
   {
     "name": "qemu-hw-usb-smartcard",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "eed8ea48e7fcd617dca53a58f17e465eb0fc3f48ee90c718204487df1001de30",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-smartcard-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "4ee7d08856fe636bd6116a147d9d1e9df703be4ec9a5261b90b48c06c84c8d81",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-hw-usb-smartcard-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libcacard",
@@ -94867,17 +94869,17 @@
       "libgcc",
       "libglib-2.0.so=0-64",
       "glibc",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-img",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "9cd00346a9a6b12a02d4b7a5e54d7393bc7c57dc4d17b4000e77187a00ce12ae",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-img-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "b6402e615848e79eaa20604bd9d5dd7255b6f2f9b4c013b7b2f8644088e7786a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-img-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fuse3",
@@ -94903,10 +94905,10 @@
   },
   {
     "name": "qemu-pr-helper",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "e1c3d62df661374dcc3a6acf2d4edb00ef29ac882e0ef7ff96da35acf99a9f6c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-pr-helper-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "f2262bf4291541fb97b6247ab2b2c4fdb8b4e9f9f11249df68d54c75ab1a99a4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-pr-helper-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -94924,7 +94926,7 @@
       "libnuma.so=1-64",
       "pam",
       "libpam.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "libudev"
     ],
     "optdepends": [],
@@ -94932,10 +94934,10 @@
   },
   {
     "name": "qemu-system-aarch64",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "53d59bc072bf078157dbf08316cd262d705820c4ccdeb5eadd4376620de1755b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-aarch64-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "203dc9813db6e74c335fdd19da5781ee0a0e7bbecc2f1ef1a51da7e46aefed3a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-aarch64-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -94972,7 +94974,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -94988,10 +94990,10 @@
   },
   {
     "name": "qemu-system-alpha",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6680debfb8c4a97b1f89feb027d4e87cbf09cb75e82503fa140da6106976dd26",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-alpha-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "94d4493085d8715ea9bfb5ef500e5206099f99c2943c5d96f6d6875a0321ddf7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-alpha-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95028,14 +95030,14 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
       "zlib",
       "zstd",
       "libzstd.so=1-64",
-      "qemu-system-alpha-firmware=11.1.4-1",
+      "qemu-system-alpha-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95044,10 +95046,10 @@
   },
   {
     "name": "qemu-system-alpha-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ddfab3cb9766f600f35e098e6e8f4229238eeda8bafb768a4ad91aae698592e6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-alpha-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "c3df261e35b2977934153f17b30670b039726cc3589fbd3d87de9f7f3e967eb0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-alpha-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95055,10 +95057,10 @@
   },
   {
     "name": "qemu-system-arm",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "de27f46eb679d86e384de3d5267644d7de61e2f58f9c83c0a22d6e4b42f6b6f6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-arm-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "98749f1ee24f09f53cc2a39b6bd53dcfae1c0cf3972b7ec76b2f69adbaf6de34",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-arm-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95095,7 +95097,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95103,7 +95105,7 @@
       "zstd",
       "libzstd.so=1-64",
       "dtc",
-      "qemu-system-arm-firmware=11.1.4-1",
+      "qemu-system-arm-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95112,10 +95114,10 @@
   },
   {
     "name": "qemu-system-arm-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "0dfb29d2b5f7b8d21a38634d8b7668ea459b19fe1df1c8088dfa58fe895530d9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-arm-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "357d7ab0a6e467de28d659127aa41657ec0a0294b075bc98a6566ce1a80142d4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-arm-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95125,10 +95127,10 @@
   },
   {
     "name": "qemu-system-avr",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "bc3b0106b0918902766b0893b8a639ec5a26c346bd51efe60c072c805f074d0c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-avr-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "6c431b66c4c5691a391a0ff89fe59d8d6f3be75e435bd152ac6305c77c360eda",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-avr-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95165,7 +95167,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95178,10 +95180,10 @@
   },
   {
     "name": "qemu-system-hexagon",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "036cd30225cf598ddfe8fe15ebf406e2e97bb8aa00a535b798a0c70ff7f24f46",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hexagon-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "6797378999aacbdf0fbac91b10d6c0c0a857be5348821b1e09ed595ceadeb3f3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hexagon-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95218,7 +95220,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95232,10 +95234,10 @@
   },
   {
     "name": "qemu-system-hppa",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6b1577b08d69c01d8a2ab48ecc76bb21f5dc0fb8be203e0dfbe31bc95d5245f4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hppa-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "779f2288c6151c4ba164f2b73ee5545f1e6425ddf3b1366f0f7a3b2618639b77",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hppa-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95272,14 +95274,14 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
       "zlib",
       "zstd",
       "libzstd.so=1-64",
-      "qemu-system-hppa-firmware=11.1.4-1",
+      "qemu-system-hppa-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95288,10 +95290,10 @@
   },
   {
     "name": "qemu-system-hppa-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "053058230b73dc88f839968abdbfa1f43a24ef1886b1753756bbc5d3efc161e0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hppa-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "19b718e1df8709e9de13799dc4f29d643e33bda318ed30e47c9badcd7176592e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-hppa-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95299,10 +95301,10 @@
   },
   {
     "name": "qemu-system-loongarch64",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "3f55b309b4dcffe5cc4c2d2fdc1514aa89aa6295bf147d86a75b4e20bed239d4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-loongarch64-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "960e9cf84d07254d667ffddf6710b10648428384e52e230385345d5696b36a8a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-loongarch64-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95339,7 +95341,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95354,10 +95356,10 @@
   },
   {
     "name": "qemu-system-m68k",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "1b481be21209bcb0e16f39ca8c0c5db74146b094aecca8c89ec8bf41391165f3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-m68k-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "26df3054a73ada66adab6a75d920b323483d0d3960f1162ecdc7c2d4108e8c0b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-m68k-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95394,7 +95396,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95407,10 +95409,10 @@
   },
   {
     "name": "qemu-system-microblaze",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "9e7e533e6396916430a2d969ecf2c39187182a494367609b3ba856e10a5d4f36",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-microblaze-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7867de04465717598b6421d4b73cd5194beddd42eb71757a200a75d8b3eff1d2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-microblaze-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95447,7 +95449,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95455,17 +95457,17 @@
       "zstd",
       "libzstd.so=1-64",
       "dtc",
-      "qemu-system-microblaze-firmware=11.1.4-1"
+      "qemu-system-microblaze-firmware=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-system-microblaze-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "dcd5e0c3c396298272297fd4f5dba18fe073b6d7216e63ba577ccf47c8d9d382",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-microblaze-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "423717d56908835b20f4c6aad80b58de71dbdef102bd910303d6e49132330a5b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-microblaze-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95473,10 +95475,10 @@
   },
   {
     "name": "qemu-system-mips",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "619f7483af34988a605f62276cc05b5eeec9ee24a8936a5e4f2a3b969b33e6b2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-mips-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "27a2632e6858f1e3327d70ea353b6c7ea9f0e8bd5e0a8556b1a3f661eebf8435",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-mips-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95513,7 +95515,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95529,10 +95531,10 @@
   },
   {
     "name": "qemu-system-or1k",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "d4d35613d390b2e2e7af846797e9815356f235a2448af5472b0772e5138b94e6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-or1k-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "bd053d80bad1c5fc32a09d8e53db4815a3ff15eab68cf6ce049b009e3311ec59",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-or1k-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95569,7 +95571,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95584,10 +95586,10 @@
   },
   {
     "name": "qemu-system-ppc",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ea392ad265859c7433c7deda30c378cf9f4be14a394d6d87c370b10a27827a65",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-ppc-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "e51735e6b4d4f871b7e580ec217493347349722ecd257d483b2e00585fa23b20",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-ppc-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95624,7 +95626,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95632,7 +95634,7 @@
       "zstd",
       "libzstd.so=1-64",
       "dtc",
-      "qemu-system-ppc-firmware=11.1.4-1",
+      "qemu-system-ppc-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95641,10 +95643,10 @@
   },
   {
     "name": "qemu-system-ppc-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "67c4a10203d8e87046c0e344b04678007937ee3ef7d33de78050342b566b0b98",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-ppc-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "8357f45d4390873261a1ead07db4daa6d617072560439a973f154c5ba578bc4a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-ppc-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95652,10 +95654,10 @@
   },
   {
     "name": "qemu-system-riscv",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6f53b66840ef31c904ee624d982d40695ad67a8ea6fd109bec434388e172f0fb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-riscv-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "fd1bc4e45e613d80aba0bedef29f458f83aedbb1d6f71476a4f67c6d4abaefbc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-riscv-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95692,7 +95694,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95701,7 +95703,7 @@
       "libzstd.so=1-64",
       "dtc",
       "edk2-riscv64",
-      "qemu-system-riscv-firmware=11.1.4-1",
+      "qemu-system-riscv-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95710,10 +95712,10 @@
   },
   {
     "name": "qemu-system-riscv-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "36c67c17d8d92a044641f74f02c0177c7554f83a33654b98074ab47d614e82fb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-riscv-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "14e04167af53b1f2ad60c8193a162a0349555d54bfdd39a2fccb1c945d1a78a6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-riscv-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95721,10 +95723,10 @@
   },
   {
     "name": "qemu-system-rx",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "9b65e3c0d30699a18518a0e8352cb816a507b7afa6cbc09c2a23ab8a77a0b130",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-rx-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "be305a02036c2a490a2b126ab3730314887fd2783aca7b04b129d95df8b90bdf",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-rx-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95761,7 +95763,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95775,10 +95777,10 @@
   },
   {
     "name": "qemu-system-s390x",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "3dc18301e2d845241aa9f8797c7b04c01169178428fc3616c03c870194f6f3f0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-s390x-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "6fb33890560c849d4cf3f703e954a323d8a9923c81c156bb283a3af9b5217eed",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-s390x-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95815,14 +95817,14 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
       "zlib",
       "zstd",
       "libzstd.so=1-64",
-      "qemu-system-s390x-firmware=11.1.4-1",
+      "qemu-system-s390x-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95831,10 +95833,10 @@
   },
   {
     "name": "qemu-system-s390x-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6a3fc6ff84e2f1a1e31ef2e93eb9f7c6975e3f3a6b56d5f77211d8b71a1f2516",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-s390x-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "9821f525c761c0b6300b78b6301f1db9ac4c90187cb5c447a4f3b089182b4ced",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-s390x-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95842,10 +95844,10 @@
   },
   {
     "name": "qemu-system-sh4",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "25ffb77987cb2e7e16fa06150042b32a667eca1a7a11623787e05a39e3da5d31",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sh4-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "2aa6e15958c5b1bca7a16b63738af9d15a3248228934a50d578a534e173aa2ca",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sh4-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95882,7 +95884,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -95897,10 +95899,10 @@
   },
   {
     "name": "qemu-system-sparc",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "765728eb73783d8ff96041bd30f40c47c7ef4aad40cc3898ce9971fd8796a852",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sparc-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "783b2ebe919795144657a061407cc74626776fe94bd5a7750031fc0de3733d59",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sparc-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -95937,14 +95939,14 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
       "zlib",
       "zstd",
       "libzstd.so=1-64",
-      "qemu-system-sparc-firmware=11.1.4-1",
+      "qemu-system-sparc-firmware=11.2.0-1",
       "libudev",
       "libudev.so=1-64"
     ],
@@ -95953,10 +95955,10 @@
   },
   {
     "name": "qemu-system-sparc-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "379c6ca3aa452d79cf25c3527ef56a6eaa268d55323bfd2684c25198f3ea055c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sparc-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "227f7e2116a7392b2017e116c8c5c1dc0bd52773558f17bf9bcb38a383f5902c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-sparc-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -95964,10 +95966,10 @@
   },
   {
     "name": "qemu-system-tricore",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "2b39f5a99825acf290313bb9b8cbf4c8bb5d98f7600cba1ec5d373fd12fe6deb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-tricore-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "6ee6f09f7ac310da3cdc1cdd0bebd7e70fe6bf82346028d87ad4c369cf6db17a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-tricore-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -96004,7 +96006,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -96017,10 +96019,10 @@
   },
   {
     "name": "qemu-system-x86",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "88954c6166ea6f5e730cd6aad7aa3cd9f224b450474ea59d98e16b4e05e2f7bb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-x86-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "26b41238f52585bbd32c5f9e0604e549e7202830e8442e925df054750bc41d45",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-x86-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -96057,7 +96059,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -96068,7 +96070,7 @@
       "edk2-ovmf",
       "libcbor",
       "libcbor.so=0.14-64",
-      "qemu-system-x86-firmware=11.1.4-1",
+      "qemu-system-x86-firmware=11.2.0-1",
       "seabios",
       "libudev",
       "libudev.so=1-64"
@@ -96078,10 +96080,10 @@
   },
   {
     "name": "qemu-system-x86-firmware",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "38dda064126ab605b07554c3c3a1999c2e235faa0963383a41904db88bff840f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-x86-firmware-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "d392e30bb2d88e6f643669758f77f810ef55d599f8f9ccbd9b2877bbb5fae557",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-x86-firmware-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -96089,10 +96091,10 @@
   },
   {
     "name": "qemu-system-xtensa",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "64f55df3b1d1a8797a60eb52188cee2cee5b6694630b5557d9f263295f5793a1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-xtensa-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7771795ef1ed840c38bbf245dc09493e9560728c9a5845b67713cfc35f65c0b7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-system-xtensa-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -96129,7 +96131,7 @@
       "libpam.so=0-64",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "rdma-core",
       "snappy",
       "vde2",
@@ -96145,23 +96147,23 @@
   },
   {
     "name": "qemu-tests",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "8073847e80d3d889dbc7c5ba6bcab5698a64c08aa251517e3b5e68b0337459dc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-tests-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "7ad2dade9e1815e5435f0e15d933a96db734f54da1a2ed33fafe937fff32064d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-tests-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-tools",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "0122dc077ea2a3e6e06dc8b83fa16e2f8124b859c6a3a62acdf114cb55ec56f1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-tools-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "a1ff5f5bd73c1587c542849374ddd053247ed378a9963dfb0deda9b27e13a9af",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-tools-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
@@ -96174,17 +96176,17 @@
       "libxkbcommon",
       "libxkbcommon.so=0-64",
       "python",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-curses",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "8a9a96a5d37198f08fc89e84579683cf186dc7f5063ef92f30cef063edb37328",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-curses-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "5356b90195fff38998ebc7ab4970ccf131cb3fbbf530355ded2e3867095805ef",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-curses-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -96193,17 +96195,17 @@
       "glibc",
       "ncurses",
       "libncursesw.so=6-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-dbus",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "684dc2c8354308ffb8fbc6a3e55bf9f798097075cc4d9df6b607e9aba31a4f43",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-dbus-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "07ec853fb2990dc088e9fa610f83a2d52f8f022f459d5c61c1c7903110ddc1de",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-dbus-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -96215,34 +96217,36 @@
       "libepoxy",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-egl-headless",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "b4a0af9c05bf485cd251590d5b888aae9d68c24c95ac4b882ea3ae57e3dc41b1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-egl-headless-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "4a68046b5831421e446610e2d1f87c143e101ed321a54063f16039ee5ebdf430",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-egl-headless-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "pixman",
+      "libepoxy",
+      "libepoxy.so=0-64",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
-      "qemu-ui-opengl=11.1.4-1"
+      "qemu-common=11.2.0-1",
+      "qemu-ui-opengl=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-gtk",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "c899ff5560ade6f5348648e82683ab58674932f14ce87a73f245a4aad126ee7c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-gtk-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "80f1693059e08dbbb20d5f13ec26073f4dfe6e417e4745eff47200efded52141",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-gtk-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -96260,7 +96264,7 @@
       "libx11",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "qemu-ui-opengl",
       "vte3",
       "libvte-2.91.so=0-64"
@@ -96270,10 +96274,10 @@
   },
   {
     "name": "qemu-ui-opengl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "6942740b3421ad40eaf6343dbb1abc91efabb34d97b644e9201e995906c24e7a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-opengl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "75b0a9d22bb9c5ed21899ff4b2e190ab1679246958d100465ee510a48aaf9915",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-opengl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -96282,17 +96286,17 @@
       "mesa",
       "pixman",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-sdl",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "9db72785280696fa1dbacbdf40a14bda228a2108593553a5628213bda6ef253d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-sdl-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "ea8dfd0ebd782363e5bc8c359454118ca43efc86a00e150fc28f5f72c7054172",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-sdl-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -96302,7 +96306,7 @@
       "pixman",
       "libepoxy",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "sdl2_image",
       "sdl2"
     ],
@@ -96311,37 +96315,37 @@
   },
   {
     "name": "qemu-ui-spice-app",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "215f3c3a1c2736adb4c94d2203e4400c69e3ab63a45eaa13a9a5d0bf039712b6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-spice-app-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "cc8b9bfb56283562a80f1c1fb65653075b00a5c4480bf49b3a287460e2097e26",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-spice-app-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
       "libgio-2.0.so=0-64",
       "libglib-2.0.so=0-64",
       "glibc",
-      "qemu-common=11.1.4-1",
-      "qemu-chardev-spice=11.1.4-1",
-      "qemu-ui-spice-core=11.1.4-1"
+      "qemu-common=11.2.0-1",
+      "qemu-chardev-spice=11.2.0-1",
+      "qemu-ui-spice-core=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
   },
   {
     "name": "qemu-ui-spice-core",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "f89ef6d6bfaba5fb5fca914393f86e92410b0891939e6affb89a0c0c7a8835c6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-spice-core-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "cd7fd765e325af610ba2c15f11ab01c7992f7a2e8865643a6d05744c040d3113",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-ui-spice-core-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "pixman",
       "libgcc",
       "libpixman-1.so=0-64",
-      "qemu-common=11.1.4-1",
-      "qemu-ui-opengl=11.1.4-1",
+      "qemu-common=11.2.0-1",
+      "qemu-ui-opengl=11.2.0-1",
       "spice",
       "libspice-server.so=1-64"
     ],
@@ -96350,10 +96354,10 @@
   },
   {
     "name": "qemu-user",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "8a97ebe1b79d95d5dd4b85323abd8aa62db863d671049c4500c51173c233ee54",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "19ed7365efaf62251fd90d15c3760bef03ab7a106e037d098906b8be61a7d19a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "capstone",
@@ -96368,7 +96372,7 @@
       "liburing.so=2-64",
       "numactl",
       "libnuma.so=1-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "zlib"
     ],
     "optdepends": [
@@ -96378,15 +96382,15 @@
   },
   {
     "name": "qemu-user-binfmt",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "b4a37d8dc31bed328347c92fce9c8c57e2d6c7b8380276ded06cc34fd18ecc55",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-binfmt-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "31feeb3eda16a75fb23ccbf05322190b859d2959b2a3044c8c7e717be1c7b702",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-binfmt-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "qemu-user-binfmt-provider"
     ],
     "depends": [
-      "qemu-user=11.1.4-1"
+      "qemu-user=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": [
@@ -96395,10 +96399,10 @@
   },
   {
     "name": "qemu-user-static",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "3be8a99ee703863d5cec6736cd5af8cc1988a92cc405085f6b24e05083ef8922",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-static-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "817b7da5638aa3f2dca69c35def698d0b5edcdbaef110759c589c005c404fc39",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-static-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -96408,15 +96412,15 @@
   },
   {
     "name": "qemu-user-static-binfmt",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "e530d23dc1e7733cbd54fe08367ff3b9a2ccb95857ec852c31e5c806cc9ca77a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-static-binfmt-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "e6e65f6f60b49d5539ec8ef029383b1080168942a9a2232ccfcce101c869738d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-user-static-binfmt-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "qemu-user-binfmt-provider"
     ],
     "depends": [
-      "qemu-user-static=11.1.4-1"
+      "qemu-user-static=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": [
@@ -96425,10 +96429,10 @@
   },
   {
     "name": "qemu-vhost-user-gpu",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "ed3ae2657b1ba7eba41be046290615ac65db7746b42aded724ae3dc8e3bb7ea6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-vhost-user-gpu-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "8bbef7ac37393ffc789ddc47d2719a1b470d72ae7a8ac3a4861f123989700f9c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-vhost-user-gpu-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -96442,7 +96446,7 @@
       "mesa",
       "numactl",
       "libnuma.so=1-64",
-      "qemu-common=11.1.4-1",
+      "qemu-common=11.2.0-1",
       "virglrenderer"
     ],
     "optdepends": [],
@@ -96450,10 +96454,10 @@
   },
   {
     "name": "qemu-vmsr-helper",
-    "version": "11.1.4-1",
+    "version": "11.2.0-1",
     "origin": "artix-world",
-    "sha256": "fd5262d69ea7045cec81abb9d09f1848329dc4eccf59a70a494207c634298e1f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-vmsr-helper-11.1.4-1-x86_64.pkg.tar.zst",
+    "sha256": "a5d63b279e4af99052e9f5e61a87fdb6e9d4813bf56295de5c710269bb1f9987",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/qemu-vmsr-helper-11.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -96470,7 +96474,7 @@
       "libnuma.so=1-64",
       "pam",
       "libpam.so=0-64",
-      "qemu-common=11.1.4-1"
+      "qemu-common=11.2.0-1"
     ],
     "optdepends": [],
     "conflicts": []
@@ -102171,10 +102175,10 @@
   },
   {
     "name": "ruby-libguestfs",
-    "version": "1.60.1-2",
+    "version": "1.60.1-3",
     "origin": "artix-world",
-    "sha256": "c43f2fe37754fa8b5cb4bfe3dd9f60a13ce987bf133c156c506ae2e20481455e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-libguestfs-1.60.1-2-x86_64.pkg.tar.zst",
+    "sha256": "4784f5da99f578e9ce9601bdc6e6f37b0b4d7264e3e4be210073bc00cd7400d7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-libguestfs-1.60.1-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -110378,10 +110382,10 @@
   },
   {
     "name": "tcl-brltty",
-    "version": "6.9.1-3",
+    "version": "6.9.1-4",
     "origin": "artix-world",
-    "sha256": "a062a6d7cf4474d35d360d914d169e034c60c6d96a762dce854022736fd7edf0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tcl-brltty-6.9.1-3-x86_64.pkg.tar.zst",
+    "sha256": "9d12ac8ffc11680e6a0eff9675d178531e8ed33a3b14bc18da132fe2273fb95d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tcl-brltty-6.9.1-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -124284,10 +124288,10 @@
   },
   {
     "name": "vulkan-asahi",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "b66ab2eebf5e1296e86efe5fd604ffc4b5bdaf56fbdd121fc25d2df05848b18f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-asahi-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "c4cca471ba035d0fb4bc58aa356e18302eff612872e6aec5a08a69873e5800bf",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-asahi-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124316,10 +124320,10 @@
   },
   {
     "name": "vulkan-broadcom",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "dc3e795f8323f961137ddd65e13b42975c035c816f386eb36ee116f60c7be257",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-broadcom-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "0b48936417db6ec89344d8b67794d4138fc341e1aecce6e59e0b42163ca7ab95",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-broadcom-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124348,10 +124352,10 @@
   },
   {
     "name": "vulkan-dzn",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "64cd03b9923688091256548692608eb4e41fb015651c77b682ac532d086f7771",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-dzn-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "d61ae9e02287476337f5c5188c6559b53e3d883349d7b2933e4b4bd4dfc956b9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-dzn-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124380,10 +124384,10 @@
   },
   {
     "name": "vulkan-freedreno",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "2758a86f329000a8253f428f9914f98a13b2cf66e472d76670cb9120c5b5ecce",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-freedreno-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "63c4a8ed7ee0d49eeaf119744529be50f734b8cd7e43992e1d50d3deb52a69c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-freedreno-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124412,10 +124416,10 @@
   },
   {
     "name": "vulkan-gfxstream",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "324b9f81fa359619655bb00d9fa4cbdd9331ab4c4d7ad1a02613903e066dd6c5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-gfxstream-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "6701879510a2a9e1e50683a93c46dca5c17f506aefb40399436d99de3a551786",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-gfxstream-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124473,10 +124477,10 @@
   },
   {
     "name": "vulkan-intel",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "ee01c9b0e5238e6ed9b2a20765ec35d10d0e2c347cb3e84d4697962bd52480c8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-intel-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "8ce9304b3aadff58ee572e886d58ba77f66e1c3e8c0243fc136877624e4be044",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-intel-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124537,10 +124541,10 @@
   },
   {
     "name": "vulkan-mesa-implicit-layers",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "ae735743c6393745e11687ff32b7b9e3ec14b569b01843f1a98b1c60b02f7d9c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-implicit-layers-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "91ead82c84b59e646790fbe094ef30844e783611f654dbfc5a6b426f7a8ac212",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-implicit-layers-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -124555,10 +124559,10 @@
   },
   {
     "name": "vulkan-mesa-layers",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "5ca87fa4ee6ba465406ca8f1085f88e54378ae752356dbdcffbd2604998afe21",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-layers-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "a635c605aa4c2056f5bb0ddf91e452e0bee1ebd343d4b6bd50d317477c3e952f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-layers-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -124574,10 +124578,10 @@
   },
   {
     "name": "vulkan-nouveau",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "10b322408414471a6a7979043fca3dfd83d74b14ad6a728a08f2277ea6c8f3dd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-nouveau-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "01f1b28879dfa6efae6f492c30385e0a5cae7b6f41d6f6c7c9f170033f80bd21",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-nouveau-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124607,10 +124611,10 @@
   },
   {
     "name": "vulkan-panfrost",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "04867a23fd3322740d30158de7eb2b04ac158517c0a134adc88a09b5293be3fd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-panfrost-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "7d74b7293b62860f9932aeab77cb5b7a87dfeaef7426b7a50ab4b21ae13851e8",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-panfrost-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124639,10 +124643,10 @@
   },
   {
     "name": "vulkan-powervr",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "9b50b2788a83c5a1417400b525e5beacec00bdf79bfa967113efa63b0aa1a02f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-powervr-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "6b723cebe1ed330bebe3dd95ceb86396d9174ece282aa80400e65597d95d4de4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-powervr-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124671,10 +124675,10 @@
   },
   {
     "name": "vulkan-radeon",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "4b4f02fa2f5dc5d6d7dc18173ec764b8de11a623482550c0b674a66ca9fcfde9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-radeon-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "d5fa4c47d740e9c019ad6bb577a19bd8a54c1ca12cc028ec5d1762c0e14b6020",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-radeon-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124705,10 +124709,10 @@
   },
   {
     "name": "vulkan-swrast",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "8722f0431f527986b1456811323e60d96006388029b131058f383031f2c45170",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-swrast-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "bccd1e8fc93f22f1c9150d1881353e63c07fd1642925d6b0bb8fd0c401a6b093",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-swrast-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124789,10 +124793,10 @@
   },
   {
     "name": "vulkan-virtio",
-    "version": "1:26.3.2-1",
+    "version": "1:26.3.2-2",
     "origin": "artix-world",
-    "sha256": "ce3e1cbda1c1338e11f4cacd59894c48a7cd6b8c4641f8884ce41bf91babb3a5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-virtio-1:26.3.2-1-x86_64.pkg.tar.zst",
+    "sha256": "38bd4f6f65ba989390654785f9505ba01b232d5af0d163bf296f1b5b2c0a315b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-virtio-1:26.3.2-2-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124968,10 +124972,10 @@
   },
   {
     "name": "wasmtime",
-    "version": "51.0.2-1",
+    "version": "52.0.0-1",
     "origin": "artix-world",
-    "sha256": "2699a9220350e241c1d570d66d7338522f15a1a9d71c61ef62ddfe95be104c6d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasmtime-51.0.2-1-x86_64.pkg.tar.zst",
+    "sha256": "f92e9a4d4a7a8c61e626549963b0c0db8926e2a6d47f186ac3a46a0fe6c68f06",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasmtime-52.0.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -125366,10 +125370,10 @@
   },
   {
     "name": "weston",
-    "version": "15.0.1-3",
+    "version": "16.0.93-1",
     "origin": "artix-world",
-    "sha256": "aff3426ceaabebfa8021aff8063702f881b72b65973e8fe5b211359fdff3a6a8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weston-15.0.1-3-x86_64.pkg.tar.zst",
+    "sha256": "aa696d8403df92c7a71683c571fa727968cf52bbb419b95451a1a46c2d8a7a28",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/weston-16.0.93-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fontconfig",
@@ -125976,16 +125980,16 @@
   },
   {
     "name": "wlroots0.20",
-    "version": "0.20.3-1",
+    "version": "0.20.3-2",
     "origin": "artix-world",
-    "sha256": "6e28bcd2763d282e960fd057d345432f05e83af8ec08a289ff23f87415dd7ccd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wlroots0.20-0.20.3-1-x86_64.pkg.tar.zst",
+    "sha256": "40121118698831eeaf3b48e41220e1db13d3b30ab8fee2acc0ad47b19840f718",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wlroots0.20-0.20.3-2-x86_64.pkg.tar.zst",
     "provides": [
       "libwlroots-0.20.so=libwlroots-0.20.so-64"
     ],
     "depends": [
       "glibc",
-      "libdisplay-info.so=3-64",
+      "libdisplay-info.so=4-64",
       "libdrm",
       "libglvnd",
       "libinput",
