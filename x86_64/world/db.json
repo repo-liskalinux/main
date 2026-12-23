@@ -9978,10 +9978,10 @@
   },
   {
     "name": "dart-sass",
-    "version": "2.2.0-1",
+    "version": "2.3.0-1",
     "origin": "artix-world",
-    "sha256": "e828b86c1d2fb7920319da686d55a06393f9b1d7710c8df4e45865aa0619a2ee",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dart-sass-2.2.0-1-x86_64.pkg.tar.zst",
+    "sha256": "e4c1d64c5e782a87eeb7a34d0444293ee0edf6eed181d33dab3ff5109a9ecff4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dart-sass-2.3.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "sass"
     ],
@@ -11984,10 +11984,10 @@
   },
   {
     "name": "dragon-media-backend",
-    "version": "0.90.1-1",
+    "version": "0.91.0-1",
     "origin": "artix-world",
-    "sha256": "f922299afb921b9afe71cf45c799b13f3c6dd3ab8185edaa78ec6d9875faca03",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dragon-media-backend-0.90.1-1-x86_64.pkg.tar.zst",
+    "sha256": "f69f4a4686dd4d6756a9e2b7537b76e5c4afa4e9d325a1aa38dea066c43accda",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dragon-media-backend-0.91.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ffmpeg",
@@ -16923,10 +16923,10 @@
   },
   {
     "name": "gamescope",
-    "version": "3.17.3-1",
+    "version": "3.17.4-1",
     "origin": "artix-world",
-    "sha256": "0bcf8228d242e2863e09ee1c9df6ca83cb2962371f84a6f2de0d93c26b9d4c37",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.3-1-x86_64.pkg.tar.zst",
+    "sha256": "bf70d3cf14d3a4193f560a9e8af5f19dfa5027fdb26697f17c6c33b77bb0cf43",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gamescope-3.17.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -21008,15 +21008,14 @@
   },
   {
     "name": "gnome-user-share",
-    "version": "48.3-1",
+    "version": "48.3-2",
     "origin": "artix-world",
-    "sha256": "43f45bc123588f816c5e5b04d63e41472cfbe592d0da48359d208531a5e12473",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-user-share-48.3-1-x86_64.pkg.tar.zst",
+    "sha256": "fb63c8ce0bba0063daa38503587b50795bddac0a6e0d98895f598002782d5778",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-user-share-48.3-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "apache",
       "dconf",
-      "gcc-libs",
       "glib2",
       "glibc",
       "libgcc",
@@ -39880,14 +39879,15 @@
   },
   {
     "name": "libaemu",
-    "version": "0.1.2-5",
+    "version": "0.1.2-6",
     "origin": "artix-world",
-    "sha256": "3b792c3f438a819c947b6ec46a38f2dc62bc97fbbe0b1e46deac5659e4c8159b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libaemu-0.1.2-5-x86_64.pkg.tar.zst",
+    "sha256": "2009b98239fe0c2e291b93ee394b3c67b4203fb148bd609d511f46654d73dc1a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libaemu-0.1.2-6-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "gcc-libs"
+      "libgcc",
+      "libstdc++"
     ],
     "optdepends": [],
     "conflicts": []
@@ -53804,10 +53804,10 @@
   },
   {
     "name": "mimalloc",
-    "version": "3.7.2-1",
+    "version": "3.7.3-1",
     "origin": "artix-world",
-    "sha256": "6b3579132d8eb9474f9f21e2a43b1d921df37b8724e99a20a4ee6966928f55ef",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mimalloc-3.7.2-1-x86_64.pkg.tar.zst",
+    "sha256": "ef888bc8cc30d22fc13724ea05b864103edf21bfb35d84b001e0210ff62c6cce",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mimalloc-3.7.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -100642,10 +100642,10 @@
   },
   {
     "name": "ruby-async-http",
-    "version": "0.105.0-1",
+    "version": "0.106.0-1",
     "origin": "artix-world",
-    "sha256": "61a624ecf1b4bbe760ddcd27f693b9ce4ae086ccb2d084a8fcea77411da1efca",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-async-http-0.105.0-1-any.pkg.tar.zst",
+    "sha256": "a55c312aaa967d0482ed5da359b02b6ec31a6b2daeed4e19517c552e14956780",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-async-http-0.106.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -104100,10 +104100,10 @@
   },
   {
     "name": "ruby-rspec-rerun",
-    "version": "1.1.0-5",
+    "version": "1.2.0-1",
     "origin": "artix-world",
-    "sha256": "600fd995491ef856d3e372a2508ddd837326731f9b435a8bc9bdba61ebe66e38",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rspec-rerun-1.1.0-5-any.pkg.tar.zst",
+    "sha256": "2d61ca54deb868e1c22fb96351f998170b2844567c069fb3ca485339c0bee08c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rspec-rerun-1.2.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
