@@ -13931,10 +13931,10 @@
   },
   {
     "name": "evince",
-    "version": "1:48.6-1",
+    "version": "1:48.7-1",
     "origin": "artix-world",
-    "sha256": "ca02db504883287c3f91151f32a2c6464cc4076a6d6d4629e963b512248539b4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evince-1:48.6-1-x86_64.pkg.tar.zst",
+    "sha256": "acbd10c3995f77b4512d91217c38259ba208d2071639b6e295593f10ac7aff52",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/evince-1:48.7-1-x86_64.pkg.tar.zst",
     "provides": [
       "libevdocument3.so=4-64",
       "libevview3.so=3-64"
@@ -24948,17 +24948,17 @@
   },
   {
     "name": "gvim",
-    "version": "9.2.1453-1",
+    "version": "9.2.1571-1",
     "origin": "artix-world",
-    "sha256": "9a68a6195a6749751b9c339a33659ddb0702f28eef18e3c3ff4cc46ef5f36205",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1453-1-x86_64.pkg.tar.zst",
+    "sha256": "44023eabcba11f6eec82b3c603e3779fa0d769884ec291d7e1f68516b4f3a52b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1571-1-x86_64.pkg.tar.zst",
     "provides": [
-      "vim=9.2.1453-1",
+      "vim=9.2.1571-1",
       "xxd",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1453-1",
+      "vim-runtime=9.2.1571-1",
       "gpm",
       "libxt",
       "gtk3",
@@ -44632,10 +44632,10 @@
   },
   {
     "name": "libmp4v2",
-    "version": "1:2.1.3-3",
+    "version": "1:2.1.4-1",
     "origin": "artix-world",
-    "sha256": "5ad414a83985ab05f45531c897fd710476cff8b8aaa5192e48b66d6db17a4bfe",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libmp4v2-1:2.1.3-3-x86_64.pkg.tar.zst",
+    "sha256": "a238e6bef79fd57a35114594d97417fc41e4a11a0d9ff4535744457ea7abddb0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libmp4v2-1:2.1.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -46731,10 +46731,10 @@
   },
   {
     "name": "libslirp",
-    "version": "4.9.8-1",
+    "version": "4.9.9-1",
     "origin": "artix-world",
-    "sha256": "e75bfec6010938ca3a359e64ae487a87521cb2b25f264a0b4da40c5cfafaad7b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libslirp-4.9.8-1-x86_64.pkg.tar.zst",
+    "sha256": "c20e422a1f19dbe135647fb04fad95b01147deed4a2c3902d88d0aa5e63aa00d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libslirp-4.9.9-1-x86_64.pkg.tar.zst",
     "provides": [
       "libslirp.so=0-64"
     ],
@@ -53463,13 +53463,13 @@
   },
   {
     "name": "mesa",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "66098d8204289284a35155bed388bbc2e4e908fb109ef98366501d9613e7ff59",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mesa-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "0c44910237d45a89ca948bed5f550bbf5918ad011049bc7fc7f0972a7f46ebd5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mesa-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libva-mesa-driver=1:26.3.2-2",
-      "mesa-libgl=1:26.3.2-2",
+      "libva-mesa-driver=1:26.3.3-1",
+      "mesa-libgl=1:26.3.3-1",
       "libva-driver",
       "opengl-driver"
     ],
@@ -58706,10 +58706,10 @@
   },
   {
     "name": "opencl-mesa",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "afca867a25fe21cc147c38d6ed5bd21c4cf36e626b5e1991d252188f752ca65c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opencl-mesa-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "86937ae166142dc8a1e9e1347dbc1d83cfd1072d091de83a4789eae9225efc41",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/opencl-mesa-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "opencl-driver"
     ],
@@ -121752,17 +121752,17 @@
   },
   {
     "name": "vim",
-    "version": "9.2.1453-1",
+    "version": "9.2.1571-1",
     "origin": "artix-world",
-    "sha256": "0f30d8c894234e1f7a24e3d82ebf40df520e875b657ed5c997877813436fb829",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1453-1-x86_64.pkg.tar.zst",
+    "sha256": "b0c4e4897219bee33a5d9c001d646920ac1da0746a16ab3fa2e3cc54ed102054",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1571-1-x86_64.pkg.tar.zst",
     "provides": [
       "xxd",
       "vim-minimal",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1453-1",
+      "vim-runtime=9.2.1571-1",
       "gpm",
       "acl",
       "glibc",
@@ -121799,10 +121799,10 @@
   },
   {
     "name": "vim-runtime",
-    "version": "9.2.1453-1",
+    "version": "9.2.1571-1",
     "origin": "artix-world",
-    "sha256": "a716455197ac6e356c80a48954c2417106123dbaa5981eae920b4c4c34b431e4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1453-1-x86_64.pkg.tar.zst",
+    "sha256": "ec6dfe9ceafc911cc4b35426fac19aeca4adc63e4bbfc354ca330b1029f8849b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1571-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -124306,10 +124306,10 @@
   },
   {
     "name": "vulkan-asahi",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "c4cca471ba035d0fb4bc58aa356e18302eff612872e6aec5a08a69873e5800bf",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-asahi-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "4153c1bcdf39856fe312e26ddc29df008c084bd9bb5a72971aa54fdc70301396",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-asahi-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124338,10 +124338,10 @@
   },
   {
     "name": "vulkan-broadcom",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "0b48936417db6ec89344d8b67794d4138fc341e1aecce6e59e0b42163ca7ab95",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-broadcom-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "bf3f60e56ca4ad3cbadbae2bd33e98c70055bb63b5c24c144e24f7ea7d9c5f30",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-broadcom-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124370,10 +124370,10 @@
   },
   {
     "name": "vulkan-dzn",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "d61ae9e02287476337f5c5188c6559b53e3d883349d7b2933e4b4bd4dfc956b9",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-dzn-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "e6dee3da98442aaa1a4cd55cc5edc166d25943906b16ae498ac141be3d89b308",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-dzn-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124402,10 +124402,10 @@
   },
   {
     "name": "vulkan-freedreno",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "63c4a8ed7ee0d49eeaf119744529be50f734b8cd7e43992e1d50d3deb52a69c4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-freedreno-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "d1c8e90244170b7cfca702865a1754ef2a18cca6b707435a3b495a82a266566d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-freedreno-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124434,10 +124434,10 @@
   },
   {
     "name": "vulkan-gfxstream",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "6701879510a2a9e1e50683a93c46dca5c17f506aefb40399436d99de3a551786",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-gfxstream-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "5a21b6d9411ac4e17b79df9ec7c658af7754b74683d3bdffb8074f3873d1a8f4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-gfxstream-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124495,10 +124495,10 @@
   },
   {
     "name": "vulkan-intel",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "8ce9304b3aadff58ee572e886d58ba77f66e1c3e8c0243fc136877624e4be044",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-intel-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "e1aec05061f5c3b5a175fe0e495c8f95fec8d61afa8ac78e4b48976ab0e2309a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-intel-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124559,10 +124559,10 @@
   },
   {
     "name": "vulkan-mesa-implicit-layers",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "91ead82c84b59e646790fbe094ef30844e783611f654dbfc5a6b426f7a8ac212",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-implicit-layers-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "c038726d8b1b47f72d93e3ea3b6f5531609ba237a0e798b67ab040cf339f450a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-implicit-layers-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -124577,10 +124577,10 @@
   },
   {
     "name": "vulkan-mesa-layers",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "a635c605aa4c2056f5bb0ddf91e452e0bee1ebd343d4b6bd50d317477c3e952f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-layers-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "2a2655074f48483e17c6dae0c1304a691f2e85426bfec5b51c46312c6894d3c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-mesa-layers-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -124596,10 +124596,10 @@
   },
   {
     "name": "vulkan-nouveau",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "01f1b28879dfa6efae6f492c30385e0a5cae7b6f41d6f6c7c9f170033f80bd21",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-nouveau-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "2c7872dec13528c7db9d8850025740e81dee5340e31180f18937b204b039c3b2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-nouveau-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124629,10 +124629,10 @@
   },
   {
     "name": "vulkan-panfrost",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "7d74b7293b62860f9932aeab77cb5b7a87dfeaef7426b7a50ab4b21ae13851e8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-panfrost-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "7e8c2afae35f6c357688e5861cf29ecd3381bea1501ec4fe78d4bcbd676aba98",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-panfrost-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124661,10 +124661,10 @@
   },
   {
     "name": "vulkan-powervr",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "6b723cebe1ed330bebe3dd95ceb86396d9174ece282aa80400e65597d95d4de4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-powervr-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "95ca96246963ffc74c6dc4a9dc370a497564a3b3f1db1fb012c9f66a3a1e23c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-powervr-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124693,10 +124693,10 @@
   },
   {
     "name": "vulkan-radeon",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "d5fa4c47d740e9c019ad6bb577a19bd8a54c1ca12cc028ec5d1762c0e14b6020",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-radeon-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "376d731bddfcd5ee377f94720d94c1a31589aafbee7e868c3ea8318048530bc7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-radeon-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124727,10 +124727,10 @@
   },
   {
     "name": "vulkan-swrast",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "bccd1e8fc93f22f1c9150d1881353e63c07fd1642925d6b0bb8fd0c401a6b093",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-swrast-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "5c66deffbd5436923dab030152e93422cc5b418743a60db3849ef74df6daaacd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-swrast-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124811,10 +124811,10 @@
   },
   {
     "name": "vulkan-virtio",
-    "version": "1:26.3.2-2",
+    "version": "1:26.3.3-1",
     "origin": "artix-world",
-    "sha256": "38bd4f6f65ba989390654785f9505ba01b232d5af0d163bf296f1b5b2c0a315b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-virtio-1:26.3.2-2-x86_64.pkg.tar.zst",
+    "sha256": "995e621c2d1633a77f9aabcfc1ce296462df7b3b9187a0151c435d5b447c3a51",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vulkan-virtio-1:26.3.3-1-x86_64.pkg.tar.zst",
     "provides": [
       "vulkan-driver"
     ],
@@ -124990,10 +124990,10 @@
   },
   {
     "name": "wasmtime",
-    "version": "52.0.0-1",
+    "version": "52.0.1-1",
     "origin": "artix-world",
-    "sha256": "f92e9a4d4a7a8c61e626549963b0c0db8926e2a6d47f186ac3a46a0fe6c68f06",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasmtime-52.0.0-1-x86_64.pkg.tar.zst",
+    "sha256": "f70e864ca3ab3675254e28bdf632ab78ccad70f16a4c5670c0cd75489900fa0f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wasmtime-52.0.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
