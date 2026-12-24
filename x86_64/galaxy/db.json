@@ -32646,10 +32646,10 @@
   },
   {
     "name": "sl-artixinstall",
-    "version": "0.7.0.56-1",
+    "version": "0.8.0.56-1",
     "origin": "artix-galaxy",
-    "sha256": "cb29bd12a182e214c0fb49427d9226743a728ba343de2c5ae8bd4d12bb9991ed",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sl-artixinstall-0.7.0.56-1-any.pkg.tar.zst",
+    "sha256": "eb162be3ec8e7777bcf12768517df46f20bdeadd5e0d407c75bd54c8cd651c4f",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/sl-artixinstall-0.8.0.56-1-any.pkg.tar.zst",
     "provides": [
       "sl-artixinstall",
       "artixinstall"
@@ -39460,6 +39460,32 @@
     ],
     "optdepends": [],
     "conflicts": []
+  },
+  {
+    "name": "xwayland-run",
+    "version": "0.0.6-1",
+    "origin": "artix-galaxy",
+    "sha256": "bd87137950031a1096dd62d23b5393651652d3ecf073f73388dc67d3a50835e9",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/xwayland-run-0.0.6-1-any.pkg.tar.zst",
+    "provides": [
+      "wlheadless-run",
+      "xwfb-run"
+    ],
+    "depends": [
+      "python",
+      "weston",
+      "xorg-xauth",
+      "xorg-xwayland"
+    ],
+    "optdepends": [
+      "cage: Alternative wayland compositor",
+      "kwin: Alternative wayland compositor",
+      "mutter: Alternative wayland compositor"
+    ],
+    "conflicts": [
+      "wlheadless-run",
+      "xwfb-run"
+    ]
   },
   {
     "name": "xwayland-satellite",
