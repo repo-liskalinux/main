@@ -20302,10 +20302,10 @@
   },
   {
     "name": "gnome-nibbles",
-    "version": "4.6.2-1",
+    "version": "4.6.3-1",
     "origin": "artix-world",
-    "sha256": "556f9297a47e421efc1ef8e0378b97b67917d040e4571a7332a2d73db801b23c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-nibbles-4.6.2-1-x86_64.pkg.tar.zst",
+    "sha256": "e1a0735a4e0db371f5e7e90935e9e8cf6cd47ec4d0a3b32167bba14bf36ee710",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-nibbles-4.6.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dconf",
@@ -42382,6 +42382,21 @@
     "conflicts": []
   },
   {
+    "name": "libghostty-vt",
+    "version": "1.1.0-1",
+    "origin": "artix-world",
+    "sha256": "4603576f61a2c09b05a0c21e619b06fa07bcee33bb4c453721d6cf40cbac9160",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libghostty-vt-1.1.0-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "glibc",
+      "highway",
+      "simdutf"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
     "name": "libgig",
     "version": "4.6.0-1",
     "origin": "artix-world",
@@ -42722,10 +42737,10 @@
   },
   {
     "name": "libgsf",
-    "version": "1.14.61-1",
+    "version": "1.14.62-1",
     "origin": "artix-world",
-    "sha256": "e32d88bc24377be0020e52e8aea27eb02cd88564ddd16197b9069c62d385e74d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgsf-1.14.61-1-x86_64.pkg.tar.zst",
+    "sha256": "4352aca70bb91d91f2927d31a460b2f508daa3a84129b2caf89a9af2ae8fd52b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgsf-1.14.62-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgsf-1.so=114-64"
     ],
@@ -103699,10 +103714,10 @@
   },
   {
     "name": "ruby-rake-compiler",
-    "version": "1.3.3-1",
+    "version": "1.3.4-1",
     "origin": "artix-world",
-    "sha256": "cc3c5352ec1f75c847309134742f6065671fea276cef25d77ec575890721c461",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rake-compiler-1.3.3-1-any.pkg.tar.zst",
+    "sha256": "07e22f5d7c924d77c91c89f3684857f276ba008c481fc9805bcf22589ed9d1fa",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-rake-compiler-1.3.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby",
@@ -103861,10 +103876,10 @@
   },
   {
     "name": "ruby-redcloth",
-    "version": "4.3.4-6",
+    "version": "4.4.0-1",
     "origin": "artix-world",
-    "sha256": "ab5b2f2f8bec3e728e759c3cdf3576759622cdd69d8b1cb038aaaa8305ec0c6e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-redcloth-4.3.4-6-x86_64.pkg.tar.zst",
+    "sha256": "f909ddd9610feef12c6d539f2bd0d8a3aa81d367353f1a2d99daccbf71678b60",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-redcloth-4.4.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby"
@@ -126112,10 +126127,10 @@
   },
   {
     "name": "wpewebkit",
-    "version": "2.54.5-2",
+    "version": "2.54.6-1",
     "origin": "artix-world",
-    "sha256": "d17a838c64d5ea209ff1e7fe1812e434801ae591ded0cd0d5ff4d19d3125bae0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.5-2-x86_64.pkg.tar.zst",
+    "sha256": "778f966deeba37cee95f8820dd02e4697575f247531c959e59d2fdf89f3b7901",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wpewebkit-2.54.6-1-x86_64.pkg.tar.zst",
     "provides": [
       "libWPEWebKit-2.0.so=1-64"
     ],
