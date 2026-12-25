@@ -11233,6 +11233,23 @@
     "conflicts": []
   },
   {
+    "name": "goaccess",
+    "version": "1.13.1-1",
+    "origin": "artix-galaxy",
+    "sha256": "14bb37201c4a26a2474ec014f6a668e4fdcbbc4b846caa9d95ade9997344cf56",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/goaccess-1.13.1-1-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "ncurses",
+      "libmaxminddb",
+      "openssl"
+    ],
+    "optdepends": [
+      "geoip2-database: for geoip support"
+    ],
+    "conflicts": []
+  },
+  {
     "name": "godot",
     "version": "4.8-1",
     "origin": "artix-galaxy",
