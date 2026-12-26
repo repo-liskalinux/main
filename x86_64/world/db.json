@@ -17567,14 +17567,17 @@
   },
   {
     "name": "gengen",
-    "version": "1.4.3-1",
+    "version": "1.4.3-2",
     "origin": "artix-world",
-    "sha256": "801531fe4be0e017acf19c914a3a7524fa68ba6ed3f91fefae31d4a4dfdb1895",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gengen-1.4.3-1-x86_64.pkg.tar.zst",
+    "sha256": "d01034b59ee4ff769b63495becf5e31401789589f87bca52bd7fa68536c8fcb9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gengen-1.4.3-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
-      "gcc-libs"
+      "libgcc",
+      "libgcc_s.so=1-64",
+      "libstdc++",
+      "libstdc++.so=6-64"
     ],
     "optdepends": [],
     "conflicts": []
@@ -21530,18 +21533,24 @@
   },
   {
     "name": "gptfdisk",
-    "version": "1.0.10-2",
+    "version": "1.0.10-3",
     "origin": "artix-world",
-    "sha256": "594eeb1a774c076038ac3ad4243fdeb86823f64c534fe1e462c0d51af38e433e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gptfdisk-1.0.10-2-x86_64.pkg.tar.zst",
+    "sha256": "b8d0053bf2731130ba2e6d3554540c7d05ff1d67152fab288c803641be7b859d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gptfdisk-1.0.10-3-x86_64.pkg.tar.zst",
     "provides": [
       "gdisk=1.0.10"
     ],
     "depends": [
-      "gcc-libs",
+      "glibc",
+      "libgcc",
+      "libgcc_s.so=1-64",
+      "libstdc++",
+      "libstdc++.so=6-64",
+      "ncurses",
+      "libncursesw.so=6-64",
       "popt",
-      "libuuid.so=1-64",
-      "libncursesw.so=6-64"
+      "util-linux-libs",
+      "libuuid.so=1-64"
     ],
     "optdepends": [],
     "conflicts": [
@@ -34417,10 +34426,10 @@
   },
   {
     "name": "kicad",
-    "version": "10.0.9-3",
+    "version": "10.0.9-4",
     "origin": "artix-world",
-    "sha256": "53d4d5749661b39264befcd6c5f21f4f29a9e3f3a7df3ad4c9a36057a086753f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kicad-10.0.9-3-x86_64.pkg.tar.zst",
+    "sha256": "2ef466dbc1d011df2d596553e47bf2fb5300c8598370c2c7302d4491d432d29a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kicad-10.0.9-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -34466,10 +34475,10 @@
   },
   {
     "name": "kicad-demos",
-    "version": "10.0.9-3",
+    "version": "10.0.9-4",
     "origin": "artix-world",
-    "sha256": "06faccc897fb06fe62e9f96d774835651db9040ef8864834f0876e233ce7393f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kicad-demos-10.0.9-3-x86_64.pkg.tar.zst",
+    "sha256": "b0d7405d7b68abb259205f7110fdcd8710cc8aee0abeaf30be3b78fa19591394",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kicad-demos-10.0.9-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "kicad",
@@ -43859,17 +43868,17 @@
   },
   {
     "name": "libkrun",
-    "version": "1.19.8-3.1",
+    "version": "2.0.0-2",
     "origin": "artix-world",
-    "sha256": "f2b8a651bead0ad1e84ac174cc29d7cb25cb1592aa2e0d60501ab55aec9313d6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrun-1.19.8-3.1-x86_64.pkg.tar.zst",
+    "sha256": "0a779952cdce5b9b7cc6b20bd9faabd3a2ecfd60f6c19cdc5ba60e59ebd4e6c0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrun-2.0.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
       "libgcc",
       "zstd",
       "bzip2",
-      "libkrunfw5",
+      "libkrunfw",
       "libpipewire",
       "virglrenderer"
     ],
@@ -43891,12 +43900,12 @@
   },
   {
     "name": "libkrunfw5",
-    "version": "5.6.4-2",
+    "version": "5.6.5-1",
     "origin": "artix-world",
-    "sha256": "1719b5063ce42a5f9c182a57d0ca6574fdf8ad59d2bd76367595564c54fe4a71",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw5-5.6.4-2-x86_64.pkg.tar.zst",
+    "sha256": "78aa02bd9535e6c88339b7bdab147044df84bbd2d2ec002d4c0edcf5f8caa7ba",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw5-5.6.5-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libkrunfw=5.6.4"
+      "libkrunfw=5.6.5"
     ],
     "depends": [
       "glibc"
@@ -58396,16 +58405,18 @@
   },
   {
     "name": "onednn",
-    "version": "3.11.3-1",
+    "version": "3.11.3-2",
     "origin": "artix-world",
-    "sha256": "f19cc55394d6ad8333f8c79fffd6b6d17cbca384a7eee1085e0bf6e48b60b46d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/onednn-3.11.3-1-x86_64.pkg.tar.zst",
+    "sha256": "21ed5f3556c713b244400da183cab01262d662b76d5fc6d76aa98aea2db9f42f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/onednn-3.11.3-2-x86_64.pkg.tar.zst",
     "provides": [
       "intel-dnnl",
       "mkl-dnn"
     ],
     "depends": [
-      "gcc-libs",
+      "libgcc",
+      "libgomp",
+      "libstdc++",
       "glibc"
     ],
     "optdepends": [],
@@ -59828,14 +59839,15 @@
   },
   {
     "name": "openvkl",
-    "version": "2.0.2-1",
+    "version": "2.0.2-2",
     "origin": "artix-world",
-    "sha256": "280500f00e3f09d8d43643f02e805c162ce33631639d247167081c67057c2002",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvkl-2.0.2-1-x86_64.pkg.tar.zst",
+    "sha256": "e1b840660e88522343343baff9e59a27c1eaf30a8d20a5e5b64148e92f20284d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvkl-2.0.2-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "embree",
-      "gcc-libs",
+      "libgcc",
+      "libstdc++",
       "glibc",
       "onetbb",
       "openvdb",
@@ -86383,10 +86395,10 @@
   },
   {
     "name": "python-pysequoia",
-    "version": "0.1.36-1",
+    "version": "0.1.37-1",
     "origin": "artix-world",
-    "sha256": "6c797797b5185241f67bdeaa949ef78a5071a8d4d45400f7734ba813a110e73e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pysequoia-0.1.36-1-x86_64.pkg.tar.zst",
+    "sha256": "82c8433cb987152e46000a925b1eca5766e4ffd22bdbe5af0de029fbc6fc5a35",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pysequoia-0.1.37-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -125463,10 +125475,10 @@
   },
   {
     "name": "wf-config",
-    "version": "0.11.0-1",
+    "version": "0.11.0-1.1",
     "origin": "artix-world",
-    "sha256": "15094d7f68aeafc62b2e97ee051f884cbfbbc66e1c3f64e3e5bc36bab25d3537",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wf-config-0.11.0-1-x86_64.pkg.tar.zst",
+    "sha256": "bd20f4250d4c1a369a436d8f853728465df887ae8b75aecf240be00f5d786a2b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wf-config-0.11.0-1.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
