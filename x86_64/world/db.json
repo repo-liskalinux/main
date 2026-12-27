@@ -1955,11 +1955,27 @@
     ]
   },
   {
-    "name": "appmenu-gtk-module",
-    "version": "26.11.1-1",
+    "name": "appmenu-glib-translator",
+    "version": "26.11.1-2",
     "origin": "artix-world",
-    "sha256": "0cc22a6312e839b6a43dee9a4f4e2bdcb2c47ccc214e274b7f69f95c8466b842",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.11.1-1-x86_64.pkg.tar.zst",
+    "sha256": "17b911f28d37820b47a8433f9d7edb42b6e61f4f977270eaabf807b7c34b6993",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-glib-translator-26.11.1-2-x86_64.pkg.tar.zst",
+    "provides": [],
+    "depends": [
+      "gdk-pixbuf2",
+      "glib2",
+      "glibc",
+      "libgcc"
+    ],
+    "optdepends": [],
+    "conflicts": []
+  },
+  {
+    "name": "appmenu-gtk-module",
+    "version": "26.11.1-2",
+    "origin": "artix-world",
+    "sha256": "49143bf1bf91b081bd302c38703594b889d0d439bbd3b97b11f60d5c62411546",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.11.1-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -1971,7 +1987,8 @@
       "glibc",
       "gtk3",
       "libgcc",
-      "wayland"
+      "wayland",
+      "appmenu-glib-translator"
     ],
     "optdepends": [],
     "conflicts": []
@@ -2532,10 +2549,10 @@
   },
   {
     "name": "arrow",
-    "version": "26.0.1-6",
+    "version": "27.0.0-1",
     "origin": "artix-world",
-    "sha256": "b17c853f5298e69e2116889e0108e5f060e228ac28c0c7b53f42ca6668de3f1f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/arrow-26.0.1-6-x86_64.pkg.tar.zst",
+    "sha256": "4600705583db69e1cd52f99e5716d77b69397f76f7372ed3a3f7c46ddb3acee2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/arrow-27.0.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "parquet-cpp"
     ],
@@ -5714,10 +5731,10 @@
   },
   {
     "name": "boost",
-    "version": "1.92.0-2",
+    "version": "1.93.0-1",
     "origin": "artix-world",
-    "sha256": "2f6be9acecb28971b7b05d04804938f185ed7f545b8e97b01985863e8db763c4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/boost-1.92.0-2-x86_64.pkg.tar.zst",
+    "sha256": "10df1a4c95f63cce9cf9e26627d2938a1f530848fb3005a25d2d5639850cb162",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/boost-1.93.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -5727,57 +5744,56 @@
   },
   {
     "name": "boost-libs",
-    "version": "1.92.0-2",
+    "version": "1.93.0-1",
     "origin": "artix-world",
-    "sha256": "ff46e537219425b1dec54f9c4b7decab51ba5869f68272add3fc577ff2649781",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/boost-libs-1.92.0-2-x86_64.pkg.tar.zst",
+    "sha256": "c456f831da26e6f4eba5dfea8a8bbb27776b90b762e91673dc723e41a5796912",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/boost-libs-1.93.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libboost_atomic.so=1.92.0-64",
-      "libboost_charconv.so=1.92.0-64",
-      "libboost_chrono.so=1.92.0-64",
-      "libboost_cobalt.so=1.92.0-64",
-      "libboost_container.so=1.92.0-64",
-      "libboost_context.so=1.92.0-64",
-      "libboost_contract.so=1.92.0-64",
-      "libboost_coroutine.so=1.92.0-64",
-      "libboost_date_time.so=1.92.0-64",
-      "libboost_fiber.so=1.92.0-64",
-      "libboost_filesystem.so=1.92.0-64",
-      "libboost_graph.so=1.92.0-64",
-      "libboost_graph_parallel.so=1.92.0-64",
-      "libboost_iostreams.so=1.92.0-64",
-      "libboost_json.so=1.92.0-64",
-      "libboost_locale.so=1.92.0-64",
-      "libboost_log.so=1.92.0-64",
-      "libboost_log_setup.so=1.92.0-64",
-      "libboost_math_c99.so=1.92.0-64",
-      "libboost_math_c99f.so=1.92.0-64",
-      "libboost_math_c99l.so=1.92.0-64",
-      "libboost_math_tr1.so=1.92.0-64",
-      "libboost_math_tr1f.so=1.92.0-64",
-      "libboost_math_tr1l.so=1.92.0-64",
-      "libboost_mpi.so=1.92.0-64",
-      "libboost_mpi_python314.so=1.92.0-64",
-      "libboost_nowide.so=1.92.0-64",
-      "libboost_numpy314.so=1.92.0-64",
-      "libboost_prg_exec_monitor.so=1.92.0-64",
-      "libboost_process.so=1.92.0-64",
-      "libboost_program_options.so=1.92.0-64",
-      "libboost_python314.so=1.92.0-64",
-      "libboost_random.so=1.92.0-64",
-      "libboost_regex.so=1.92.0-64",
-      "libboost_serialization.so=1.92.0-64",
-      "libboost_stacktrace_addr2line.so=1.92.0-64",
-      "libboost_stacktrace_basic.so=1.92.0-64",
-      "libboost_stacktrace_from_exception.so=1.92.0-64",
-      "libboost_stacktrace_noop.so=1.92.0-64",
-      "libboost_thread.so=1.92.0-64",
-      "libboost_timer.so=1.92.0-64",
-      "libboost_type_erasure.so=1.92.0-64",
-      "libboost_unit_test_framework.so=1.92.0-64",
-      "libboost_url.so=1.92.0-64",
-      "libboost_wave.so=1.92.0-64",
-      "libboost_wserialization.so=1.92.0-64"
+      "libboost_atomic.so=1.93.0-64",
+      "libboost_charconv.so=1.93.0-64",
+      "libboost_chrono.so=1.93.0-64",
+      "libboost_cobalt.so=1.93.0-64",
+      "libboost_context.so=1.93.0-64",
+      "libboost_contract.so=1.93.0-64",
+      "libboost_coroutine.so=1.93.0-64",
+      "libboost_date_time.so=1.93.0-64",
+      "libboost_fiber.so=1.93.0-64",
+      "libboost_filesystem.so=1.93.0-64",
+      "libboost_graph.so=1.93.0-64",
+      "libboost_graph_parallel.so=1.93.0-64",
+      "libboost_iostreams.so=1.93.0-64",
+      "libboost_json.so=1.93.0-64",
+      "libboost_locale.so=1.93.0-64",
+      "libboost_log.so=1.93.0-64",
+      "libboost_log_setup.so=1.93.0-64",
+      "libboost_math_c99.so=1.93.0-64",
+      "libboost_math_c99f.so=1.93.0-64",
+      "libboost_math_c99l.so=1.93.0-64",
+      "libboost_math_tr1.so=1.93.0-64",
+      "libboost_math_tr1f.so=1.93.0-64",
+      "libboost_math_tr1l.so=1.93.0-64",
+      "libboost_mpi.so=1.93.0-64",
+      "libboost_mpi_python314.so=1.93.0-64",
+      "libboost_nowide.so=1.93.0-64",
+      "libboost_numpy314.so=1.93.0-64",
+      "libboost_prg_exec_monitor.so=1.93.0-64",
+      "libboost_process.so=1.93.0-64",
+      "libboost_program_options.so=1.93.0-64",
+      "libboost_python314.so=1.93.0-64",
+      "libboost_random.so=1.93.0-64",
+      "libboost_regex.so=1.93.0-64",
+      "libboost_serialization.so=1.93.0-64",
+      "libboost_stacktrace_addr2line.so=1.93.0-64",
+      "libboost_stacktrace_basic.so=1.93.0-64",
+      "libboost_stacktrace_from_exception.so=1.93.0-64",
+      "libboost_stacktrace_noop.so=1.93.0-64",
+      "libboost_thread.so=1.93.0-64",
+      "libboost_timer.so=1.93.0-64",
+      "libboost_type_erasure.so=1.93.0-64",
+      "libboost_unit_test_framework.so=1.93.0-64",
+      "libboost_url.so=1.93.0-64",
+      "libboost_wave.so=1.93.0-64",
+      "libboost_wserialization.so=1.93.0-64"
     ],
     "depends": [
       "bzip2",
@@ -8311,10 +8327,10 @@
   },
   {
     "name": "collada-dom",
-    "version": "2.5.0-5",
+    "version": "2.5.0-6",
     "origin": "artix-world",
-    "sha256": "b0826b7ee8908f06514c45b45e02f3e931caa268258672f934bbb562bbfd6ad7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/collada-dom-2.5.0-5-x86_64.pkg.tar.zst",
+    "sha256": "a37cf628db1e6378a90db98a3aa405f06bffa01d01bfa4047051ee7c628e5484",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/collada-dom-2.5.0-6-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -10305,10 +10321,10 @@
   },
   {
     "name": "deluge",
-    "version": "1:2.2.0-9",
+    "version": "1:2.2.0-10",
     "origin": "artix-world",
-    "sha256": "9fc9f39c9ca302190fcb271fb028d7e1566c91dfdd3b7ec40154e4b1a30b956d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/deluge-1:2.2.0-9-x86_64.pkg.tar.zst",
+    "sha256": "39b3006885a08e322d263cc32435cb7ffe31f3436cf989a0038cf7f611d7683c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/deluge-1:2.2.0-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -10360,10 +10376,10 @@
   },
   {
     "name": "deluge-gtk",
-    "version": "1:2.2.0-9",
+    "version": "1:2.2.0-10",
     "origin": "artix-world",
-    "sha256": "431d69b9d2037fe72d8c1c6db6689a8e46dd537e145cafa3bfd8a71f7a3f6f4f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/deluge-gtk-1:2.2.0-9-x86_64.pkg.tar.zst",
+    "sha256": "a31e8b02441f9e25a6475905221240ee6cc647fa41fca63f453e80d036431043",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/deluge-gtk-1:2.2.0-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glib2",
@@ -10374,7 +10390,7 @@
       "python-cairo",
       "python-gobject",
       "xdg-utils",
-      "deluge=1:2.2.0-9",
+      "deluge=1:2.2.0-10",
       "python",
       "python-rencode",
       "python-setproctitle",
@@ -15018,10 +15034,10 @@
   },
   {
     "name": "ffmpeg4.4",
-    "version": "4.4.8-6",
+    "version": "4.4.9-1",
     "origin": "artix-world",
-    "sha256": "e54d2c893742248804abc353d1adb15b1cd6c6b80cefe1c351eda303078e6af2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ffmpeg4.4-4.4.8-6-x86_64.pkg.tar.zst",
+    "sha256": "1fd6c2f122df90efeb0e7d3375a592f2da63dbce341da641eb8dc5be282f30b1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ffmpeg4.4-4.4.9-1-x86_64.pkg.tar.zst",
     "provides": [
       "libavcodec.so=58-64",
       "libavdevice.so=58-64",
@@ -16441,10 +16457,10 @@
   },
   {
     "name": "frei0r-plugins",
-    "version": "3.9.1-1",
+    "version": "3.9.2-1",
     "origin": "artix-world",
-    "sha256": "9330109ba0a55734388bc8adc4fe0caaf4a123e03a46dc5674381197fbe85471",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.9.1-1-x86_64.pkg.tar.zst",
+    "sha256": "8f5704a6f0181a925348d34a8a181011108e98c6c716098e93b1d61480041001",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.9.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -16851,10 +16867,10 @@
   },
   {
     "name": "gala",
-    "version": "8.6.2-4",
+    "version": "9.0.0-2",
     "origin": "artix-world",
-    "sha256": "5a995587417125b9209005591bbbd5c70de3e4902c3070e447fb3e13bcfc94ea",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gala-8.6.2-4-x86_64.pkg.tar.zst",
+    "sha256": "13ba76dd0083dd865b4e5d2f951e1f56d5812506dc89032808932bb872de2f42",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gala-9.0.0-2-x86_64.pkg.tar.zst",
     "provides": [
       "libgala.so=0-64"
     ],
@@ -16873,8 +16889,6 @@
       "json-glib",
       "libgee",
       "libibus",
-      "libxext",
-      "libxfixes",
       "mutter",
       "pango",
       "sqlite",
@@ -17121,10 +17135,10 @@
   },
   {
     "name": "gdal",
-    "version": "3.13.4-1",
+    "version": "3.13.4-2",
     "origin": "artix-world",
-    "sha256": "574c0de52c1a2ffafe21621c102c4f2c34558a8182a49124e1fd96d3c1226f3d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gdal-3.13.4-1-x86_64.pkg.tar.zst",
+    "sha256": "5af73f93f61bd7f96cfe0d8cce695403c240b8f3764551adb2a25b1e22f0f2f7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gdal-3.13.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "blosc",
@@ -19417,21 +19431,23 @@
   },
   {
     "name": "gnome-builder",
-    "version": "50.0-4",
+    "version": "50.0-5",
     "origin": "artix-world",
-    "sha256": "f56afc8589715eb3331c0e8142c538b49cac5fb7070a1e28efb24d9867113999",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-builder-50.0-4-x86_64.pkg.tar.zst",
+    "sha256": "d4f782a6e9c77f5c5ad7b0a523e4f7196464d2b7d7dae8a6018dddb7f3dadf93",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-builder-50.0-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "autoconf-archive",
       "cairo",
       "clang",
+      "clang-libs",
       "cmark",
       "ctags",
       "dconf",
       "desktop-file-utils",
       "editorconfig-core-c",
       "flatpak",
+      "flatpak-builder",
       "gdk-pixbuf2",
       "gjs",
       "glib2",
@@ -21609,10 +21625,10 @@
   },
   {
     "name": "granite",
-    "version": "1:6.2.0-3",
+    "version": "1:6.3.0-1",
     "origin": "artix-world",
-    "sha256": "8cf8419ff6e59ca5d6606be84c66f1c35adb55ee84929af39e3b6eda77b6c03e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/granite-1:6.2.0-3-x86_64.pkg.tar.zst",
+    "sha256": "3c45d836ab60942ca51ee94f55c08dec143eeec6eecb1a702abfd81f29c39afc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/granite-1:6.3.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgranite.so=6-64"
     ],
@@ -21632,10 +21648,10 @@
   },
   {
     "name": "granite7",
-    "version": "7.8.1-5",
+    "version": "7.9.0-1",
     "origin": "artix-world",
-    "sha256": "d394755d558c51c021a897885eace765ecb59e09e6bed6d19fb4e1aaeddd0059",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/granite7-7.8.1-5-x86_64.pkg.tar.zst",
+    "sha256": "de3ec826969657f67502719b6b82b3b23a624b8a951edcc503df1d2002868d9f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/granite7-7.9.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libgranite-7.so=7-64"
     ],
@@ -27725,10 +27741,10 @@
   },
   {
     "name": "imagemagick",
-    "version": "7.1.2.38-1",
+    "version": "7.1.2.39-1",
     "origin": "artix-world",
-    "sha256": "cf7c1b98467bfbf2117a13411f6b8331348f73ad6a4aee006ca99c4393e3905c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imagemagick-7.1.2.38-1-x86_64.pkg.tar.zst",
+    "sha256": "b13d865727d9128782a9b7153943fa585ac2f7b7285ba09bfb8c490d5277c4ba",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imagemagick-7.1.2.39-1-x86_64.pkg.tar.zst",
     "provides": [
       "libmagick"
     ],
@@ -27791,10 +27807,10 @@
   },
   {
     "name": "imath",
-    "version": "3.2.3-1",
+    "version": "3.2.3-2",
     "origin": "artix-world",
-    "sha256": "de9b20f841b9726da5230d8ad1e76757997df129bdf556e7a37d7f787818ad56",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imath-3.2.3-1-x86_64.pkg.tar.zst",
+    "sha256": "c9379fab5e6a7b3545bc6112a3c5011b7ca006ca928c12ba6ad5cdfe268a7c6a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/imath-3.2.3-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -27947,10 +27963,10 @@
   },
   {
     "name": "inkscape",
-    "version": "1.4.4-9",
+    "version": "1.4.4-10",
     "origin": "artix-world",
-    "sha256": "bda7dae1fb60ddba5eaca3401533a6d28a5bd01314d35328e2ca5cec93fa1bc8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/inkscape-1.4.4-9-x86_64.pkg.tar.zst",
+    "sha256": "c41e15720125296bb67f143d95072c26c2061eedbab22b7880e0b7cfa0d47d55",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/inkscape-1.4.4-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "atkmm",
@@ -28067,10 +28083,10 @@
   },
   {
     "name": "innoextract",
-    "version": "1.9-17",
+    "version": "1.9-18",
     "origin": "artix-world",
-    "sha256": "4ef27b76143abddb762d55e6223ae61c878533f1531907167e0061c086bc6346",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/innoextract-1.9-17-x86_64.pkg.tar.zst",
+    "sha256": "e59e275ad46c7645f5499411e6cac25b28a409d6776a82ced7354b62ac695bac",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/innoextract-1.9-18-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -28081,10 +28097,10 @@
   },
   {
     "name": "inotify-tools",
-    "version": "4.26.302-1",
+    "version": "4.26.312-1",
     "origin": "artix-world",
-    "sha256": "11b469356f8c53e4114bb38f32b9cf26cd837d30f7f5935267d11fa2db577bb8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/inotify-tools-4.26.302-1-x86_64.pkg.tar.zst",
+    "sha256": "86c2ff0f2615e68edd3ab9121e2e471e0037a7bc26359e363b3f67f261df942c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/inotify-tools-4.26.312-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc"
@@ -34660,10 +34676,10 @@
   },
   {
     "name": "kig",
-    "version": "26.12.0-1",
+    "version": "26.12.0-2",
     "origin": "artix-world",
-    "sha256": "e170315bdfd086c05bbfde998e56d807b71d59a3d51ceb75483fe33ca0f7b1aa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kig-26.12.0-1-x86_64.pkg.tar.zst",
+    "sha256": "b0c58841b6acc48926bb87c75207b96b76d0a77382ec0f28c50c646a16f3a9f1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kig-26.12.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -36809,10 +36825,10 @@
   },
   {
     "name": "kopeninghours",
-    "version": "26.12.0-1",
+    "version": "26.12.0-2",
     "origin": "artix-world",
-    "sha256": "ba3fe188539d280a31a8d074060104580f5305ffff54a021226b59a57d78741a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kopeninghours-26.12.0-1-x86_64.pkg.tar.zst",
+    "sha256": "7d96a33e400fc6a8e363ea467a21b6ce2efec6d6b7dfa638b054a032b6313f5f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/kopeninghours-26.12.0-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -39957,10 +39973,10 @@
   },
   {
     "name": "libappimage",
-    "version": "1.0.4.5-16",
+    "version": "1.0.4.5-17",
     "origin": "artix-world",
-    "sha256": "cf33aba43afcf8d0b2fb9ad778651cd3c5cb600723b1a21414b436156953e069",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libappimage-1.0.4.5-16-x86_64.pkg.tar.zst",
+    "sha256": "6c6d7c3e3cb6700f3672a8affbfec9d23a30dbf6078fc4124fe40a4038bb999e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libappimage-1.0.4.5-17-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -43442,10 +43458,10 @@
   },
   {
     "name": "libixion",
-    "version": "0.20.0-9",
+    "version": "0.20.0-10",
     "origin": "artix-world",
-    "sha256": "60b33032f38f45603afc9902376c5ccea35d603f0c15a1c88ffa2bbd3e9299aa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libixion-0.20.0-9-x86_64.pkg.tar.zst",
+    "sha256": "b2ff85dc3b90f2e17e9b238ed4241d05a41fc38baabf675672fd9fe2d64f1745",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libixion-0.20.0-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -44069,10 +44085,10 @@
   },
   {
     "name": "liblas",
-    "version": "1.8.1.r145+g33097f17-4",
+    "version": "1.8.1.r145+g33097f17-5",
     "origin": "artix-world",
-    "sha256": "6f87968096ebcdfd3926ed74a2c01df53c50cf77d9eaccf08bf62704efeaa448",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/liblas-1.8.1.r145+g33097f17-4-x86_64.pkg.tar.zst",
+    "sha256": "014084086c01fb46bf194dfc21ab367b9d068657e1246c0ca14c26fda9d54c8c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/liblas-1.8.1.r145+g33097f17-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -45435,10 +45451,10 @@
   },
   {
     "name": "liborcus",
-    "version": "0.21.0-8",
+    "version": "0.21.0-9",
     "origin": "artix-world",
-    "sha256": "82d8b53d3739973d3cb13bb12d8361b6e887fd78996536cb79de43abd1242d3f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/liborcus-0.21.0-8-x86_64.pkg.tar.zst",
+    "sha256": "799ca623c1515a67fcc3304f1e00789bc1865eeca47ad94c07330c8d10d920f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/liborcus-0.21.0-9-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libixion",
@@ -47334,10 +47350,10 @@
   },
   {
     "name": "libtorrent-rasterbar",
-    "version": "1:2.1.3-3",
+    "version": "1:2.1.3-3.1",
     "origin": "artix-world",
-    "sha256": "a088b7460b5b0dbd7c38fbab35a81ca7e3df4095faf1c86aaa62d4ef0d5c5123",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-rasterbar-1:2.1.3-3-x86_64.pkg.tar.zst",
+    "sha256": "54d4fc3af4f157ad379b6fdcf039a7b664e88244e18f56070eb71a02edc07790",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libtorrent-rasterbar-1:2.1.3-3.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -48004,10 +48020,10 @@
   },
   {
     "name": "libvpl",
-    "version": "2.17.0-1",
+    "version": "2.18.0-1",
     "origin": "artix-world",
-    "sha256": "18b48763e2292a29ae872d90ab69df8380c1475975fbe5765d4834cd968212dc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvpl-2.17.0-1-x86_64.pkg.tar.zst",
+    "sha256": "37883ead439bcaf94b6d3becf69aeca7b832090293b54b80eeb039f9ffe86a4e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libvpl-2.18.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "onevpl",
       "libvpl.so=2-64"
@@ -51698,10 +51714,10 @@
   },
   {
     "name": "maeparser",
-    "version": "1.3.3-7",
+    "version": "1.3.3-8",
     "origin": "artix-world",
-    "sha256": "cf2feda266416a16aa9783d5728d9beddd0afdf8c8fc17db8cf21a47397c76e1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/maeparser-1.3.3-7-x86_64.pkg.tar.zst",
+    "sha256": "519f4972de4aa86c7dc52374a6e634646d2913ce9105e1d2d072d9303f5fcfd4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/maeparser-1.3.3-8-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -53817,10 +53833,10 @@
   },
   {
     "name": "mimalloc",
-    "version": "3.7.3-1",
+    "version": "3.7.3-2",
     "origin": "artix-world",
-    "sha256": "ef888bc8cc30d22fc13724ea05b864103edf21bfb35d84b001e0210ff62c6cce",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mimalloc-3.7.3-1-x86_64.pkg.tar.zst",
+    "sha256": "1181e6c364ed5e314be2639bde75b144268de8bf03f206f9d2432a81497abfbb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mimalloc-3.7.3-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -54555,10 +54571,10 @@
   },
   {
     "name": "mold",
-    "version": "3.0.0-4",
+    "version": "3.1.0-1",
     "origin": "artix-world",
-    "sha256": "0c9c8399637ccc19098694d189fe9b7e874fc964ec4d768058e569b6a3551651",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mold-3.0.0-4-x86_64.pkg.tar.zst",
+    "sha256": "f70a05df0a11dba6867a6fe330d68185d24e55e3a09dd83537114601f3c0cef3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mold-3.1.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -55834,10 +55850,10 @@
   },
   {
     "name": "ncmpcpp",
-    "version": "0.10.1-9",
+    "version": "0.10.1-10",
     "origin": "artix-world",
-    "sha256": "7351975bff0db92eccf72676a11846affa5e673d98a0b1e197a2d73e80c4a812",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ncmpcpp-0.10.1-9-x86_64.pkg.tar.zst",
+    "sha256": "5664b813a8ccd1adf00bff4224b9f72c7a73c3ac4e10539a6c48ba887dd441fa",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ncmpcpp-0.10.1-10-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "curl",
@@ -55847,10 +55863,10 @@
       "fftw",
       "libfftw3.so=3-64",
       "boost-libs",
-      "libboost_filesystem.so=1.92.0-64",
-      "libboost_locale.so=1.92.0-64",
-      "libboost_program_options.so=1.92.0-64",
-      "libboost_thread.so=1.92.0-64",
+      "libboost_filesystem.so=1.93.0-64",
+      "libboost_locale.so=1.93.0-64",
+      "libboost_program_options.so=1.93.0-64",
+      "libboost_thread.so=1.93.0-64",
       "icu",
       "libicui18n.so=78-64",
       "libicuuc.so=78-64",
@@ -56960,10 +56976,10 @@
   },
   {
     "name": "nng",
-    "version": "1.12.4-2",
+    "version": "1.12.4-3",
     "origin": "artix-world",
-    "sha256": "82d6ddc081ccc79e84475f1240a157141686f4eef5bbd5b8e75ce686a961a888",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nng-1.12.4-2-x86_64.pkg.tar.zst",
+    "sha256": "f408d824fdb67b89f45fbbe744d48c1e397aa09b9dca07bc24bb0bf8897493f5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nng-1.12.4-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -59797,10 +59813,10 @@
   },
   {
     "name": "openvdb",
-    "version": "13.0.0-3",
+    "version": "13.0.0-4",
     "origin": "artix-world",
-    "sha256": "e8aea0c46ba2002f4ef77810eff06b0cd593836a46a5b10b310681a708693dcc",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvdb-13.0.0-3-x86_64.pkg.tar.zst",
+    "sha256": "2bc3348150cf49229c0730e414077a1bccb9f0165b704d8a62c8b418611bc055",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/openvdb-13.0.0-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -69950,10 +69966,10 @@
   },
   {
     "name": "povray",
-    "version": "2:3.7.0.10-24",
+    "version": "2:3.7.0.10-25",
     "origin": "artix-world",
-    "sha256": "efe0f47798a76bee9cafa6964b1ca8e4bae6fbe1d388234450d7d42f7bbda48f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/povray-2:3.7.0.10-24-x86_64.pkg.tar.zst",
+    "sha256": "747e13d10baca29e428e9b944e323b9f0004ad12d679f712c1b13d95618a9897",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/povray-2:3.7.0.10-25-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -70105,10 +70121,10 @@
   },
   {
     "name": "powerdns",
-    "version": "5.1.8-1",
+    "version": "5.1.8-2",
     "origin": "artix-world",
-    "sha256": "bf471d831f5f863a4e5c39eeea3303d29a73e7323669d2422c0a8a102118f83c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/powerdns-5.1.8-1-x86_64.pkg.tar.zst",
+    "sha256": "1b24f15090cdef950f421eba82c7fff87fe183098e6764794dba00073dd59409",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/powerdns-5.1.8-2-x86_64.pkg.tar.zst",
     "provides": [
       "pdns"
     ],
@@ -77153,10 +77169,10 @@
   },
   {
     "name": "python-gdal",
-    "version": "3.13.4-1",
+    "version": "3.13.4-2",
     "origin": "artix-world",
-    "sha256": "82c3a20ff5e421133be4bfded9a89e4c81a8955e4d7fcb71ed92c8dbd2d193ef",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-gdal-3.13.4-1-x86_64.pkg.tar.zst",
+    "sha256": "ffd63a1f79b8c92ef28019d72ebe137c7cabdc5371f462c9b70c8332c0ab0310",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-gdal-3.13.4-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gdal=3.13.4",
@@ -85034,10 +85050,10 @@
   },
   {
     "name": "python-pycuda",
-    "version": "2026.1-4",
+    "version": "2026.1-5",
     "origin": "artix-world",
-    "sha256": "d646c7d5af8b0c9dbd9904f1a0f94e064b7eb56a662eac942a350005fb8bf2d0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pycuda-2026.1-4-x86_64.pkg.tar.zst",
+    "sha256": "dc8e7dc214363ff2d053baba42a42ea6ef413e6309214e9123c31a47e0b802c7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-pycuda-2026.1-5-x86_64.pkg.tar.zst",
     "provides": [
       "pycuda-headers"
     ],
@@ -92574,10 +92590,10 @@
   },
   {
     "name": "python-vigra",
-    "version": "1.12.4-3",
+    "version": "1.12.4-4",
     "origin": "artix-world",
-    "sha256": "7d4ec9cc921e47218bbf0f7e47575e428c20716ab11932dfda1905dfd3d275f1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-vigra-1.12.4-3-x86_64.pkg.tar.zst",
+    "sha256": "6bc4edf5d25c3dea4808fa853cc1c611971337e372f32c4e5a28c771127f2ace",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-vigra-1.12.4-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "boost-libs",
@@ -103886,10 +103902,10 @@
   },
   {
     "name": "ruby-regexp_parser",
-    "version": "2.13.4-1",
+    "version": "2.14.0-1",
     "origin": "artix-world",
-    "sha256": "9e3fbd04279586b6d53928dd2c241fc439e6e3f75eac869e0e6387cf4773e137",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-regexp_parser-2.13.4-1-any.pkg.tar.zst",
+    "sha256": "02e2be52ca708db424909fbf470bed55c6b41ee3b6794bf7e7dc51ab9b7a61ea",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ruby-regexp_parser-2.14.0-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ruby"
@@ -107655,10 +107671,10 @@
   },
   {
     "name": "snapper",
-    "version": "0.13.2-2",
+    "version": "0.13.2-3",
     "origin": "artix-world",
-    "sha256": "33e8f70f7f240839f0bc3862cf2a890313b2a598a079268a8b9e2ca687a5bb8a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/snapper-0.13.2-2-x86_64.pkg.tar.zst",
+    "sha256": "91f6819b611bedefa6c945a30b61dad801c0a6032602a9f5b4646749b0f16993",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/snapper-0.13.2-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "btrfs-progs",
@@ -108035,10 +108051,10 @@
   },
   {
     "name": "soundconverter",
-    "version": "4.1.3-3",
+    "version": "4.2.2-1",
     "origin": "artix-world",
-    "sha256": "e94c674a6a389cb25545dc76bb37cdbc12a5bd77d88d0605df32bcf7dfadcca4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/soundconverter-4.1.3-3-any.pkg.tar.zst",
+    "sha256": "95d98c2d0cd8bbda5c3efdaef55036007b1970c7576ba9b2c28600577976ccfd",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/soundconverter-4.2.2-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gst-plugins-base",
@@ -108070,10 +108086,10 @@
   },
   {
     "name": "source-highlight",
-    "version": "3.1.9-19",
+    "version": "3.1.9-21",
     "origin": "artix-world",
-    "sha256": "5e16ecb5e9df75a9903348215d8ae456de9b636791318fb84655f6daca241db1",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/source-highlight-3.1.9-19-x86_64.pkg.tar.zst",
+    "sha256": "601b247ba4b2c71d79e0ba76ffc699664dffe79c94f23ca5de9e9a373ecbe0d6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/source-highlight-3.1.9-21-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -121550,10 +121566,10 @@
   },
   {
     "name": "vde2",
-    "version": "2.3.3-10",
+    "version": "2.3.3-11",
     "origin": "artix-world",
-    "sha256": "34e80343328a8a92452cfe7fe19a8ed94462e80b306fc6d84ab26c0827bcf694",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vde2-2.3.3-10-x86_64.pkg.tar.zst",
+    "sha256": "73ba1592084edd8b19ab0e1a06b8294f73632ef4709e9cc86ff734b6fd67fedb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vde2-2.3.3-11-x86_64.pkg.tar.zst",
     "provides": [
       "libvdehist.so=0-64",
       "libvdemgmt.so=0-64",
@@ -121748,10 +121764,10 @@
   },
   {
     "name": "vigra",
-    "version": "1.12.4-3",
+    "version": "1.12.4-4",
     "origin": "artix-world",
-    "sha256": "f3af97e2e7620ff603fd4758ca3835bd9b1c5fab6f2423b8d73b0fbe2e274200",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vigra-1.12.4-3-x86_64.pkg.tar.zst",
+    "sha256": "ac07a8cec94c9ecb81c3bcae31ed2dbf41c0daf5077cb310aaac3ecaed2016f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vigra-1.12.4-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -125156,10 +125172,10 @@
   },
   {
     "name": "webkit2gtk-4.1",
-    "version": "2.54.5-1",
+    "version": "2.54.6-1",
     "origin": "artix-world",
-    "sha256": "323b092e601663e9909e8198d4ea224fd4e67905d1fc2b33e93954b65716638a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/webkit2gtk-4.1-2.54.5-1-x86_64.pkg.tar.zst",
+    "sha256": "3cbbb80e89e884dce958ee9088039659a1df9e5f1ff41ce9cf0d22d5fc66837e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/webkit2gtk-4.1-2.54.6-1-x86_64.pkg.tar.zst",
     "provides": [
       "libjavascriptcoregtk-4.1.so=0-64",
       "libwebkit2gtk-4.1.so=0-64"
@@ -125229,10 +125245,10 @@
   },
   {
     "name": "webkitgtk-6.0",
-    "version": "2.54.5-1",
+    "version": "2.54.6-1",
     "origin": "artix-world",
-    "sha256": "d4b23dde61520da135a5a7c241c882e02ffa9a72187bc60035129d9e8f4321ef",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/webkitgtk-6.0-2.54.5-1-x86_64.pkg.tar.zst",
+    "sha256": "01383fdd9cae39e1d125fd27e037f8bd4b0bf3edd9549b9d5a1af98453251639",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/webkitgtk-6.0-2.54.6-1-x86_64.pkg.tar.zst",
     "provides": [
       "libjavascriptcoregtk-6.0.so=1-64",
       "libwebkitgtk-6.0.so=4-64"
@@ -126098,12 +126114,12 @@
   },
   {
     "name": "wolfssl",
-    "version": "5.9.4-1",
+    "version": "5.9.6-1",
     "origin": "artix-world",
-    "sha256": "6f071a302feaac1373452e2463a867dd96ea6b05f966e6a1a21b187188075c37",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wolfssl-5.9.4-1-x86_64.pkg.tar.zst",
+    "sha256": "ba6bc1cfe17ce2d35fc71bd2cf8d3b5841665fd077249d32b6ad829737cb40f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/wolfssl-5.9.6-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libwolfssl.so=46-64"
+      "libwolfssl.so=47-64"
     ],
     "depends": [
       "glibc"
