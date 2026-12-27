@@ -1300,10 +1300,10 @@
   },
   {
     "name": "egummiboot",
-    "version": "262.2-4",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "11b65a43d5e954a5a52b8e3bfbfd0237c8ebc11947c548940ee9682eb3490354",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/egummiboot-262.2-4-x86_64.pkg.tar.zst",
+    "sha256": "50afaaac1742025ba4191d0e977a2cda9992792ec54d9df874760b16d701e599",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/egummiboot-263-1-x86_64.pkg.tar.zst",
     "provides": [
       "gummiboot"
     ],
@@ -1425,10 +1425,10 @@
   },
   {
     "name": "eshutdown",
-    "version": "262.2-4",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "30aac76751e39854fa3dead630bc448bfa081cb0722df57709c0ecdd008e0a8d",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/eshutdown-262.2-4-x86_64.pkg.tar.zst",
+    "sha256": "067677dc7feb18579428b397763b8660fa8a5ae081e08860a1611bb43c7dfc12",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/eshutdown-263-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -1439,10 +1439,10 @@
   },
   {
     "name": "esysusers",
-    "version": "262.2-4",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "4586788ca19309c1b2154b4baa7f5962eec20d6f1cafaa1dc8a20edff1380c81",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/esysusers-262.2-4-x86_64.pkg.tar.zst",
+    "sha256": "3c964e8bb849ca58a9bdc0e04d1750a6d0d0f13e3587626f05c5c50d1ba4dc7c",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/esysusers-263-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -1453,10 +1453,10 @@
   },
   {
     "name": "etmpfiles",
-    "version": "262.2-4",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "95f922c03b98215981fdb70077e74516c3f024ed5a81e1ef09fd1642ddd0c97a",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/etmpfiles-262.2-4-x86_64.pkg.tar.zst",
+    "sha256": "09366b5f0f015b788ef0c921fb95548bca7ed3f7515b647e6fd7827784a6442f",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/etmpfiles-263-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -1489,15 +1489,15 @@
   },
   {
     "name": "eukify",
-    "version": "262.2-4",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "13c300a153d6d3e59e3649b0aba7ed1d7cff9f834780d3db176e8b0d5db1fcfb",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/eukify-262.2-4-x86_64.pkg.tar.zst",
+    "sha256": "b0fd889b713477cff9c95951959dcef818e8e0c366ef8f355dc3cb30cdcfcb14",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/eukify-263-1-x86_64.pkg.tar.zst",
     "provides": [
       "ukify"
     ],
     "depends": [
-      "egummiboot=262.2",
+      "egummiboot=263",
       "binutils",
       "python",
       "python-cryptography",
@@ -1657,13 +1657,13 @@
   },
   {
     "name": "gc",
-    "version": "8.2.12-1",
+    "version": "8.2.12-2",
     "origin": "artix-system",
-    "sha256": "dccbe4116d5b1e6e834fc552488cc4fb670a0acb3f1cd9b2d26ebe8708d6ae4b",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/gc-8.2.12-1-x86_64.pkg.tar.zst",
+    "sha256": "5152587fe7fd43ef8376baa74b7daaee5d459d1a1a154eb9a8e5f794d2025b8e",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/gc-8.2.12-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "gcc-libs"
+      "libstdc++"
     ],
     "optdepends": [],
     "conflicts": []
@@ -2496,10 +2496,10 @@
   },
   {
     "name": "iproute2",
-    "version": "7.3.0-1",
+    "version": "7.4.0-1",
     "origin": "artix-system",
-    "sha256": "9e0dc4e8dac2a2979061a454a5d26b1a9aa1f42b612895a0920f03b11b3a12bb",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/iproute2-7.3.0-1-x86_64.pkg.tar.zst",
+    "sha256": "96ac709b4e7a6d2fa1344a4047ed863da23d8b16dd66e229739b6d4b764c1519",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/iproute2-7.4.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "iproute"
     ],
@@ -3048,10 +3048,10 @@
   },
   {
     "name": "libarchive",
-    "version": "3.8.11-2",
+    "version": "3.8.12-2",
     "origin": "artix-system",
-    "sha256": "c376289b714fdea8f463c218a649bb67215d78641d6e2115a9cb9cbc8baa3d28",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libarchive-3.8.11-2-x86_64.pkg.tar.zst",
+    "sha256": "aa7b60c44b1c59863af17fa48ccb5a553dcad242e48a1a75914571396ff1fe4e",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libarchive-3.8.12-2-x86_64.pkg.tar.zst",
     "provides": [
       "libarchive.so=13-64"
     ],
@@ -3827,10 +3827,10 @@
   },
   {
     "name": "libnl",
-    "version": "3.12.0-1",
+    "version": "3.12.0-2",
     "origin": "artix-system",
-    "sha256": "4b238347b0ae2149e9e26c00786f868d73799d6399ec0299bb7145570438d805",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libnl-3.12.0-1-x86_64.pkg.tar.zst",
+    "sha256": "fa62eab4f2f6b5d74175d128f69b06afc7ba586c3d81fe995c8ac671138cbd7a",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libnl-3.12.0-2-x86_64.pkg.tar.zst",
     "provides": [
       "libnl-3.so=200-64",
       "libnl-cli-3.so=200-64",
@@ -3842,7 +3842,8 @@
     ],
     "depends": [
       "glibc",
-      "gcc-libs"
+      "libgcc",
+      "libgcc_s.so=1-64"
     ],
     "optdepends": [],
     "conflicts": []
@@ -4132,10 +4133,10 @@
   },
   {
     "name": "libudev",
-    "version": "262.2-1",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "afea7c184e9f8baf39593de1247c6cfa5f1908d67a14de15a0bd06f0ff07bcb2",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libudev-262.2-1-x86_64.pkg.tar.zst",
+    "sha256": "2edac9ad56a967a9da2e31b263a092f081bd3c2419557dfc0a91cc67fc416d6b",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/libudev-263-1-x86_64.pkg.tar.zst",
     "provides": [
       "libudev.so=1-64"
     ],
@@ -4312,10 +4313,10 @@
   },
   {
     "name": "linux-api-headers",
-    "version": "7.3-1",
+    "version": "7.4-1",
     "origin": "artix-system",
-    "sha256": "414d10df9406bb814e2a7e35c595375d827c4e5feca08679d111d3a0dc82951a",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/linux-api-headers-7.3-1-x86_64.pkg.tar.zst",
+    "sha256": "473e69582322a95accf233ff823a1db10430121673cf912e1fe85a1846f98dbe",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/linux-api-headers-7.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -6794,10 +6795,10 @@
   },
   {
     "name": "udev",
-    "version": "262.2-1",
+    "version": "263-1",
     "origin": "artix-system",
-    "sha256": "2358d83fff139d1ee03f4f4035e0c890c537a268d4ceb2a289cb0d692024d442",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/udev-262.2-1-x86_64.pkg.tar.zst",
+    "sha256": "4bd33c207abbe0773e3de352edcef881aa8f8c6e57af8e03c7c3812f93ffe057",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/udev-263-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -6807,7 +6808,7 @@
       "hwdata",
       "kbd",
       "kmod",
-      "libudev=262.2",
+      "libudev=263",
       "util-linux"
     ],
     "optdepends": [
@@ -7002,10 +7003,10 @@
   },
   {
     "name": "wpa_supplicant",
-    "version": "2:2.12-2",
+    "version": "2:2.12.2-1",
     "origin": "artix-system",
-    "sha256": "676b4ec933d065271e1f1d49a0c9f395f78afe9d647f5a3e32fea101b68b054e",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/wpa_supplicant-2:2.12-2-x86_64.pkg.tar.zst",
+    "sha256": "2a48a65c81ebd54e7f41e55c4f0a6d55731de81c317e3ca0585c70668a83996e",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/wpa_supplicant-2:2.12.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -7093,10 +7094,10 @@
   },
   {
     "name": "xfsprogs",
-    "version": "7.2.1-1",
+    "version": "7.3.0-1",
     "origin": "artix-system",
-    "sha256": "2323461bbd7cb86b53d42585f0c3751137870ae66977d1892a3f7fc97e9d4be1",
-    "url": "https://mirror2.artixlinux.org/system/os/x86_64/xfsprogs-7.2.1-1-x86_64.pkg.tar.zst",
+    "sha256": "6644e79c92e481363b371974c917605fbaf79ddffecd98ae347a44b1022b4065",
+    "url": "https://mirror2.artixlinux.org/system/os/x86_64/xfsprogs-7.3.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "device-mapper",
