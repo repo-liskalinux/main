@@ -1956,10 +1956,10 @@
   },
   {
     "name": "appmenu-glib-translator",
-    "version": "26.11.1-2",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "17b911f28d37820b47a8433f9d7edb42b6e61f4f977270eaabf807b7c34b6993",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-glib-translator-26.11.1-2-x86_64.pkg.tar.zst",
+    "sha256": "cd81fb43f4285bd45d242207444284d9581bed60183fd1e9d5800cacbece86c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-glib-translator-26.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "gdk-pixbuf2",
@@ -1972,10 +1972,10 @@
   },
   {
     "name": "appmenu-gtk-module",
-    "version": "26.11.1-2",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "49143bf1bf91b081bd302c38703594b889d0d439bbd3b97b11f60d5c62411546",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.11.1-2-x86_64.pkg.tar.zst",
+    "sha256": "4b5ca1f12d818d0c50e951b6c6a39032674de4b1bea8c373562cfca5eac02b35",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
@@ -7373,10 +7373,10 @@
   },
   {
     "name": "cherrytree",
-    "version": "1.7.2-1",
+    "version": "1.7.3-1",
     "origin": "artix-world",
-    "sha256": "51ce8198420fafb4c4375687e6d7962ee8637a58e6b33eef262ef060d35c3c45",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cherrytree-1.7.2-1-x86_64.pkg.tar.zst",
+    "sha256": "b7d4893a303ecbfb1daee384432737dbfadf8e0dba05e44952719e145d558021",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cherrytree-1.7.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "atkmm",
@@ -7404,7 +7404,9 @@
       "uchardet",
       "vte3"
     ],
-    "optdepends": [],
+    "optdepends": [
+      "webp-pixbuf-loader: WebP image support"
+    ],
     "conflicts": []
   },
   {
@@ -7901,10 +7903,10 @@
   },
   {
     "name": "clinfo",
-    "version": "3.0.25.02.14-1",
+    "version": "3.1.26.09.26-1",
     "origin": "artix-world",
-    "sha256": "08e618e8fa886adb55694a22866a019b25da8b20b45600678f62ab522fb3791f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clinfo-3.0.25.02.14-1-x86_64.pkg.tar.zst",
+    "sha256": "e91b576c6a077febe8619dad1fbe30ca3e4c809b8a58d87909b5d3c51f191e7c",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/clinfo-3.1.26.09.26-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "opencl-icd-loader"
@@ -8101,10 +8103,10 @@
   },
   {
     "name": "cmocka",
-    "version": "2.0.4-1",
+    "version": "2.0.5-1",
     "origin": "artix-world",
-    "sha256": "f7342db5e9d66f7cb331098927f3a7cbad6c16041aa99b769e4a82829bf6509f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cmocka-2.0.4-1-x86_64.pkg.tar.zst",
+    "sha256": "0da2dc7de9fb7cdb4e01a6420ad39f6fa70155679bfa0fce879070a4b99e50ed",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cmocka-2.0.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -16321,10 +16323,10 @@
   },
   {
     "name": "freerdp",
-    "version": "2:3.33.1-2",
+    "version": "2:3.35.0-1",
     "origin": "artix-world",
-    "sha256": "5a214c84843cf87e72bf4a4003a4b3b3e72926000cb6e0289e1bf6adecf4e1a2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freerdp-2:3.33.1-2-x86_64.pkg.tar.zst",
+    "sha256": "2bdf0ada4a86bac54181a47b9dce29c914bb1c74e4185d253b8da78aef85cc6b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/freerdp-2:3.35.0-1-x86_64.pkg.tar.zst",
     "provides": [
       "libfreerdp-client3.so=3-64",
       "libfreerdp-server-proxy3.so=3-64",
@@ -46521,13 +46523,12 @@
   },
   {
     "name": "librist",
-    "version": "0.2.21-1",
+    "version": "0.2.21-2",
     "origin": "artix-world",
-    "sha256": "436296f093b906afdb18f17261c21054c9526def5b2fa43d28cf4d15a40e96c4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.21-1-x86_64.pkg.tar.zst",
+    "sha256": "f245d523a487c6f3166c975ea17424d86a81a10f4bf1525d2681faa3e9c8d102",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.21-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "cjson",
       "glibc",
       "libmicrohttpd",
       "lz4",
