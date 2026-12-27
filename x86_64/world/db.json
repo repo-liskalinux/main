@@ -6195,10 +6195,10 @@
   },
   {
     "name": "brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "2d10e4f8ed49271e8cbf2ebbab3d1b5d3a7744e6becb5fa8e0a23c7d18979bba",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "fca54cda10ebfc7d0ac3dc743f8f485e7cd404ec72499f91d7527a6edbeae592",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [
       "libbrlapi.so=0.8-64"
     ],
@@ -6322,10 +6322,10 @@
   },
   {
     "name": "brltty-udev-generic",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "cd12ce74d05ba259e0112c080a5cd853885796145e0c0cf4256a1a3fa3eba083",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-udev-generic-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "f8d1dd4ca35647ae5d8e8f45569ae80ddcf9758c710bfbfcaa0d9fce370a106b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/brltty-udev-generic-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1"
@@ -11942,10 +11942,10 @@
   },
   {
     "name": "dracut-brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "d5804aa4a6be5b09a298d351202373192c417f21823fbda3e31cbdd37e00d8a8",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dracut-brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "1681ab1a7485a34cf0727dc9928388bfc5e61e1f1276e6cc493e9836b1d05856",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/dracut-brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -21030,21 +21030,6 @@
     "conflicts": []
   },
   {
-    "name": "gnome-video-effects",
-    "version": "1:0.6.0-2",
-    "origin": "artix-world",
-    "sha256": "7db61a2dd0462c0bb1c37126ffad34a6b9c8f041f04e22768fc6b222cdb61d86",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-video-effects-1:0.6.0-2-any.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "frei0r-plugins",
-      "gst-plugins-bad",
-      "gst-plugins-good"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
     "name": "gnome-weather",
     "version": "50.0-2",
     "origin": "artix-world",
@@ -25680,10 +25665,10 @@
   },
   {
     "name": "highlight",
-    "version": "4.22-1",
+    "version": "4.23-1",
     "origin": "artix-world",
-    "sha256": "0673b627e68212903c6e5b56b703ad2756a902a37b85d5fc96cd6611973f8307",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-4.22-1-x86_64.pkg.tar.zst",
+    "sha256": "6f2d226f8dde2298368320b15c62e4a57f849110dcaf36ffb9606994fb26a6e6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-4.23-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lua"
@@ -25693,10 +25678,10 @@
   },
   {
     "name": "highlight-gui",
-    "version": "4.22-1",
+    "version": "4.23-1",
     "origin": "artix-world",
-    "sha256": "065815c412767687ec78aad62938dca7542b6923260df05a3e5e6b3ae3d8c6e7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-gui-4.22-1-x86_64.pkg.tar.zst",
+    "sha256": "8136c9ee0e57ef474aa376d0bf3e9cc00b0ad576d12d2d96a6b16adf63afc224",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-gui-4.23-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "qt6-base",
@@ -25708,10 +25693,10 @@
   },
   {
     "name": "highlight-perl",
-    "version": "4.22-1",
+    "version": "4.23-1",
     "origin": "artix-world",
-    "sha256": "85f7a00b64562d0785082133972dca5cfd0215235ba4ee549c256a2fe1a6fcc0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-perl-4.22-1-x86_64.pkg.tar.zst",
+    "sha256": "57667c7f8df8be6af59989892bd2e768d88d0c9f617c0f860ac3fa63ccec3bdc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/highlight-perl-4.23-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "highlight",
@@ -29305,10 +29290,10 @@
   },
   {
     "name": "java-brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "33ac97b06e61575ef8a452e3a7b85d4c6e3d9197a3e87f87d1964910ffa810f7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "84c07b101722064f42ae4b9709880d0d93895211bdbf7f8beb64d68367962c73",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/java-brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -42702,10 +42687,10 @@
   },
   {
     "name": "libgpod",
-    "version": "0.8.3-20",
+    "version": "0.8.3-21",
     "origin": "artix-world",
-    "sha256": "e152b1696e358a5ce2af568be550a7d4f06112bc64bcfcda2b200f8efa53c9c6",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgpod-0.8.3-20-x86_64.pkg.tar.zst",
+    "sha256": "a52d25a5649ed4193b4097f15dd7e6cd9858c5956a8efe70b9abd8e7d8d91524",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libgpod-0.8.3-21-x86_64.pkg.tar.zst",
     "provides": [
       "libgpod.so=4-64"
     ],
@@ -57983,10 +57968,10 @@
   },
   {
     "name": "ocaml-brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "e08e8833700513e5f7ebb83f63cb73bc3f19a0cb7c27e31302431f34d307ff0c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "c818b7ea3bc10e730f5066aefb527cf16117721e028f666809c1634fa3fcdcc5",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/ocaml-brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -73268,10 +73253,10 @@
   },
   {
     "name": "python-brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "6fd5ddff41a77a25982cfacd26ef0782031424815dc2ade8e104db1ff167cf99",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "bcf0658e79bb33a5e606f17535c19966c4fa39e851cd4765a3b60901bd80aa09",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/python-brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
@@ -99443,10 +99428,10 @@
   },
   {
     "name": "rocblas",
-    "version": "10.2-2",
+    "version": "10.2-3",
     "origin": "artix-world",
-    "sha256": "dda5a5ade8e73d6f24b3e8b96ff4a28bc66ee43ee20cdf6d7996f3481366e729",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocblas-10.2-2-x86_64.pkg.tar.zst",
+    "sha256": "23d7e67bce5fbc075eff168fe3c05aff69aafbce0c36448342de7e3617edafa6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocblas-10.2-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cblas",
@@ -110435,10 +110420,10 @@
   },
   {
     "name": "tcl-brltty",
-    "version": "6.9.1-4",
+    "version": "6.9.1-5",
     "origin": "artix-world",
-    "sha256": "9d12ac8ffc11680e6a0eff9675d178531e8ed33a3b14bc18da132fe2273fb95d",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tcl-brltty-6.9.1-4-x86_64.pkg.tar.zst",
+    "sha256": "aec2c83b7e9eb511d76bfacd9287d44ee37a8cb5b139bd7a5ce475b023cc7b07",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/tcl-brltty-6.9.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "brltty=6.9.1",
