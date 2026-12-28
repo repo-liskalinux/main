@@ -16461,10 +16461,10 @@
   },
   {
     "name": "frei0r-plugins",
-    "version": "3.9.2-1",
+    "version": "3.10.0-1",
     "origin": "artix-world",
-    "sha256": "8f5704a6f0181a925348d34a8a181011108e98c6c716098e93b1d61480041001",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.9.2-1-x86_64.pkg.tar.zst",
+    "sha256": "3822be25f55b82c50eee3c6fd5b888965d8330c0497e24ae1e507a25be3c919a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/frei0r-plugins-3.10.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -26916,12 +26916,12 @@
   },
   {
     "name": "hyprgraphics",
-    "version": "0.8.0-1",
+    "version": "0.9.0-1",
     "origin": "artix-world",
-    "sha256": "f47efdce8fcceaf4649df6bb00f17176b551cb52cb73dbf9abc9660096a7c07c",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprgraphics-0.8.0-1-x86_64.pkg.tar.zst",
+    "sha256": "69b0f712af6ebd0c61a99963ee6f9fd8c3182dcd675a5e08cddeb543bd8e9cd0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprgraphics-0.9.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libhyprgraphics.so=7-64"
+      "libhyprgraphics.so=8-64"
     ],
     "depends": [
       "cairo",
@@ -26973,10 +26973,10 @@
   },
   {
     "name": "hyprland",
-    "version": "0.57.2-5",
+    "version": "0.57.2-6",
     "origin": "artix-world",
-    "sha256": "8d65e00d1691fa57eb934c6f6d6b96345dc2e8b703a726d2d7b04c647ff0c9d5",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-0.57.2-5-x86_64.pkg.tar.zst",
+    "sha256": "477374fde98e38af1d8845aa14f0894707ca1bba0144bf1cf0146b89c63350a3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-0.57.2-6-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -27035,7 +27035,7 @@
       "libgio-2.0.so=0-64",
       "libgobject-2.0.so=0-64",
       "libhyprcursor.so=0-64",
-      "libhyprgraphics.so=7-64",
+      "libhyprgraphics.so=8-64",
       "libhyprlang.so",
       "libhyprutils.so=13-64",
       "libhyprwire.so=3-64",
@@ -27060,10 +27060,10 @@
   },
   {
     "name": "hyprland-guiutils",
-    "version": "0.2.2-8",
+    "version": "0.2.2-9",
     "origin": "artix-world",
-    "sha256": "58ea0389d68aaafe3be44d1c67e64fa2ec906c3f77d049d315ca6ad84330d091",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-guiutils-0.2.2-8-x86_64.pkg.tar.zst",
+    "sha256": "23fbdb660eb4500faa488cbd81f633776af260ffe091006c04f630b99d047b41",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprland-guiutils-0.2.2-9-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -27071,7 +27071,7 @@
       "glibc",
       "hyprlang",
       "hyprtoolkit",
-      "libhyprtoolkit.so=8-64",
+      "libhyprtoolkit.so=9-64",
       "hyprutils",
       "libhyprutils.so=13-64",
       "libdrm",
@@ -27168,10 +27168,10 @@
   },
   {
     "name": "hyprlock",
-    "version": "0.9.8-1",
+    "version": "0.9.8-2",
     "origin": "artix-world",
-    "sha256": "d7f3bbc5bc1e816b216def003d6c5f06deccf9935bef05968fd27eccc5d83d7a",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlock-0.9.8-1-x86_64.pkg.tar.zst",
+    "sha256": "6d36f07634d947a3e34550ea861f5dd35123fa13a0ad549afbb8c17bc17872dc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprlock-0.9.8-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "cairo",
@@ -27190,7 +27190,7 @@
       "sdbus-cpp",
       "wayland",
       "wayland-protocols",
-      "libhyprgraphics.so=7-64",
+      "libhyprgraphics.so=8-64",
       "libhyprlang.so=2-64",
       "libhyprutils.so=13-64",
       "libEGL.so=1-64",
@@ -27205,10 +27205,10 @@
   },
   {
     "name": "hyprpaper",
-    "version": "0.8.5-6",
+    "version": "0.8.5-7",
     "origin": "artix-world",
-    "sha256": "9b3aa33bfbb3aa517a5c5efae0e3193318469aa4600bf8f7d4265818a8993bba",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpaper-0.8.5-6-x86_64.pkg.tar.zst",
+    "sha256": "ec3586571443234d3063c476d53b3b86a5ad786673d3aef98e74fbb078572da6",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpaper-0.8.5-7-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "file",
@@ -27225,7 +27225,7 @@
       "libgcc_s.so=1-64",
       "libstdc++.so=6-64",
       "libhyprlang.so=2-64",
-      "libhyprtoolkit.so=8-64",
+      "libhyprtoolkit.so=9-64",
       "libhyprutils.so=13-64",
       "libhyprwire.so=3-64",
       "libGLESv2.so"
@@ -27256,10 +27256,10 @@
   },
   {
     "name": "hyprpm",
-    "version": "0.57.2-5",
+    "version": "0.57.2-6",
     "origin": "artix-world",
-    "sha256": "79a1bad7b48a21076eefb24b71c75edbee46a1119a86487cfe0a515529996a3b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpm-0.57.2-5-x86_64.pkg.tar.zst",
+    "sha256": "13bd1b09450eb57724c6cfcee42ed124aaeaec7519e9c1e498f91e754487e88a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpm-0.57.2-6-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -27281,10 +27281,10 @@
   },
   {
     "name": "hyprpolkitagent",
-    "version": "0.2.0-5",
+    "version": "0.2.0-6",
     "origin": "artix-world",
-    "sha256": "2d93e288b612f6268df203decea5600929cf51c720c6ec2aeb57465777a61cfe",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpolkitagent-0.2.0-5-x86_64.pkg.tar.zst",
+    "sha256": "2987aeee04f6edc13da3e7a30e24378f07a04f98947cce6a8200cb86a4e168ee",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpolkitagent-0.2.0-6-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
@@ -27304,17 +27304,17 @@
   },
   {
     "name": "hyprpwcenter",
-    "version": "0.1.2-13",
+    "version": "0.1.2-14",
     "origin": "artix-world",
-    "sha256": "6c8c6a28e65bd0c7309f5a43a6ae2989013602a2861d32f0f21f9616fa502fbe",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpwcenter-0.1.2-13-x86_64.pkg.tar.zst",
+    "sha256": "6fe0a08ca05ae86c22614f370493418be2c35a361ae147cd85135dedbeba56c7",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprpwcenter-0.1.2-14-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "libgcc",
       "libstdc++",
       "glibc",
       "hyprtoolkit",
-      "libhyprtoolkit.so=8-64",
+      "libhyprtoolkit.so=9-64",
       "hyprutils",
       "libhyprutils.so=13-64",
       "libdrm",
@@ -27393,12 +27393,12 @@
   },
   {
     "name": "hyprtoolkit",
-    "version": "0.8.0-1",
+    "version": "0.9.0-1",
     "origin": "artix-world",
-    "sha256": "6318fa40116b8e07833f9bd625b0d69e679aec517dbda8d1b64f21c9a9d8cf95",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprtoolkit-0.8.0-1-x86_64.pkg.tar.zst",
+    "sha256": "30e5ce5fe3ec2faceeae7671cbc2435907baacdb73d00695e25270ca5b84fc46",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/hyprtoolkit-0.9.0-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libhyprtoolkit.so=8-64"
+      "libhyprtoolkit.so=9-64"
     ],
     "depends": [
       "libgcc",
@@ -27407,12 +27407,12 @@
       "aquamarine",
       "libaquamarine.so=15-64",
       "cairo",
-      "libcairo.so=2-64",
+      "libcairo.so",
       "glib2",
       "libglib-2.0.so=0-64",
       "glibc",
       "hyprgraphics",
-      "libhyprgraphics.so=7-64",
+      "libhyprgraphics.so=8-64",
       "hyprlang",
       "libhyprlang.so=2-64",
       "hyprutils",
@@ -55136,10 +55136,10 @@
   },
   {
     "name": "mtr",
-    "version": "0.96-1",
+    "version": "0.97-1",
     "origin": "artix-world",
-    "sha256": "6598052391ff5312568e44aeb866cbd1ccb0d0d4dd3e6ac89201af70c09e8f51",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mtr-0.96-1-x86_64.pkg.tar.zst",
+    "sha256": "a9570519b5fdc2fec652a9202222591c16f7e9d9cc1ddfbbb90353acb9df6504",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mtr-0.97-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -55155,12 +55155,12 @@
   },
   {
     "name": "mtr-gtk",
-    "version": "0.96-1",
+    "version": "0.97-1",
     "origin": "artix-world",
-    "sha256": "5b28d3a0c81781dc4d274aedb589c64f7ec9cbb7bdef0e61e49453a372eb76d2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mtr-gtk-0.96-1-x86_64.pkg.tar.zst",
+    "sha256": "2427895cc035c8f6d0e0e60340ce2974b33e1e4e05b3e290e2d91626513e0e87",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/mtr-gtk-0.97-1-x86_64.pkg.tar.zst",
     "provides": [
-      "mtr=0.96"
+      "mtr=0.97"
     ],
     "depends": [
       "gdk-pixbuf2",
@@ -99860,10 +99860,10 @@
   },
   {
     "name": "rocsparse",
-    "version": "10.2-3",
+    "version": "10.2-4",
     "origin": "artix-world",
-    "sha256": "2263c1bc1a97ddf033ceca7252ae6146d1897db0c1adf9c209ea057bf0912a35",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocsparse-10.2-3-x86_64.pkg.tar.zst",
+    "sha256": "815a3e3da658112e616f19aa7b77f5f322c0b7ffb9aae43487d69103347ca106",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/rocsparse-10.2-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "rocm-core",
@@ -126872,10 +126872,10 @@
   },
   {
     "name": "xdg-desktop-portal-hyprland",
-    "version": "1.5.0-3",
+    "version": "1.5.0-4",
     "origin": "artix-world",
-    "sha256": "b25d7e15f6fc6ad6530e938216aa5aac906d676527db3e8eb22b7ec9d3fd04ee",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xdg-desktop-portal-hyprland-1.5.0-3-x86_64.pkg.tar.zst",
+    "sha256": "6be7f93c214198ed6fb1a7bb86f3380d94bbf136934ebfdffdd841fa4354cd9a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xdg-desktop-portal-hyprland-1.5.0-4-x86_64.pkg.tar.zst",
     "provides": [
       "xdg-desktop-portal-impl"
     ],
