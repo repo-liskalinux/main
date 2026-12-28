@@ -25146,10 +25146,10 @@
   },
   {
     "name": "monero",
-    "version": "0.18.5.4-3",
+    "version": "0.18.5.5-1",
     "origin": "artix-galaxy",
-    "sha256": "674315f24a1069df15b886e55053b45e0558256a504790243d7d0db1d5a9e2f4",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/monero-0.18.5.4-3-x86_64.pkg.tar.zst",
+    "sha256": "2041f4a95ae827b0dfb134e98971513bde6ba8d8652376ea19b165f93a1aea95",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/monero-0.18.5.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -25173,10 +25173,10 @@
   },
   {
     "name": "monero-gui",
-    "version": "0.18.5.4-3.1",
+    "version": "0.18.5.5-1",
     "origin": "artix-galaxy",
-    "sha256": "d6c8646e4ff3059e40ee9eb79ca4a00786ec60f3751be9597c4bb51a2874212e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/monero-gui-0.18.5.4-3.1-x86_64.pkg.tar.zst",
+    "sha256": "17fbcc8d0574bec07afb4fe642ac20a9631ce0cfdebbb4b9af91768afa013c17",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/monero-gui-0.18.5.5-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -29878,10 +29878,10 @@
   },
   {
     "name": "python-pivy",
-    "version": "1:0.6.11-2.1",
+    "version": "1:0.6.12-1",
     "origin": "artix-galaxy",
-    "sha256": "b26f770a4bb312c10603e8de77268463494642a4c7982afcad566219f9e4bdce",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-pivy-1:0.6.11-2.1-x86_64.pkg.tar.zst",
+    "sha256": "b0b1ceab175fc7ffb4bfb1635d2b7a5b1055115fd934555c732a296c140aaf89",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/python-pivy-1:0.6.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -30958,10 +30958,10 @@
   },
   {
     "name": "quickjs-ng",
-    "version": "0.18.0-1",
+    "version": "0.19.0-1",
     "origin": "artix-galaxy",
-    "sha256": "231a095846710fd6f100a55013ad5fd31352676af7f0d91ba86322bfeaadaf09",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/quickjs-ng-0.18.0-1-x86_64.pkg.tar.zst",
+    "sha256": "3ec45d5d8df07c6126f9f020880d135ee24077b7a7e18fef506b375fc7a3671c",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/quickjs-ng-0.19.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -37757,17 +37757,19 @@
   },
   {
     "name": "waypipe",
-    "version": "0.11.3-1",
+    "version": "0.11.4-1.1",
     "origin": "artix-galaxy",
-    "sha256": "10431d6c14378ba339415cbb4496bb552abd5cbb86bb404bc2073e3ec5ffda58",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/waypipe-0.11.3-1-x86_64.pkg.tar.zst",
+    "sha256": "72c4b646169cf42ebfb288b7588df173ee4dd1c1b94dfb37687ec7c100853d8a",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/waypipe-0.11.4-1.1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lz4",
       "zstd",
       "vulkan-icd-loader",
       "mesa",
-      "ffmpeg"
+      "ffmpeg",
+      "libgcc",
+      "glibc"
     ],
     "optdepends": [
       "openssh: recommended transport"

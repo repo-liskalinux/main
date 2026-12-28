@@ -6925,21 +6925,21 @@
   },
   {
     "name": "capnproto",
-    "version": "1.5.0-2",
+    "version": "1.6.1-1",
     "origin": "artix-world",
-    "sha256": "8ca6475324b1f7fe6ecf26ac42ec2aace7408e684e019cb61ba3cf24088830fe",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/capnproto-1.5.0-2-x86_64.pkg.tar.zst",
+    "sha256": "d17079369822c0f9734cedac8a0e51695adb8637d2cb6ddc5993657f17dcabf4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/capnproto-1.6.1-1-x86_64.pkg.tar.zst",
     "provides": [
-      "libcapnp.so=1.5.0-64",
-      "libcapnp-json.so=1.5.0-64",
-      "libcapnp-rpc.so=1.5.0-64",
-      "libcapnpc.so=1.5.0-64",
-      "libkj-async.so=1.5.0-64",
-      "libkj-gzip.so=1.5.0-64",
-      "libkj-http.so=1.5.0-64",
-      "libkj-test.so=1.5.0-64",
-      "libkj-tls.so=1.5.0-64",
-      "libkj.so=1.5.0-64"
+      "libcapnp.so=1.6.1-64",
+      "libcapnp-json.so=1.6.1-64",
+      "libcapnp-rpc.so=1.6.1-64",
+      "libcapnpc.so=1.6.1-64",
+      "libkj-async.so=1.6.1-64",
+      "libkj-gzip.so=1.6.1-64",
+      "libkj-http.so=1.6.1-64",
+      "libkj-test.so=1.6.1-64",
+      "libkj-tls.so=1.6.1-64",
+      "libkj.so=1.6.1-64"
     ],
     "depends": [
       "glibc",
@@ -7954,10 +7954,10 @@
   },
   {
     "name": "cloc",
-    "version": "2.10-1",
+    "version": "2.12-1",
     "origin": "artix-world",
-    "sha256": "f8c980e4a6f28afaebc85e03f9e7e42716552bbbe9be93fdbeea945c5fe2cbe7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloc-2.10-1-any.pkg.tar.zst",
+    "sha256": "ab899bea0e8f2cf2232690598b9d96be81b666c311bcc20e9b2e9d77bd4a53fe",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cloc-2.12-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [
       "perl",
@@ -9353,10 +9353,10 @@
   },
   {
     "name": "crun",
-    "version": "1.31-1",
+    "version": "1.32-3.1",
     "origin": "artix-world",
-    "sha256": "0fde30ae13f9a41e2c6d5572de0f39d6ca9f6f84c1d9ebfbd0c61dca4e276e01",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/crun-1.31-1-x86_64.pkg.tar.zst",
+    "sha256": "fc0585aed59ffc65ec0a7b9cb5928c88ad386ae1eb744aa56ace63c400d8a27b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/crun-1.32-3.1-x86_64.pkg.tar.zst",
     "provides": [
       "oci-runtime"
     ],
@@ -24996,17 +24996,17 @@
   },
   {
     "name": "gvim",
-    "version": "9.2.1571-1",
+    "version": "9.2.1611-1",
     "origin": "artix-world",
-    "sha256": "44023eabcba11f6eec82b3c603e3779fa0d769884ec291d7e1f68516b4f3a52b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1571-1-x86_64.pkg.tar.zst",
+    "sha256": "0a48f327cfe9d4e742f8b1aee12c904c80c1abb6e605d4457cfa80781c624555",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1611-1-x86_64.pkg.tar.zst",
     "provides": [
-      "vim=9.2.1571-1",
+      "vim=9.2.1611-1",
       "xxd",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1571-1",
+      "vim-runtime=9.2.1611-1",
       "gpm",
       "libxt",
       "gtk3",
@@ -37632,16 +37632,16 @@
   },
   {
     "name": "krun",
-    "version": "1.31-1",
+    "version": "1.32-3.1",
     "origin": "artix-world",
-    "sha256": "efe1a41688ed1999e6e613998a03d714b230e6b3118687c3acf34b3b9dd8f28f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/krun-1.31-1-x86_64.pkg.tar.zst",
+    "sha256": "944e4ec80eb7c411600e59ceb89d53d99d65738f07ff0db2692ce6bd65040ccb",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/krun-1.32-3.1-x86_64.pkg.tar.zst",
     "provides": [
       "oci-runtime"
     ],
     "depends": [
       "crun",
-      "libkrun"
+      "libkrun1"
     ],
     "optdepends": [],
     "conflicts": []
@@ -43927,11 +43927,34 @@
     "conflicts": []
   },
   {
-    "name": "libkrunfw",
-    "version": "6.0.0-2",
+    "name": "libkrun1",
+    "version": "1.19.8-2",
     "origin": "artix-world",
-    "sha256": "0e774618c85455673e8429b80be34e334eed8a6b3dbd37e6ca11b7851dddd8a7",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw-6.0.0-2-x86_64.pkg.tar.zst",
+    "sha256": "c3dc67edf18de8cc3c832933c5428513fcdc4f182a6d4239912f55de6270b2f1",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrun1-1.19.8-2-x86_64.pkg.tar.zst",
+    "provides": [
+      "libkrun"
+    ],
+    "depends": [
+      "glibc",
+      "libgcc",
+      "zstd",
+      "bzip2",
+      "libkrunfw5",
+      "libpipewire",
+      "virglrenderer"
+    ],
+    "optdepends": [],
+    "conflicts": [
+      "libkrun"
+    ]
+  },
+  {
+    "name": "libkrunfw",
+    "version": "6.1.1-1.3",
+    "origin": "artix-world",
+    "sha256": "7adeb97d69c4e0b966123cd3116cb236b63003ed00d5c967eb854d9c4aec0b5e",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/libkrunfw-6.1.1-1.3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc"
@@ -105808,10 +105831,10 @@
   },
   {
     "name": "s2n-tls",
-    "version": "1.7.11-2",
+    "version": "1.7.12-1",
     "origin": "artix-world",
-    "sha256": "e4c1a44c3a458d0cda21702bccf8b11703ef72f1e87bf710a4fa44bfd24b78db",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/s2n-tls-1.7.11-2-x86_64.pkg.tar.zst",
+    "sha256": "4247b7413d8ffe640e475dd8f08c9564d4f7816299cbeb8760c0224096825273",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/s2n-tls-1.7.12-1-x86_64.pkg.tar.zst",
     "provides": [
       "s2n"
     ],
@@ -121829,17 +121852,17 @@
   },
   {
     "name": "vim",
-    "version": "9.2.1571-1",
+    "version": "9.2.1611-1",
     "origin": "artix-world",
-    "sha256": "b0c4e4897219bee33a5d9c001d646920ac1da0746a16ab3fa2e3cc54ed102054",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1571-1-x86_64.pkg.tar.zst",
+    "sha256": "9e75768208910851515d0438db155d01cc3d0c416af2e20b663775c51f47d7de",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1611-1-x86_64.pkg.tar.zst",
     "provides": [
       "xxd",
       "vim-minimal",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1571-1",
+      "vim-runtime=9.2.1611-1",
       "gpm",
       "acl",
       "glibc",
@@ -121876,10 +121899,10 @@
   },
   {
     "name": "vim-runtime",
-    "version": "9.2.1571-1",
+    "version": "9.2.1611-1",
     "origin": "artix-world",
-    "sha256": "ec6dfe9ceafc911cc4b35426fac19aeca4adc63e4bbfc354ca330b1029f8849b",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1571-1-x86_64.pkg.tar.zst",
+    "sha256": "b499ee86f1843cfe5f9d8f59638e27fa2cd268a80162d97eaa4ae8843977f0a3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1611-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
@@ -129071,10 +129094,10 @@
   },
   {
     "name": "xterm",
-    "version": "414-1",
+    "version": "415-1",
     "origin": "artix-world",
-    "sha256": "1513c254d9890d3fce36f55172b96898a32fbfdf606f61258a40d4a14c174de2",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xterm-414-1-x86_64.pkg.tar.zst",
+    "sha256": "4a4278a8c9787abc3634b074f8b07defebf0ff9f077bd78f03e7b8104dffb241",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/xterm-415-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fontconfig",
