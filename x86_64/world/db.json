@@ -319,10 +319,10 @@
   },
   {
     "name": "acpi_call",
-    "version": "1.2.2-407",
+    "version": "1.2.2-409",
     "origin": "artix-world",
-    "sha256": "733608cdae38d6946e380b281e04ead884ecead1ab1d85dfc6e643f9db2f55df",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/acpi_call-1.2.2-407-x86_64.pkg.tar.zst",
+    "sha256": "fea0ed1a3d14dd4d6f7215605b8063528c69c6985c0b39d4adc3c67547f5a29f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/acpi_call-1.2.2-409-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "linux"
@@ -7375,10 +7375,10 @@
   },
   {
     "name": "cherrytree",
-    "version": "1.7.3-1",
+    "version": "1.7.4-1",
     "origin": "artix-world",
-    "sha256": "b7d4893a303ecbfb1daee384432737dbfadf8e0dba05e44952719e145d558021",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cherrytree-1.7.3-1-x86_64.pkg.tar.zst",
+    "sha256": "e209ebc0f250aceb3f9473b451aba63f2559586f101e4fbfc446dd6ddec28032",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/cherrytree-1.7.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "atkmm",
@@ -8616,13 +8616,14 @@
   },
   {
     "name": "compiler-rt20",
-    "version": "20.1.8-1",
+    "version": "20.1.8-2",
     "origin": "artix-world",
-    "sha256": "bf9687a4623f4a0bedc95be660773b1992022568297b9a327e4b47cbe8632069",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/compiler-rt20-20.1.8-1-x86_64.pkg.tar.zst",
+    "sha256": "20e20dff64e84cd8e272d0286f72f611692327a45cdec3d5ead87557614c20e9",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/compiler-rt20-20.1.8-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "gcc-libs"
+      "libgcc",
+      "libstdc++"
     ],
     "optdepends": [],
     "conflicts": []
@@ -24996,17 +24997,17 @@
   },
   {
     "name": "gvim",
-    "version": "9.2.1611-1",
+    "version": "9.2.1629-1",
     "origin": "artix-world",
-    "sha256": "0a48f327cfe9d4e742f8b1aee12c904c80c1abb6e605d4457cfa80781c624555",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1611-1-x86_64.pkg.tar.zst",
+    "sha256": "ebb5b58909f6349548342ec1a2ccce1cf4c7af862c4d4a945f472b0130e85f4f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gvim-9.2.1629-1-x86_64.pkg.tar.zst",
     "provides": [
-      "vim=9.2.1611-1",
+      "vim=9.2.1629-1",
       "xxd",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1611-1",
+      "vim-runtime=9.2.1629-1",
       "gpm",
       "libxt",
       "gtk3",
@@ -49846,14 +49847,14 @@
   },
   {
     "name": "lld20",
-    "version": "20.1.8-1",
+    "version": "20.1.8-2",
     "origin": "artix-world",
-    "sha256": "cd0e76e854bdc74e091879d30ccc524a8f543c4496c3e71824aaf4a63cd3a06e",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lld20-20.1.8-1-x86_64.pkg.tar.zst",
+    "sha256": "1c02cb5c6855cb00bc8ab86f54f01e544f6b95f425b1774724a4b20f2983581d",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/lld20-20.1.8-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "llvm20-libs",
-      "gcc-libs",
+      "libstdc++",
       "zlib",
       "zstd"
     ],
@@ -56895,10 +56896,10 @@
   },
   {
     "name": "niri",
-    "version": "26.04-2",
+    "version": "26.12-1",
     "origin": "artix-world",
-    "sha256": "4ed4c3cd64dba74e72e998d8c5017ce983858d96bf9b8a7f3a30fb052ca4b557",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/niri-26.04-2-x86_64.pkg.tar.zst",
+    "sha256": "b1084b9e602fbfb53259de33adc3627487d451cb724d1edb2f2520577c48be1a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/niri-26.12-1-x86_64.pkg.tar.zst",
     "provides": [
       "wayland-compositor"
     ],
@@ -56906,6 +56907,7 @@
       "cairo",
       "glib2",
       "glibc",
+      "hicolor-icon-theme",
       "libdisplay-info",
       "libgcc",
       "libinput",
@@ -56925,6 +56927,7 @@
       "org.freedesktop.secrets: for apps to rely on secrets portal",
       "swaybg: a suggested Wayland wallpaper tool",
       "swaylock: a suggested Wayland screen locker",
+      "gnome-control-center: for the global shortcuts portal",
       "waybar: a suggested Wayland customizable desktop bar",
       "xwayland-satellite: for running X11 apps in XWayland",
       "xdg-desktop-portal-gtk: a suggested XDG desktop portal",
@@ -57818,10 +57821,10 @@
   },
   {
     "name": "nvidia-open",
-    "version": "620.85.02-5",
+    "version": "620.85.02-8",
     "origin": "artix-world",
-    "sha256": "8647488262244cbe5d8bd1e441406653a9cf9fd74f9b5f32137f851a32663afa",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nvidia-open-620.85.02-5-x86_64.pkg.tar.zst",
+    "sha256": "9fc8612e2b4240cc2f637e321d4a11af3735c16c33c88f26d45fb7a2a5e6bab3",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/nvidia-open-620.85.02-8-x86_64.pkg.tar.zst",
     "provides": [
       "NVIDIA-MODULE"
     ],
@@ -121913,17 +121916,17 @@
   },
   {
     "name": "vim",
-    "version": "9.2.1611-1",
+    "version": "9.2.1629-1",
     "origin": "artix-world",
-    "sha256": "9e75768208910851515d0438db155d01cc3d0c416af2e20b663775c51f47d7de",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1611-1-x86_64.pkg.tar.zst",
+    "sha256": "a319bcb6dd82fc8bc67bc5b3a8672d7a4e1457806930b385dff20f5a255370df",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-9.2.1629-1-x86_64.pkg.tar.zst",
     "provides": [
       "xxd",
       "vim-minimal",
       "vim-plugin-runtime"
     ],
     "depends": [
-      "vim-runtime=9.2.1611-1",
+      "vim-runtime=9.2.1629-1",
       "gpm",
       "acl",
       "glibc",
@@ -121960,10 +121963,10 @@
   },
   {
     "name": "vim-runtime",
-    "version": "9.2.1611-1",
+    "version": "9.2.1629-1",
     "origin": "artix-world",
-    "sha256": "b499ee86f1843cfe5f9d8f59638e27fa2cd268a80162d97eaa4ae8843977f0a3",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1611-1-x86_64.pkg.tar.zst",
+    "sha256": "f55bf5ff9e4b29afd9decc3d3fa13e6c929fae47f584b754c8f130c2681e66bc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/vim-runtime-9.2.1629-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [
