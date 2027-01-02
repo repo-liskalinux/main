@@ -10739,10 +10739,10 @@
   },
   {
     "name": "fvwm3",
-    "version": "1.1.5-1",
+    "version": "1.1.6-2",
     "origin": "artix-galaxy",
-    "sha256": "76f2456d85ba3ec52ada83a7fab0e3c03163cef253433c6e6ed03ea9d366b4ce",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fvwm3-1.1.5-1-x86_64.pkg.tar.zst",
+    "sha256": "3b8a606063db574cc720934b58ad9601ba7c4a393d9babfab4ccd475e14f9204",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fvwm3-1.1.6-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
@@ -10770,6 +10770,7 @@
     ],
     "optdepends": [
       "dmenu: Default run command",
+      "python-pillow: Resize application menu icons",
       "stalonetray: System tray support",
       "xterm: Default terminal emulator"
     ],
@@ -14174,19 +14175,6 @@
     "depends": [
       "boost-libs",
       "fcitx5"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
-    "name": "libiodbc",
-    "version": "3.52.16-2",
-    "origin": "artix-galaxy",
-    "sha256": "f20982f914fc572fb23ac3af7939b9c82112dbad09e186502cba6c56e9904a1e",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libiodbc-3.52.16-2-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "bash"
     ],
     "optdepends": [],
     "conflicts": []
@@ -19684,10 +19672,10 @@
   },
   {
     "name": "libsysstat",
-    "version": "1.1.0-1",
+    "version": "1.2.0-1",
     "origin": "artix-galaxy",
-    "sha256": "e616161d6840123c4cdd1efc7f60223ed0a96299ad58e40527d57c83f54b4c2d",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libsysstat-1.1.0-1-x86_64.pkg.tar.zst",
+    "sha256": "657782c5d32c83274e3f143cc39bd9793a12c8a03a2a07d93c68b3fc88d396a5",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/libsysstat-1.2.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "qt6-base"
@@ -21977,10 +21965,10 @@
   },
   {
     "name": "lxpanel",
-    "version": "0.11.1-4",
+    "version": "0.11.1-5",
     "origin": "artix-galaxy",
-    "sha256": "920091b6904146ea037d7bbdd69f0dd5ef9936d3a3da85690be31f0745aced36",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lxpanel-0.11.1-4-x86_64.pkg.tar.zst",
+    "sha256": "f45303af3ca260edbdd25abf91bff5cacf9b6bcfcef880910489631e7c168968",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lxpanel-0.11.1-5-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "alsa-lib",
@@ -23578,43 +23566,6 @@
       "sdl2",
       "zlib",
       "alsa-lib"
-    ],
-    "optdepends": [],
-    "conflicts": []
-  },
-  {
-    "name": "metacity",
-    "version": "3.58.1-1",
-    "origin": "artix-galaxy",
-    "sha256": "9b01f5c747a50d798a6e0e7fc5f60f3213962d530ef573d9e1d51a6d36655556",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/metacity-3.58.1-1-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "at-spi2-core",
-      "cairo",
-      "dconf",
-      "gdk-pixbuf2",
-      "glib2",
-      "glibc",
-      "gsettings-desktop-schemas",
-      "gtk3",
-      "libcanberra",
-      "libgtop",
-      "libice",
-      "libsm",
-      "libx11",
-      "libxcomposite",
-      "libxcursor",
-      "libxdamage",
-      "libxext",
-      "libxfixes",
-      "libxinerama",
-      "libxpresent",
-      "libxrandr",
-      "libxrender",
-      "libxres",
-      "pango",
-      "startup-notification"
     ],
     "optdepends": [],
     "conflicts": []
@@ -26550,10 +26501,10 @@
   },
   {
     "name": "obfuscate",
-    "version": "0.0.10-3",
+    "version": "0.0.10-4",
     "origin": "artix-galaxy",
-    "sha256": "5b9f82935bb0305fea9609278d38a8676836638f099493574d6e713ddcabd115",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/obfuscate-0.0.10-3-x86_64.pkg.tar.zst",
+    "sha256": "e19cfc607982c9a5fb340974e41518bf6e8a02f2913ae4f3f9320f2c6d008310",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/obfuscate-0.0.10-4-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dconf",
@@ -29597,19 +29548,6 @@
     "conflicts": [
       "init-pure-ftpd"
     ]
-  },
-  {
-    "name": "pwgen",
-    "version": "2.08-3",
-    "origin": "artix-galaxy",
-    "sha256": "a0b9bb0fcfdbfbddb225e152223f5269d3a070c860d26ea83d17668fbe69acaf",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/pwgen-2.08-3-x86_64.pkg.tar.zst",
-    "provides": [],
-    "depends": [
-      "glibc"
-    ],
-    "optdepends": [],
-    "conflicts": []
   },
   {
     "name": "pwvucontrol",
@@ -38479,18 +38417,20 @@
   },
   {
     "name": "xdg-desktop-portal-xapp",
-    "version": "1.1.3-2",
+    "version": "1.2.4-1",
     "origin": "artix-galaxy",
-    "sha256": "74777ee64e1e2f0a44345bda5cfa905c25a755288af717af41792613c49b08f0",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/xdg-desktop-portal-xapp-1.1.3-2-x86_64.pkg.tar.zst",
+    "sha256": "b6054c68def8c7edcb4dd996477f8ca27769996b9ad0f40176c32170431d3dd7",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/xdg-desktop-portal-xapp-1.2.4-1-x86_64.pkg.tar.zst",
     "provides": [
       "xdg-desktop-portal-impl"
     ],
     "depends": [
-      "gcc-libs",
+      "cairo",
+      "gdk-pixbuf2",
       "glib2",
       "glibc",
       "gtk3",
+      "libgcc",
       "xapp",
       "xapp-symbolic-icons",
       "xdg-desktop-portal",
