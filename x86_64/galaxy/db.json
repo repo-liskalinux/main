@@ -6426,10 +6426,10 @@
   },
   {
     "name": "fastfetch",
-    "version": "2.73.1-1",
+    "version": "2.74.0-1",
     "origin": "artix-galaxy",
-    "sha256": "85c5317a79452bdc1c796972bf524f76c5cd2fc037d26d3cfb5115c00711e264",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fastfetch-2.73.1-1-x86_64.pkg.tar.zst",
+    "sha256": "62143a5d098cfa608d4a33ed1c232d037f486d12f62ff48925584b6cef613824",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fastfetch-2.74.0-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -10501,10 +10501,10 @@
   },
   {
     "name": "fpc",
-    "version": "3.2.2-11",
+    "version": "3.2.4-1",
     "origin": "artix-galaxy",
-    "sha256": "88460a19016da0369fbb6fc82f413e2b4ee6ca4095c921d55df705360e70c023",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fpc-3.2.2-11-x86_64.pkg.tar.zst",
+    "sha256": "62f2fe0d8809ab2f1d50cc54d81696c61041d04d10fc6458cc91381f0cc25c07",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fpc-3.2.4-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "ncurses",
@@ -10518,10 +10518,10 @@
   },
   {
     "name": "fpc-src",
-    "version": "3.2.2-4",
+    "version": "3.2.4-1",
     "origin": "artix-galaxy",
-    "sha256": "29a09c257ad9b2864a7e80da110220808ba668978ad1ce5b31c91f8797d694aa",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fpc-src-3.2.2-4-any.pkg.tar.zst",
+    "sha256": "ae12d5cd9ae236d9dfb333876a7f35dce83bf3f5523b7985f3431eb4fa9728ac",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/fpc-src-3.2.4-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],
@@ -13615,14 +13615,14 @@
   },
   {
     "name": "lazarus",
-    "version": "4.8-1",
+    "version": "4.8-3",
     "origin": "artix-galaxy",
-    "sha256": "4f9c03cdc7d28482aba5ee84747e13731a52794f0dbdf743693342b02bca5217",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-4.8-1-x86_64.pkg.tar.zst",
+    "sha256": "b727fb52cea15373fbc2d4812980159c8ee8f2e3eb443e411b538d9fa94b4c04",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-4.8-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "fpc",
-      "fpc-src",
+      "fpc=3.2.2",
+      "fpc-src=3.2.2",
       "gdb"
     ],
     "optdepends": [
@@ -13653,10 +13653,10 @@
   },
   {
     "name": "lazarus-qt5",
-    "version": "4.8-1",
+    "version": "4.8-3",
     "origin": "artix-galaxy",
-    "sha256": "2a0f68a06889941e5580432bfbd84ca7e00c8fcd1f18da701846868df01c6510",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-qt5-4.8-1-x86_64.pkg.tar.zst",
+    "sha256": "8cb5b02326f3868ff1cb0ceaf6bd11574efda77f34d266b9b64a24682776d8e4",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-qt5-4.8-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lazarus",
@@ -13671,10 +13671,10 @@
   },
   {
     "name": "lazarus-qt6",
-    "version": "4.8-1",
+    "version": "4.8-3",
     "origin": "artix-galaxy",
-    "sha256": "b8090b67fc69f4dce20a5efbdb0ffa10b93670aa082b51cbeb0fa5d25917e61f",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-qt6-4.8-1-x86_64.pkg.tar.zst",
+    "sha256": "8c73934e6255d65110b3128b28ba6c8b791cac92bdb90449cb794ee77741c8e7",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/lazarus-qt6-4.8-3-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "lazarus",
@@ -20034,10 +20034,10 @@
   },
   {
     "name": "limine-mkinitcpio-hook",
-    "version": "1.37.0-1.1",
+    "version": "1.41.2-1",
     "origin": "artix-galaxy",
-    "sha256": "b7616ad5b555bd98847d59fb4bb7de7e10912b34a91565d648a84de6a6b15c8b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-mkinitcpio-hook-1.37.0-1.1-x86_64.pkg.tar.zst",
+    "sha256": "0af14946b8c46e9c77296c7ee1c27b613a9328cc1a9ab4f180ddca3654b116e3",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-mkinitcpio-hook-1.41.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "limine-entry-tool"
     ],
@@ -20059,28 +20059,29 @@
   },
   {
     "name": "limine-snapper-sync",
-    "version": "1.31.0-1.1",
+    "version": "1.33.3-1",
     "origin": "artix-galaxy",
-    "sha256": "7379ed6b56b608cd2e580f1d62ea2894d74cda3e50a295a95cfe1b5b8387dfdd",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-snapper-sync-1.31.0-1.1-x86_64.pkg.tar.zst",
+    "sha256": "02e3a09f1085dcdb013623720e97d2819cfd74b26e08a5d2731f15d26c0bb945",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/limine-snapper-sync-1.33.3-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "bash",
-      "inotify-tools",
       "limine",
       "snapper",
       "btrfs-progs",
       "libnotify"
     ],
     "optdepends": [
-      "limine-dracut-support: Automates kernel installation/removal and Limine boot entry management.",
       "limine-mkinitcpio-hook: Automates kernel installation/removal and Limine boot entry management.",
       "inotify-tools: Monitors when snapshots are created or deleted.",
       "rsync: Alternative method for restoring snapshots.",
       "b3sum: Fast Blake3 hash function to prevent duplication.",
       "xxhash: Fast hashing utility for deduplication with shorter hashes."
     ],
-    "conflicts": []
+    "conflicts": [
+      "limine-snapper-cli",
+      "limine-snapper-sync-git"
+    ]
   },
   {
     "name": "limine-snapper-sync-dinit",
@@ -32096,10 +32097,10 @@
   },
   {
     "name": "safeint",
-    "version": "3.0.29-1",
+    "version": "3.0.30-1",
     "origin": "artix-galaxy",
-    "sha256": "0079a1d7757cf894a82016eb8a64db1dc66c3c57c6aa35f032b9d23b91efa42b",
-    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/safeint-3.0.29-1-any.pkg.tar.zst",
+    "sha256": "e1d5efc7d43388239b1ab4ea9bd61c0c5149f002199cb6674a6f4d345f94d909",
+    "url": "https://mirror2.artixlinux.org/galaxy/os/x86_64/safeint-3.0.30-1-any.pkg.tar.zst",
     "provides": [],
     "depends": [],
     "optdepends": [],

@@ -1956,41 +1956,44 @@
   },
   {
     "name": "appmenu-glib-translator",
-    "version": "26.12-1",
+    "version": "26.12.1-1",
     "origin": "artix-world",
-    "sha256": "cd81fb43f4285bd45d242207444284d9581bed60183fd1e9d5800cacbece86c4",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-glib-translator-26.12-1-x86_64.pkg.tar.zst",
+    "sha256": "882aa62642e8a8eb2d76556cb5039c8a933df10239dfd97be4c09e6ef27211c2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-glib-translator-26.12.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
-      "gdk-pixbuf2",
       "glib2",
       "glibc",
       "libgcc"
     ],
-    "optdepends": [],
+    "optdepends": [
+      "gtk3: GTK+3 module",
+      "gtk4: GTK+4 module"
+    ],
     "conflicts": []
   },
   {
     "name": "appmenu-gtk-module",
-    "version": "26.12-1",
+    "version": "26.12.1-1",
     "origin": "artix-world",
-    "sha256": "4b5ca1f12d818d0c50e951b6c6a39032674de4b1bea8c373562cfca5eac02b35",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.12-1-x86_64.pkg.tar.zst",
+    "sha256": "ade670461f50c9ba8235d02a54714d64510ba0b661d2cda58748c40a5f618866",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/appmenu-gtk-module-26.12.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "at-spi2-core",
       "bash",
       "cairo",
-      "dconf",
       "gdk-pixbuf2",
       "glib2",
       "glibc",
-      "gtk3",
       "libgcc",
       "wayland",
       "appmenu-glib-translator"
     ],
-    "optdepends": [],
+    "optdepends": [
+      "gtk3: GTK+3 module",
+      "gtk4: GTK+4 module"
+    ],
     "conflicts": []
   },
   {
@@ -8209,10 +8212,10 @@
   },
   {
     "name": "coin-or-cbc",
-    "version": "2.10.13-2",
+    "version": "2.10.14-2",
     "origin": "artix-world",
-    "sha256": "aa76d5fe775819a27a46113a20b34fb9792a7c34a78304856b2571727952dfeb",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-cbc-2.10.13-2-x86_64.pkg.tar.zst",
+    "sha256": "3cb34d9d415dae2416808d5107ecb242bdaba69862304ce77e9c7103d0b30bdc",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-cbc-2.10.14-2-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "coin-or-asl",
@@ -8230,10 +8233,10 @@
   },
   {
     "name": "coin-or-cgl",
-    "version": "0.60.10-2",
+    "version": "0.60.11-1",
     "origin": "artix-world",
-    "sha256": "53796f4e997d1f56fded0b9a6a05bc5ea926ff741ae944215d1764ce08d47431",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-cgl-0.60.10-2-x86_64.pkg.tar.zst",
+    "sha256": "78c925da5abb78e894914970940ec22f368f184cf3e3d310eda9e1e880796f33",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-cgl-0.60.11-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "coin-or-clp",
@@ -8248,10 +8251,10 @@
   },
   {
     "name": "coin-or-clp",
-    "version": "1.17.11-2",
+    "version": "1.17.12-1",
     "origin": "artix-world",
-    "sha256": "2f6782b194c3719a29c1e3cbec240d6d690ad3f51a02f252b74a8a5d6b2d1457",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-clp-1.17.11-2-x86_64.pkg.tar.zst",
+    "sha256": "9966b827d0b3a6ca75f2ecea2d2bbe693a807393e1a91bb1ab1964e31b5cec7b",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-clp-1.17.12-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "coin-or-asl",
@@ -8267,10 +8270,10 @@
   },
   {
     "name": "coin-or-coinutils",
-    "version": "2.11.13-2",
+    "version": "2.11.14-1",
     "origin": "artix-world",
-    "sha256": "19aaac0ee05c67a9358369b37097c456b33ba8f7f3e4cff407e0cd8f4fb1b6dd",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-coinutils-2.11.13-2-x86_64.pkg.tar.zst",
+    "sha256": "2523caba009def6d4f1ef611e303983dc4acc80b5615e29c57eab9efd34405e0",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-coinutils-2.11.14-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "blas",
@@ -8315,10 +8318,10 @@
   },
   {
     "name": "coin-or-osi",
-    "version": "0.108.12-2",
+    "version": "0.108.13-1",
     "origin": "artix-world",
-    "sha256": "ff5cda1663b7735392235d88b165131c9ae93dbd98883d3b32bcebcbfe85cb3f",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-osi-0.108.12-2-x86_64.pkg.tar.zst",
+    "sha256": "8c59df5895977499fdd03a6870884b6b7a06555df205d801fe679ac6db8f19f2",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/coin-or-osi-0.108.13-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "coin-or-coinutils",
@@ -18542,10 +18545,10 @@
   },
   {
     "name": "gimp-plugin-gmic",
-    "version": "4.1.1-1",
+    "version": "4.1.2-1",
     "origin": "artix-world",
-    "sha256": "0d88abe29fa333b506050e9f4c7bb0315ca94cce77d47f4e5fbd6e10d13e62ad",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gimp-plugin-gmic-4.1.1-1-x86_64.pkg.tar.zst",
+    "sha256": "0d8a560b3d859faea971a2abe8311f65a251899b3f8c46f759c4174685bf6539",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gimp-plugin-gmic-4.1.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fftw",
@@ -19269,10 +19272,10 @@
   },
   {
     "name": "gmic",
-    "version": "4.1.1-1",
+    "version": "4.1.2-1",
     "origin": "artix-world",
-    "sha256": "cd3e9a76b719b6af3bcfc8b42f5bb253b6450895a14490ff605fa4318cb087d0",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gmic-4.1.1-1-x86_64.pkg.tar.zst",
+    "sha256": "54fd33413e2a9f92c46fe534ef792986b86216671b4f8898eee44a33fdd32d7f",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gmic-4.1.2-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "fftw",
@@ -20962,10 +20965,10 @@
   },
   {
     "name": "gnome-text-editor",
-    "version": "51.0-2",
+    "version": "51.1-1",
     "origin": "artix-world",
-    "sha256": "852316076b1752af37901463bb8e4a084adf55313a6e7dfeb78da21d3ca389ac",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-text-editor-51.0-2-x86_64.pkg.tar.zst",
+    "sha256": "a193eab0ff0dfa8d53db09982c82d12e5f09e182459ebaf0c5ad1e2a7981fa70",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/gnome-text-editor-51.1-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "dconf",
@@ -21959,10 +21962,10 @@
   },
   {
     "name": "greetd-tuigreet",
-    "version": "0.11.1-2",
+    "version": "0.11.2-1",
     "origin": "artix-world",
-    "sha256": "5982fb4647da685a6f63e9901fc272bd6d4c14fefa69173d44e773afe1d6df85",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/greetd-tuigreet-0.11.1-2-x86_64.pkg.tar.zst",
+    "sha256": "2e011cdf8df1f4a685a916e8d62d1d321703425cd66a4addf0861f5a3d6763c4",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/greetd-tuigreet-0.11.2-1-x86_64.pkg.tar.zst",
     "provides": [
       "greetd-greeter"
     ],
@@ -46585,10 +46588,10 @@
   },
   {
     "name": "librist",
-    "version": "0.2.21-2",
+    "version": "0.2.22-1",
     "origin": "artix-world",
-    "sha256": "f245d523a487c6f3166c975ea17424d86a81a10f4bf1525d2681faa3e9c8d102",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.21-2-x86_64.pkg.tar.zst",
+    "sha256": "93da78c1b13ea0cf4db1a33aa2fba784158c0ba154556632207e1929fc9be52a",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/librist-0.2.22-1-x86_64.pkg.tar.zst",
     "provides": [],
     "depends": [
       "glibc",
@@ -105878,10 +105881,10 @@
   },
   {
     "name": "s2n-tls",
-    "version": "1.7.12-1",
+    "version": "1.7.14-1",
     "origin": "artix-world",
-    "sha256": "4247b7413d8ffe640e475dd8f08c9564d4f7816299cbeb8760c0224096825273",
-    "url": "https://mirror2.artixlinux.org/world/os/x86_64/s2n-tls-1.7.12-1-x86_64.pkg.tar.zst",
+    "sha256": "72118a9ef5b63f6f2473119da70dc86c32614e90f54f844f8c4ae269c5b32325",
+    "url": "https://mirror2.artixlinux.org/world/os/x86_64/s2n-tls-1.7.14-1-x86_64.pkg.tar.zst",
     "provides": [
       "s2n"
     ],
